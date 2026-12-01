@@ -1,0 +1,29 @@
+# Human review instructions
+
+Actual completed reviews: 0. Role labels A/B/C/D are suggestions, not assignments to named people. Do not copy another person's decisions or enter IDs/timestamps before doing the work.
+
+Start with benchmarks/authored_v1/review/materials/cases.csv and controlled_answers_blinded.csv. Both are flat UTF-8 tables with stable hashes. Keep the curator-only controlled_responses/author_key.jsonl away from reviewers. It contains the intended challenge categories, not ground truth. Do not show model scores, cosine values, another reviewer's decisions or author-key categories. The shared reference/evidence is proposed and may be wrong.
+
+* A and B: independently complete your own case_reviews.csv and controlled_answer_reviews.csv. Case reviews include privacy, suitability, domain, primary/secondary reasoning, proposed-rubric difficulty, evidence sufficiency, grounding and approval. The separate reference_difficulty_checklist.csv prompts explicit checks of relevance, answerability, every reference claim, uncertainty and label fit. It is supporting review material, not an automatic approval.
+* C: use adjudicator_C's blank files after A/B finish; retain both original reviews. Reconcile every differing label/status, document why, and use a distinct actual reviewer ID. C must not adjudicate their own earlier review of that case.
+* D: use coordinator_D/freeze_checklist.csv to check hashes, privacy, two independent records and reconciliation. Keep any identity-to-pseudonym mapping and completed annotations private. Do not alter frozen narratives/questions/references in place; corrected text creates a new version and invalidates old context/reference bindings.
+
+For each case: read the whole narrative, answer the question yourself, inspect every proposed reference claim and evidence span, identify necessary inference steps, list unsupported assumptions, decide whether genuine uncertainty is acknowledged, and assign domain/reasoning/difficulty independently. Do not use length as difficulty or assume uncertainty means level 5. If a case is incoherent or unanswerable, mark NEEDS_REVIEW/UNSUITABLE/INSUFFICIENT as appropriate and explain why. Unknown difficulty stays pending; the current approved-label schema requires an integer only when a reviewer can justify approval. Never force a level to make import succeed.
+
+For each blinded response: judge it against the narrative, not word overlap or writing style. Proposed H anchors are 1 (all material conclusions supported), .75 (minor omission), .5 (substantial partial correctness), .25 (little supported content), 0 (materially wrong/unsupported). These anchors are uncalibrated. Category is CORRECT / PARTIALLY_CORRECT / MATERIALLY_INCORRECT / UNRESOLVED. An unresolved response must keep H blank and approval pending; do not manufacture a score. Rationale must cite supporting/contradicting evidence. Independently agree or obtain third-person adjudication before an H becomes validated evidence. Challenge import validates bindings/schema only; it does not automatically promote H to ground truth or run a judge study.
+
+Use your real pseudonymous ID and an ISO 8601 timezone-aware timestamp. Numeric zero means an actual reviewed zero; blank means missing or unresolved. Do not replace missing judgments with zero. Do not consult the author key until independent annotation is complete.
+
+After the actual files are completed, the coordinator merges A/B rows into a private CSV without changing their decisions. Commands below are examples, not executed human-review imports:
+
+```powershell
+.venv/Scripts/python.exe Scripts/review_dataset.py validate --reviews .local-tmp/task03b-reviews/cases_AB.csv --output .local-tmp/task03b-reviews/schema.json
+.venv/Scripts/python.exe Scripts/review_dataset.py agreement --reviews .local-tmp/task03b-reviews/cases_AB.csv --output .local-tmp/task03b-reviews/case_agreement.json
+.venv/Scripts/python.exe Scripts/review_dataset.py apply --cases benchmarks/authored_v1/cases.jsonl --manifest benchmarks/authored_v1/dataset_manifest.json --reviews .local-tmp/task03b-reviews/cases_AB.csv --adjudications .local-tmp/task03b-reviews/case_decisions_C.csv --output .local-tmp/task03b-reviews/reviewed_cases.jsonl
+.venv/Scripts/python.exe Scripts/review_challenges.py validate --reviews .local-tmp/task03b-reviews/answers_AB.csv --variants benchmarks/authored_v1/controlled_responses/author_key.jsonl --manifest benchmarks/authored_v1/dataset_manifest.json --output .local-tmp/task03b-reviews/answer_schema.json
+.venv/Scripts/python.exe Scripts/review_challenges.py agreement --reviews .local-tmp/task03b-reviews/answers_AB.csv --variants benchmarks/authored_v1/controlled_responses/author_key.jsonl --manifest benchmarks/authored_v1/dataset_manifest.json --output .local-tmp/task03b-reviews/answer_agreement.json
+```
+
+Omit --adjudications if A/B agree on every imported case. Blank files intentionally fail completed-review validation. Output paths must be new. Case agreement reports Cohen kappa, quadratic weighted difficulty kappa, raw agreement and disagreements; constant/insufficient labels yield undefined kappa. Challenge agreement excludes unresolved H and reports descriptive score agreement, not correctness validation. Challenge adjudication is a manual C/D process using the provided template; no automatic promotion or human-validation experiment is claimed.
+
+Completion checklist: two independent actual reviewers; all required fields/rationales; privacy checked; evidence/uncertainty and all reference claims checked; label differences reconciled by a third person; case/context/reference/response/manifest bindings unchanged; unresolved cases excluded from live selection; coordinator audit; private originals retained; new reviewed snapshot; experiment config updated to that snapshot; usage/account/owner approvals obtained; preflight rerun. Do not put completed private reviews in Git or the review archive.

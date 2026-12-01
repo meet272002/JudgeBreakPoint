@@ -1,0 +1,250 @@
+{
+  "task": "TASK09",
+  "status": "COMPLETED",
+  "date": "2026-11-30",
+  "timezone": "Asia/Calcutta",
+  "pages": [
+    {
+      "page": "Research Overview",
+      "status": "PASS",
+      "screenshot": "01_overview.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "Experiment Management",
+      "status": "PASS",
+      "screenshot": "02_experiments.png",
+      "evidence": "Final headless journey"
+    },
+    {
+      "page": "Dataset Explorer",
+      "status": "PASS",
+      "screenshot": "03_dataset.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "Judge Reliability Analysis",
+      "status": "PASS",
+      "screenshot": "04_reliability.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "Response Explorer",
+      "status": "PASS",
+      "screenshot": "05_responses.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "MLSE Performance Lab",
+      "status": "PASS",
+      "screenshot": "06_performance.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "System Monitor",
+      "status": "PASS",
+      "screenshot": "07_system.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    },
+    {
+      "page": "Reports and Artifacts",
+      "status": "PASS",
+      "screenshot": "08_artifacts.png",
+      "evidence": "Previously completed native Chrome journey and owner-approved visual evidence"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01_overview.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 112841,
+      "sha256": "46d422529dce2b3fa6b585c441ce8679cdb0d17e3168147469e8a412982636f6"
+    },
+    {
+      "file": "02_experiments.png",
+      "width": 1440,
+      "height": 1000,
+      "bytes": 116103,
+      "sha256": "e95d93d5996a270ae9063fffa43c35ea9620ce47a3daf1d37ca9ade06d5b86a6"
+    },
+    {
+      "file": "03_dataset.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 117657,
+      "sha256": "63edf6046bebd8fc443d2e153ff2eefc373ad314a45bbe25c18d38a048075ec0"
+    },
+    {
+      "file": "04_reliability.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 110352,
+      "sha256": "22cedacf5bd0f577b4abe6087d39e7e4e18e092ed4c08924b6e34915fdd15fea"
+    },
+    {
+      "file": "05_responses.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 109178,
+      "sha256": "59c6818a470bbfa136a94d49b11c4f5b49ac013a55899425f66cfc01d2473b7b"
+    },
+    {
+      "file": "06_performance.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 119590,
+      "sha256": "bdaa7ddf180fbf731017144d1edce34f3a0e11e15bc82ac45b6f44d339c04c56"
+    },
+    {
+      "file": "07_system.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 110576,
+      "sha256": "f8d433ae5c6f1cb1eba4c34dff0d54832528ab6d8879ebc7a8916b815a1b67f6"
+    },
+    {
+      "file": "08_artifacts.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 131420,
+      "sha256": "109af4a0cb8bb251d0f4e05d30e6a4197b5d00c6ebbea5d8606ea3af67fcb568"
+    },
+    {
+      "file": "09_case_detail.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 69173,
+      "sha256": "2883916f40406d41db30ccccae01c56b96ec95647108618b47c50cda3d0ab46a"
+    },
+    {
+      "file": "10_response_comparison.png",
+      "width": 1536,
+      "height": 864,
+      "bytes": 121668,
+      "sha256": "3902ad520ac1b57a912de79d04aa8f6c98c3a5a77c391d867a5f588527fb1fd2"
+    },
+    {
+      "file": "11_responsive_experiments.png",
+      "width": 390,
+      "height": 1000,
+      "bytes": 50636,
+      "sha256": "d4a5460887635c60ed989c8a761402ff5cc409560b927af1a90bdf91be7ff1b0"
+    },
+    {
+      "file": "12_backend_unavailable.png",
+      "width": 1440,
+      "height": 1000,
+      "bytes": 66778,
+      "sha256": "9edda87bc19e8fa84158929600daabb905c433b5839bdba128efac5803889fb8"
+    }
+  ],
+  "screenshot_count": 12,
+  "approved_previous_screenshots_reused": 9,
+  "final_browser_checks": {
+    "passed": 20,
+    "errors": [],
+    "exceptions": [],
+    "evidence": "BROWSER_FINAL_VERIFICATION.json"
+  },
+  "state_checks": {
+    "passed": 5,
+    "evidence": "BROWSER_STATE_VERIFICATION.json",
+    "real_backend_stopped": false
+  },
+  "MOCK": {
+    "id": "api_ui_0ba0170b763a42a886",
+    "status": "COMPLETED",
+    "jobs": 3,
+    "attempts": 2,
+    "resume_added_attempts": 0,
+    "source": "Actual UI and durable status; simulated provider/encoder, not research"
+  },
+  "frontend": {
+    "typecheck": {
+      "exit_code": 0,
+      "seconds": 14.408429500006605,
+      "log": "frontend_typecheck.txt"
+    },
+    "tests": {
+      "exit_code": 0,
+      "seconds": 5.259098900016397,
+      "log": "frontend_tests.txt"
+    },
+    "production_build": {
+      "exit_code": 0,
+      "seconds": 66.50317540002288,
+      "log": "frontend_production_build.txt"
+    },
+    "test_cases": 12,
+    "frontend_source_sha256": {
+      "frontend/src/api.test.ts": "192c48923a94f454f0388c13046f17de1b9cbaed09d299b0885f27d1b5f26745",
+      "frontend/src/api.ts": "5366b9734431175b0670f2ca12e0de0216afd06b02cdd859523b6be058c32c80",
+      "frontend/src/App.tsx": "1fa517d26d10be1c146a091c0a717d38bff67200b9aad3a7e697a91bc8b16a10",
+      "frontend/src/hooks.ts": "bc8003201b820b5b183c6c69573a80d01bd8ea617b051ff02d69115d0b078fca",
+      "frontend/src/main.tsx": "58c6c2ad2b723eac471ee2c7c9bf3ee752b0ef90068b5abf4054d5c991eeda9e",
+      "frontend/src/math.test.ts": "81edda73adba3f18c472d0befe91b7e8687894fbdadb71f18bfe1ab7ea8acd5c",
+      "frontend/src/math.ts": "90f2cec14130970ca9188a9bcef97eb4438b4c9640678d7e871b8e516368f577",
+      "frontend/src/research.tsx": "e51ec27428ee7ed99fd5fd47b288474060a7b958da9da1f936cdf76b9ceae5d0",
+      "frontend/src/style.css": "9faedc65f4f5d2ecef83f0b8e6f6a09164a286b43c0ef8bfed7a594c568ed2ff",
+      "frontend/src/ui.tsx": "e16537577a4d81b37eaec91cb86139685bfe90157f5c82d50cf0f5aeafaec90d",
+      "frontend/src/workspace.tsx": "9f033f7d9335ac1c7819e40966b494963d128a5bac94b3f8ada1ecf1e163e975"
+    },
+    "lockfile_sha256": "4174f38226055f4939883440e479afc029d98cfe65e46356ae4775e5f9a83792",
+    "build_files": [
+      {
+        "path": "index.html",
+        "bytes": 575,
+        "sha256": "44e29f5b76cbd4c477073cc0f9a52f7f4109acf2a9edbdc508b2be3b33075735"
+      },
+      {
+        "path": "assets/index-Dxm5eRxF.css",
+        "bytes": 19360,
+        "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+      },
+      {
+        "path": "assets/index-Ow4tQ4Fh.js",
+        "bytes": 772005,
+        "sha256": "1d33b5350911486e805360d7a1326931c28c7f5e541de0605f5ca5aeace5e62c"
+      }
+    ],
+    "status": "PASS"
+  },
+  "backend_regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "1",
+    "tests": "365",
+    "time": "246.225",
+    "timestamp": "2026-11-30T00:59:31.972133+05:30",
+    "hostname": "Keyur-Pandya",
+    "passed": 364,
+    "prior_case_identities_preserved": 362,
+    "reused": true,
+    "rerun_during_finalization": false
+  },
+  "backend_source_changes_during_finalization": false,
+  "backend_targeted_tests_passed": 3,
+  "frontend_url": "http://localhost:5173",
+  "backend_url": "http://127.0.0.1:8000",
+  "startup": "Start-JudgeBreakPoint.cmd",
+  "startup_reused_existing_servers": true,
+  "additional_hosted_LLM_calls": 0,
+  "GPU_work": false,
+  "live_enabled": false,
+  "refinements": [
+    "Strict D > delta shortcut with inclusive general ranges explicitly labeled",
+    "Overlapping snapshot totals explicit",
+    "Modal focus, disclosure trap, scroll lock and focus restoration"
+  ],
+  "limitations": [
+    "Main JavaScript chunk about 772 kB (227 kB gzip); Vite advisory retained.",
+    "PNG/SVG format records retain separate previews and safe pagination; grouping deferred.",
+    "Final automated responsive/console coverage focuses on Experiment Management and affected modal/filter paths; other page journeys and approved screenshots reused.",
+    "References unverified; difficulty proposals unvalidated; no independent correctness labels or validated judge-failure claim.",
+    "LIVE intentionally disabled and untested; device/batch overrides and supporting source evidence unavailable through this API."
+  ],
+  "remaining_blockers": [],
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK09_REVIEW.zip"
+}

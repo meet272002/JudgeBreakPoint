@@ -1,0 +1,435 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "LIVE disabled; no transformer startup",
+      "passed": true
+    },
+    {
+      "name": "Sheshnag information remains local and deferred",
+      "passed": true
+    },
+    {
+      "name": "Canonical 200 actual records preserved",
+      "passed": true
+    },
+    {
+      "name": "New persistence completes three jobs/two attempts",
+      "passed": true
+    },
+    {
+      "name": "Foreground status remains queryable during execution",
+      "passed": true
+    },
+    {
+      "name": "Existing sanitized execution logs retained",
+      "passed": true
+    },
+    {
+      "name": "Result retrieval preserves synthetic provenance",
+      "passed": true
+    },
+    {
+      "name": "Completed resume repeats no successes/attempts",
+      "passed": true
+    },
+    {
+      "name": "Checkpoint v2 and attempt event journal used",
+      "passed": true
+    }
+  ],
+  "requests": [
+    {
+      "path": "/health",
+      "status": 200,
+      "ms": 171.83000000659376
+    },
+    {
+      "path": "/providers/sheshnag",
+      "status": 200,
+      "ms": 5.3094999748282135
+    },
+    {
+      "path": "/experiments/task05/results?limit=100",
+      "status": 200,
+      "ms": 112.75089997798204
+    },
+    {
+      "path": "/experiments",
+      "status": 201,
+      "ms": 212.89439999964088
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 440.57999999495223
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 58.958299981895834
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 29.579099966213107
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 28.099300048779696
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 25.925600028131157
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.11599999666214
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.812700004782528
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 25.913899997249246
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 50.54660001769662
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 28.79650000249967
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 32.19209995586425
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 26.274000003468245
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 34.541199973318726
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.731700002215803
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 28.62330002244562
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 65.14020002214238
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 34.57299998262897
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 29.049300006590784
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.25190001586452
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.823099999688566
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.473799959290773
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 26.031200017314404
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 22.418800042942166
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 24.635799985844642
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 27.62719994643703
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 28.00529997330159
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 18.612999992910773
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.562999966088682
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 33.7747999583371
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 36.708999949041754
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.534300012513995
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.43900001142174
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 87.6628999831155
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 26.299400022253394
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 48.1533000129275
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 31.262300035450608
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 26.71649999683723
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.128799977712333
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 22.218699974473566
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 20.45630000066012
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 27.699600032065064
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 30.44110001064837
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 46.59220000030473
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 23.764399986248463
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 22.255699965171516
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 31.923600006848574
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 36.00459999870509
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 33.46459998283535
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 25.109899987000972
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 66.00970000727102
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 30.724400014150888
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 172.55519999889657
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 113.02439996507019
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 96.48920001927763
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 85.57970001129434
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 29.97460000915453
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 140.90360002592206
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 110.18479999620467
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 19.494400010444224
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/run",
+      "status": 200,
+      "ms": 4713.716299971566
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 147.8574999491684
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 32.418299990240484
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/logs",
+      "status": 200,
+      "ms": 8.355700003448874
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/results",
+      "status": 200,
+      "ms": 26.127699995413423
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/metrics",
+      "status": 200,
+      "ms": 26.099400012753904
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/resume",
+      "status": 200,
+      "ms": 92.17069996520877
+    },
+    {
+      "path": "/experiments/api_checkpoint_task11b/status",
+      "status": 200,
+      "ms": 35.61650001211092
+    }
+  ],
+  "foreground_status_observations": 60,
+  "final_status": {
+    "experiment_id": "api_checkpoint_task11b",
+    "config_fingerprint": "945d0575929c0d3ef509709f694c30f731dbaa14aa438dd4a693423ad23a0572",
+    "lifecycle": "COMPLETED",
+    "foreground_active": false,
+    "jobs": {
+      "planned": 3,
+      "completed": 3,
+      "pending": 0,
+      "failed": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "states": {
+        "SUCCEEDED": 3
+      },
+      "quota_wait_seconds": 0.0
+    },
+    "attempts": 2,
+    "unknown_outcomes": 0,
+    "quota_wait_scope": "SIMULATED_FOR_MOCK",
+    "recovery_required": false,
+    "provenance": {
+      "execution_kind": "MOCK",
+      "experiment_mode": "EXPLORATORY_UNREVIEWED",
+      "synthetic": true,
+      "reference_status": "MOCK_ONLY",
+      "human_correctness_labels": "UNAVAILABLE",
+      "validated_judge_failure": false,
+      "limitations": [
+        "Deterministic mocked provider/encoder outputs; not research evidence."
+      ]
+    }
+  },
+  "hosted_calls": 0,
+  "institution_calls": 0,
+  "scope": "Actual localhost HTTP against isolated SQL copy; one explicit MOCK execution and completed resume"
+}

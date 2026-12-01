@@ -1,0 +1,18 @@
+
+> judgebreakpoint-dashboard@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 2199 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.58 kB │ gzip:   0.38 kB
+dist/assets/index-Dxm5eRxF.css   19.36 kB │ gzip:   5.15 kB
+dist/assets/index-wJW7tP48.js   772.57 kB │ gzip: 226.85 kB
+✓ built in 31.15s
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

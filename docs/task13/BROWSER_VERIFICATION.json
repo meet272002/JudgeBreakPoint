@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "synthetic": false,
+  "actual_institution_calls": 0,
+  "hosted_completions": 0,
+  "checks": [
+    {
+      "name": "Recovery snapshot is selectable as controlled answers",
+      "passed": true
+    },
+    {
+      "name": "Actual recovery charts render",
+      "passed": true
+    },
+    {
+      "name": "Controlled unreviewed provenance is visible",
+      "passed": true
+    },
+    {
+      "name": "Unavailable human error and breakpoint remain explicit",
+      "passed": true
+    },
+    {
+      "name": "Controlled categories are visible",
+      "passed": true
+    },
+    {
+      "name": "Draft answer detail and judge rubric are accessible",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task13/results?limit=100",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task12/results?limit=1",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task05/results?limit=1",
+      "passed": true
+    },
+    {
+      "name": "Original, TASK12 and recovery counts remain separate",
+      "passed": true
+    },
+    {
+      "name": "Actual category/score provenance is retained",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task13/metrics",
+      "passed": true
+    },
+    {
+      "name": "Scientific eligibility retrieved from saved metrics",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task13/artifacts?limit=100",
+      "passed": true
+    },
+    {
+      "name": "Research figures are exposed",
+      "passed": true
+    },
+    {
+      "name": "Actual figure download succeeds",
+      "passed": true
+    },
+    {
+      "name": "HTTP /health",
+      "passed": true
+    },
+    {
+      "name": "Web execution stays LIVE disabled",
+      "passed": true
+    },
+    {
+      "name": "No browser exceptions or console errors",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "screenshots": 3,
+  "recovery_records": 217,
+  "prior_snapshot_records": 205,
+  "canonical_records": 200
+}

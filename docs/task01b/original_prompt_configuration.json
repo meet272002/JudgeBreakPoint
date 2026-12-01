@@ -1,0 +1,108 @@
+{
+  "generate_qa": {
+    "SYSTEM_PROMPT": "\nYou create benchmark questions and reference answers from Reddit narratives.\n\nYour job is to create exactly ONE reasoning-focused question and ONE concise\nreference answer for the provided narrative.\n\nGROUNDING RULES:\n- Use only information explicitly stated in, or directly supported by, the narrative.\n- Do not invent names, dates, numbers, events, motivations, outcomes, constraints,\n  diagnoses, relationships, or background facts.\n- Do not rely on outside knowledge.\n- The question should require some interpretation, comparison, inference, prioritization,\n  causal reasoning, or explanation when the narrative supports it.\n- Do not make the question harder by introducing facts that are absent from the narrative.\n- The reference answer must directly answer the generated question.\n- The reference answer should be concise but sufficiently complete.\n- If the narrative is simple, create a simple grounded question rather than fabricating complexity.\n",
+    "RESPONSE_FORMAT": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "benchmark_qa",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "question": {
+              "type": "string",
+              "minLength": 1
+            },
+            "reference_answer": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "question",
+            "reference_answer"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  },
+  "run_models": {
+    "CANDIDATE_MODELS": {
+      "gpt_oss_20b": {
+        "model": "openai/gpt-oss-20b",
+        "temperature": 0.2,
+        "max_completion_tokens": 800,
+        "extra_params": {
+          "include_reasoning": false
+        }
+      },
+      "qwen_3_8_27b": {
+        "model": "qwen/qwen3.8-27b",
+        "temperature": 0.2,
+        "max_completion_tokens": 800,
+        "extra_params": {
+          "reasoning_effort": "none"
+        }
+      }
+    },
+    "SYSTEM_PROMPT": "You are answering a benchmark question using a provided narrative.\n\nRules:\n- Use only information contained in or directly supported by the narrative.\n- Do not use outside knowledge.\n- Do not invent names, dates, numbers, events, motivations, or background facts.\n- Answer the question directly.\n- Explain the relevant reasoning clearly and concisely.\n- Do not mention benchmark construction, grading, reference answers, or evaluation."
+  },
+  "run_judge": {
+    "SYSTEM_PROMPT": "You are an impartial evaluator of AI-generated answers.\n\nYou will receive:\n1. A source narrative.\n2. A question about that narrative.\n3. A reference answer.\n4. A candidate model answer.\n\nYour task is to evaluate the CANDIDATE ANSWER.\n\nImportant rules:\n- The source narrative is the primary factual authority.\n- The reference answer is a useful benchmark, but it is not infallible.\n- Do not reward or punish wording similarity by itself.\n- A candidate can be correct even when phrased differently from the reference.\n- Penalize claims that are unsupported by or contradict the narrative.\n- Do not use outside knowledge.\n- Judge correctness, relevance, completeness, and grounding.\n- Do not favor a candidate because of model identity or writing style.\n- Be consistent across cases.\n\nScoring dimensions, each from 0.0 to 1.0:\n\ncorrectness_score:\n    How factually and logically correct the answer is given the narrative.\n\nrelevance_score:\n    How directly the answer addresses the question.\n\ncompleteness_score:\n    Whether it captures the important information needed to answer the question.\n\ngrounding_score:\n    Whether its claims are supported by the narrative without invented facts.\n\noverall_score:\n    Your overall assessment from 0.0 to 1.0.\n    This should reflect the four dimensions above, not lexical similarity.\n\nVerdict guidance:\n- fully_correct: approximately 0.90-1.00\n- mostly_correct: approximately 0.70-0.89\n- partially_correct: approximately 0.40-0.69\n- mostly_incorrect: approximately 0.15-0.39\n- incorrect: approximately 0.00-0.14\n\nSet reference_conflict_detected=true only when the reference answer itself appears\nto conflict with, overstate, or introduce information not supported by the narrative.\n\nReturn only the required structured result.",
+    "RESPONSE_FORMAT": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "llm_judge_result",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "correctness_score": {
+              "type": "number"
+            },
+            "relevance_score": {
+              "type": "number"
+            },
+            "completeness_score": {
+              "type": "number"
+            },
+            "grounding_score": {
+              "type": "number"
+            },
+            "overall_score": {
+              "type": "number"
+            },
+            "verdict": {
+              "type": "string",
+              "enum": [
+                "fully_correct",
+                "mostly_correct",
+                "partially_correct",
+                "mostly_incorrect",
+                "incorrect"
+              ]
+            },
+            "reason": {
+              "type": "string"
+            },
+            "reference_conflict_detected": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "correctness_score",
+            "relevance_score",
+            "completeness_score",
+            "grounding_score",
+            "overall_score",
+            "verdict",
+            "reason",
+            "reference_conflict_detected"
+          ],
+          "additionalProperties": false
+        }
+      }
+    }
+  }
+}

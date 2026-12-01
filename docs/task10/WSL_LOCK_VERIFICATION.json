@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "system": "Linux",
+  "competing_writer_rejected": true,
+  "lock_released": true,
+  "accepted_checkpoint": {
+    "planned": 400,
+    "completed": 400,
+    "pending": 0,
+    "failed": 0,
+    "blocked": 0,
+    "unknown": 0,
+    "states": {
+      "SUCCEEDED": 400
+    },
+    "quota_wait_seconds": 0.0
+  },
+  "executed_jobs": 0,
+  "hosted_calls": 0
+}

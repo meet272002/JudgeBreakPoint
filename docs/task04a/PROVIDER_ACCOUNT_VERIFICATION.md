@@ -1,0 +1,13 @@
+# Provider/account verification
+
+Credential configuration: **ABSENT**. Authenticated metadata requests: **0**. Provider completion attempts: **0**. Account access, active model entitlement and account RPM/RPD/TPM/TPD remain unverified. No key value, prefix, suffix or length was exposed.
+
+Configure the key privately in B:/MLSE/JudgeBreakPoint/.env using GROQ_API_KEY. Obtain/manage it through [Groq API Keys](https://console.groq.com/keys); do not send it in chat or put it in the experiment directory, review CSV or archive. The local SDK loads the root .env and sets max_retries=0. Credential presence is not a successful account check.
+
+The public [Groq model documentation](https://console.groq.com/docs/models) was inspected on 28 November 2026 and lists the proposed IDs. Published limits, reasoning/schema support and parameters remain recorded in TASK03B/provider capability configuration. They do not establish this account's availability, quota or successful completion compatibility. No replacement model was selected. CPU encoding is available locally; GPU is not a smoke prerequisite.
+
+Archive screening detected credential-like content in local .env.example. That file is not loaded by the SDK and is excluded from the TASK04A archive. The original is preserved and its value was not printed or sent to a provider. Privately place the intended key in root .env and restore the example to a harmless placeholder before tracking/sharing it. The previously built TASK03B archive contains a different .env.example hash; this finding is about the current local file, not evidence that its present value was packaged in that earlier ZIP.
+
+After separate explicit owner approval, a non-completion Groq models.list metadata request may test account access and the three proposed IDs. It sends no narratives. It may not reveal account quotas; obtain those from actual account/console evidence. Never infer quota headroom from the public developer-plan examples. Record account-evidence time, active IDs and applicable limits with private credentials excluded. Approval for this metadata check does not authorize completions.
+
+Blank permission/usage/owner templates are in review_package. They contain no approved status, owner/reviewer identity or timestamp. Usage must explicitly cover adoption and external processing of the exact five accepted cases. Exact run approval must match the final config digest, accepted manifest and 40-attempt budget. Faculty/institutional approval is a separate requirement only if the owner/institution identifies one; none has been supplied or invented. Reddit's source block remains unchanged.

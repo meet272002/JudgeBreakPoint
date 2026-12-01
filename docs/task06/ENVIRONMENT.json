@@ -1,0 +1,80 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "logical_processors": 16,
+  "physical_total_bytes": 16790884352,
+  "physical_available_bytes_at_inspection": 1810726912,
+  "disk_free_bytes": 24187232256,
+  "nvidia_smi_query": "NVIDIA GeForce RTX 4050 Laptop GPU, 610.91, 6141, 5920, 0, 0",
+  "nvidia_fields": [
+    "name",
+    "driver_version",
+    "memory_total_MiB",
+    "memory_free_MiB",
+    "memory_used_MiB",
+    "utilization_percent"
+  ],
+  "pinned_model_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "pinned_model_files": [
+    {
+      "path": "config.json",
+      "bytes": 571
+    },
+    {
+      "path": "config_sentence_transformers.json",
+      "bytes": 116
+    },
+    {
+      "path": "model.safetensors",
+      "bytes": 437971872
+    },
+    {
+      "path": "modules.json",
+      "bytes": 349
+    },
+    {
+      "path": "README.md",
+      "bytes": 11612
+    },
+    {
+      "path": "sentence_bert_config.json",
+      "bytes": 53
+    },
+    {
+      "path": "special_tokens_map.json",
+      "bytes": 239
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 466021
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 363
+    },
+    {
+      "path": "vocab.txt",
+      "bytes": 231536
+    },
+    {
+      "path": "1_Pooling/config.json",
+      "bytes": 190
+    }
+  ],
+  "model_redownloads": 0,
+  "WMI": "Win32_Processor and Win32_OperatingSystem denied; registry and GlobalMemoryStatusEx used instead",
+  "user_task_sha256": "3fa366036f228503fd5481451157ce8a9442ca4aff4ce96b0155dc9c3e472831",
+  "CPU_performance_counter_point_sample": {
+    "reported_frequency_MHz": 2001,
+    "processor_performance_percent": 65.82067109769905,
+    "sample_local_time": "2026-11-29T12:06:17+05:30",
+    "scope": "Single host aggregate counter observation, not sustained clock/thermal control"
+  },
+  "process_controls_read_only_probe": {
+    "job_cpu_rate_query_success": true,
+    "job_cpu_rate_flags": 0,
+    "job_cpu_rate_value": 0,
+    "affinity_mask": 65535,
+    "affinity_logical_processors": 16,
+    "scope": "Probe process; no affinity, priority or power settings changed"
+  }
+}

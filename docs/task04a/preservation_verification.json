@@ -1,0 +1,19 @@
+{
+  "initial_file_count": 861,
+  "missing_original_files": 0,
+  "changed_baseline_files": [
+    "Scripts/api.py",
+    "Scripts/experiment_preflight.py",
+    "Scripts/runtime.py",
+    "Scripts/run_experiment.py",
+    "Scripts/dataset/annotation.py",
+    ".gitignore",
+    "README.md"
+  ],
+  "all_prior_216_tests_unchanged": true,
+  "all_prior_reports_and_fifty_drafts_unchanged": true,
+  "production_prompts_unchanged": true,
+  "dependencies_unchanged": true,
+  "commit": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92",
+  "git_status": " M .gitignore\n M Scripts/compute_similarity.py\n M Scripts/generate_cases.py\n M Scripts/generate_qa.py\n M Scripts/get_data.py\n M Scripts/merge_results.py\n M Scripts/preprocess_data.py\n M Scripts/run_judge.py\n M Scripts/run_models.py\n M run_pipeline.py\n?? .env.example\n?? PROJECT_HANDOVER.md\n?? README.md\n?? Scripts/__init__.py\n?? Scripts/analysis/\n?? Scripts/analyze_results.py\n?? Scripts/api.py\n?? Scripts/attempt_budget.py\n?? Scripts/common.py\n?? Scripts/dataset/\n?? Scripts/evaluation.py\n?? Scripts/experiment_preflight.py\n?? Scripts/freeze_benchmark.py\n?? Scripts/identity.py\n?? Scripts/prepare_dataset.py\n?? Scripts/prompts.py\n?? Scripts/provider_capabilities.py\n?? Scripts/review_challenges.py\n?? Scripts/review_dataset.py\n?? Scripts/run_experiment.py\n?? Scripts/runtime.py\n?? benchmarks/\n?? config/\n?? docs/\n?? pytest.ini\n?? requirements-dev.txt\n?? requirements-lock-windows-cpu.txt\n?? requirements.txt\n?? tests/\n"
+}

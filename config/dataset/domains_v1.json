@@ -1,0 +1,53 @@
+{
+  "version": "domain-v1",
+  "method": "heuristic_subreddit_mapping",
+  "domains": {
+    "finance": [
+      "personalfinance",
+      "financialindependence",
+      "investing"
+    ],
+    "technology": [
+      "programming",
+      "technology",
+      "apple",
+      "buildapc"
+    ],
+    "career": [
+      "careerguidance",
+      "jobs",
+      "careeradvice"
+    ],
+    "education": [
+      "college",
+      "teachers",
+      "learnprogramming"
+    ],
+    "relationships": [
+      "relationships",
+      "relationship_advice"
+    ],
+    "consumer_decisions": [
+      "buyitforlife",
+      "frugal"
+    ],
+    "travel": [
+      "travel",
+      "solotravel"
+    ],
+    "entertainment": [
+      "gaming",
+      "movies",
+      "books",
+      "music"
+    ],
+    "general_reasoning": [
+      "askreddit"
+    ],
+    "unknown": []
+  },
+  "ambiguous": [
+    "advice"
+  ],
+  "confidence": "No numerical probability; mapping proposes a domain, not verified content classification."
+}

@@ -1,0 +1,51 @@
+{
+  "checked_at_utc": "2026-11-29T04:18:52.237433+00:00",
+  "method": "Authenticated models.list plus read-only signed-in Chrome console observations",
+  "current_plan": "Free",
+  "current_plan_displayed_price": "$0",
+  "billing_statement": "Projected cost calculation as if you were enrolled in billing. You will not be billed until you upgrade.",
+  "projected_monthly_cost_displayed_usd": 0.01,
+  "projected_cost_is_invoice": false,
+  "model_availability": {
+    "checked_at_utc": "2026-11-29T04:15:22.913479+00:00",
+    "completion_calls": 0,
+    "status": "PASS",
+    "http_status": 200,
+    "available_model_ids": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "qwen/qwen3.8-27b"
+    ],
+    "missing_model_ids": [],
+    "wall_seconds": 3.062304999999469
+  },
+  "limits": {
+    "openai/gpt-oss-120b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "openai/gpt-oss-20b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "qwen/qwen3.8-27b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    }
+  },
+  "project_override": "No custom rate limits set for this project.",
+  "usage_caveat": "Console charts do not expose exact remaining daily totals in accessibility text; account data may lag 15 minutes. Conservatively charge 20,000 tokens and 30 requests per model before this run, including TASK04A and buffer. Actual response headers can only tighten remaining capacity.",
+  "evidence_urls": [
+    "https://console.groq.com/settings/billing/plans",
+    "https://console.groq.com/settings/limits",
+    "https://console.groq.com/settings/project/limits",
+    "https://console.groq.com/settings/organization/usage?tab=activity"
+  ],
+  "paid_upgrade_performed": false
+}

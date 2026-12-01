@@ -1,0 +1,73 @@
+{
+  "variant": "optimized",
+  "requested_completions": 9999,
+  "repeat": 1,
+  "input_sha256": "0b6b22f57c58ab112af52b272bbda62710117314f264d3ffdc00dd396e3004e9",
+  "planned_candidates": 3333,
+  "planned_judges": 6666,
+  "planned_semantics": 3333,
+  "planned_jobs": 13332,
+  "completed_candidates": 3333,
+  "completed_judges": 6666,
+  "completed_semantics": 3333,
+  "completed_completions": 9999,
+  "completed_jobs": 13332,
+  "failed_jobs": 0,
+  "unknown_jobs": 0,
+  "pending_jobs": 0,
+  "blocked_jobs": 0,
+  "duplicate_successes": 0,
+  "provider_attempts": 9999,
+  "scheduling_wall_seconds": 226.61337610002374,
+  "initialization_seconds": 2.6122145000263117,
+  "callback_seconds": 64.42944660171634,
+  "prepare_calls": 13332,
+  "prepare_seconds": 0.05174810206517577,
+  "components_seconds": {
+    "other_serialization": 1.9775374105665833,
+    "other_python_fsync": 31.683333794178907,
+    "other_replace": 0.0021141000324860215,
+    "output_serialization": 1.1815141018014401,
+    "output_python_fsync": 31.906401599000674,
+    "output_replace": 16.788323196175043,
+    "output_publication": 68.42079839878716
+  },
+  "atomic_publications": {
+    "output_publication": 13332
+  },
+  "serialized_publication_bytes": {
+    "output": 28768890
+  },
+  "simulated_service_seconds": 2499.75,
+  "simulated_quota_wait_seconds": 4165.75,
+  "simulated_elapsed_seconds": 6665.5,
+  "software_completions_per_second": 44.12360899467202,
+  "stopped": false,
+  "synthetic": true,
+  "hosted_calls": 0,
+  "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+  "incremental_checkpoint": {
+    "serialization_seconds": 2.915147300634999,
+    "rows_written": 63325,
+    "serialized_bytes": 11554149,
+    "commit_including_sync_seconds": 66.65482838923344,
+    "commits": 33331,
+    "publication_seconds": 74.09239579376299
+  },
+  "attempt_journal": {
+    "serialization_seconds": 1.824979507829994,
+    "fsync_seconds": 31.835215707018506,
+    "events": 19998,
+    "bytes": 13847140,
+    "publication_seconds": 51.51761800277745
+  },
+  "merge_seconds": 3.3137177000171505,
+  "analysis_seconds": 3.4655324000050314,
+  "database_seconds": 1.1980770000373013,
+  "merged_records": 6666,
+  "database_records": 6666,
+  "end_to_end_wall_seconds": 235.29103570000734,
+  "peak_rss_bytes": 212815872,
+  "storage_bytes": 122663365,
+  "status": "COMPLETED"
+}

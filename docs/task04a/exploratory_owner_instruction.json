@@ -1,0 +1,23 @@
+{
+  "source_type": "EXPLICIT_PROJECT_OWNER_INSTRUCTION",
+  "instruction_sha256": "f7f87868319f40349b97bd3b31df472a863f78ee0ed9903370cfef66323a1720",
+  "source_description": "TASK 04A - Optimized Resumption and First Live Exploratory Experiment, owner-provided attachment f2ddf07f-bfd5-4b6b-afb2-9551d8ca31af",
+  "config_sha256": "e715f741446f49b8135e464f6328b45d6892fded63a39fca6fcc06b8d7367adf",
+  "dataset_manifest_id": "6838bff43b08f85f3839f88ed3add7f3cadf4db9a55c849c785c509f888682dc",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "allows_external_api": true,
+  "free_only": true,
+  "max_provider_attempts": 40,
+  "nominal_completions": 20,
+  "case_ids": [
+    "AUTHORED_V1_F03_A",
+    "AUTHORED_V1_F07_B",
+    "AUTHORED_V1_F05_B",
+    "AUTHORED_V1_F19_B",
+    "AUTHORED_V1_F18_B"
+  ],
+  "reference_generation_calls": 0,
+  "human_reviews_deferred": true,
+  "interpretation": "Agent-transcribed explicit instruction; not a human signature, review, or independent reference validation.",
+  "technical_preparation_note": "Input planning allowance adjusted to 4096 for selected short cases under delegated routine decisions; model parameters, prompts and 20/40 workload unchanged."
+}

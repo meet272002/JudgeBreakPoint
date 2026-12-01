@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "completed_jobs": 20,
+  "simulated_attempts": 20,
+  "status_requests": 100,
+  "active_status_observations": 95,
+  "max_observed_attempts": 19,
+  "wall_seconds": 6.462467400007881,
+  "foreground_request_tracked": true,
+  "concurrent_status_readers": 5,
+  "hosted_calls": 0
+}

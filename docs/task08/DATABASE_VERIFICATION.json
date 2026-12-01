@@ -1,0 +1,891 @@
+{
+  "status": "COMPLETED",
+  "task": "TASK08",
+  "date": "2026-11-30",
+  "timezone": "Asia/Calcutta",
+  "schema": {
+    "version": 1,
+    "total_tables": 13,
+    "data_tables": 12,
+    "migration_tables": 1,
+    "WAL": true,
+    "busy_timeout_ms": 2000,
+    "foreign_keys": true,
+    "authority": "Files, durable ledgers and checkpoints; SQLite is a rebuildable projection"
+  },
+  "historical_integrity": {
+    "integrity_check": "ok",
+    "foreign_key_errors": [],
+    "schema_version": 1,
+    "journal_mode": "wal",
+    "counts": {
+      "datasets": 1,
+      "cases": 50,
+      "experiments": 3,
+      "candidate_outputs": 209,
+      "judge_evaluations": 408,
+      "semantic_comparisons": 209,
+      "evaluations": 408,
+      "jobs": 400,
+      "attempts": 324,
+      "metrics": 3,
+      "artifacts": 373,
+      "benchmarks": 1
+    }
+  },
+  "historical_snapshots": {
+    "task04a": {
+      "records": 10,
+      "all_merged_fields_exact": true,
+      "role_counts": {
+        "candidate_outputs": 10,
+        "judge_evaluations": 10,
+        "semantic_comparisons": 10,
+        "jobs": 0,
+        "attempts": 26
+      },
+      "config_fingerprint": "0d9ef7dde31d2caa1b6d19a856feb3d86ecd9ff200da229fbcf85e600bbe7b51"
+    },
+    "task04b": {
+      "records": 198,
+      "all_merged_fields_exact": true,
+      "role_counts": {
+        "candidate_outputs": 99,
+        "judge_evaluations": 198,
+        "semantic_comparisons": 99,
+        "jobs": 0,
+        "attempts": 295
+      },
+      "config_fingerprint": "c2a8ba8ca64969adac8959798454620fd8ee3e83e05a41ea1d2d4784d9672eec"
+    },
+    "task05": {
+      "records": 200,
+      "all_merged_fields_exact": true,
+      "role_counts": {
+        "candidate_outputs": 100,
+        "judge_evaluations": 200,
+        "semantic_comparisons": 100,
+        "jobs": 400,
+        "attempts": 3
+      },
+      "config_fingerprint": "4b832f5c753b95ec15d4fd558018fba6e35d173331e35026e29c36578f42f32e"
+    }
+  },
+  "canonical_records_exact": 200,
+  "overlapping_snapshots_not_independent": true,
+  "import_idempotent": true,
+  "final_import_verification": {
+    "integrity_and_counts_identical": true,
+    "first_import_seconds": 5.585265600006096,
+    "second_import_seconds": 4.692249199957587,
+    "idempotent": true,
+    "watched_sources": "Structured publications only; artifact metadata refreshed on explicit import"
+  },
+  "interrupted_import_rollback": "PASS",
+  "backup_restore": "PASS",
+  "transactional_rebuild": "PASS",
+  "foreign_key_and_uniqueness_enforcement": "PASS",
+  "transaction_rollback": "PASS",
+  "SQL_injection_resistance": "PASS",
+  "stale_projection_reconciliation": "PASS",
+  "warm_pagination_without_JSONL_read": "PASS",
+  "historical_files_preserved": 1056,
+  "provider_integration_sha256": "a2fa2468fde72f74f3d0528b8f19a2dfe75adc9bb2774da75e1b31ad494e9158",
+  "actual_HTTP": {
+    "status": "PASS",
+    "checks": [
+      {
+        "check": "/api/v1/health HTTP status",
+        "passed": true
+      },
+      {
+        "check": "live disabled",
+        "passed": true
+      },
+      {
+        "check": "/openapi.json HTTP status",
+        "passed": true
+      },
+      {
+        "check": "all 22 REST operations preserved",
+        "passed": true
+      },
+      {
+        "check": "OpenAPI contracts unchanged",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/datasets HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/datasets/authored_v1 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/datasets/authored_v1/cases?limit=2&offset=1 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "dataset page",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/datasets/authored_v1/cases?domain=technology&reasoning=constraint_satisfaction&limit=2 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments HTTP status",
+        "passed": true
+      },
+      {
+        "check": "snapshots separate",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task04a HTTP status",
+        "passed": true
+      },
+      {
+        "check": "task04a count",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task04b HTTP status",
+        "passed": true
+      },
+      {
+        "check": "task04b count",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "task05 count",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=100&offset=0 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=100&offset=100 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "all 200 returned rows exactly match source and stable order",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0.1&disagreement_max=0.9&limit=5 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?candidate=%27+OR+1%3D1+--&limit=5 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "injection treated as literal",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/metrics HTTP status",
+        "passed": true
+      },
+      {
+        "check": "saved metrics",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/status HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/benchmarks/task06 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/api_task08_http_191ab3e172/run HTTP status",
+        "passed": true
+      },
+      {
+        "check": "mock foreground completed",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/api_task08_http_191ab3e172/status HTTP status",
+        "passed": true
+      },
+      {
+        "check": "persisted job/attempt status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/api_task08_http_191ab3e172/results HTTP status",
+        "passed": true
+      },
+      {
+        "check": "mock provenance remains separate",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/api_task08_http_191ab3e172/resume HTTP status",
+        "passed": true
+      },
+      {
+        "check": "completed resume does not repeat attempts",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      },
+      {
+        "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+        "passed": true
+      }
+    ],
+    "checks_passed": 47,
+    "requests": [
+      {
+        "path": "/api/v1/health",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 240.94699998386204
+      },
+      {
+        "path": "/openapi.json",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 137.53350003389642
+      },
+      {
+        "path": "/api/v1/datasets",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 24.715200008358806
+      },
+      {
+        "path": "/api/v1/datasets/authored_v1",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 23.967399960383773
+      },
+      {
+        "path": "/api/v1/datasets/authored_v1/cases?limit=2&offset=1",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 30.379300005733967
+      },
+      {
+        "path": "/api/v1/datasets/authored_v1/cases?domain=technology&reasoning=constraint_satisfaction&limit=2",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 54.27090002922341
+      },
+      {
+        "path": "/api/v1/experiments",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 153.80390000063926
+      },
+      {
+        "path": "/api/v1/experiments/task04a",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 41.19580000406131
+      },
+      {
+        "path": "/api/v1/experiments/task04b",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 48.597400018479675
+      },
+      {
+        "path": "/api/v1/experiments/task05",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 67.93750001816079
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=100&offset=0",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 149.09790002275258
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=100&offset=100",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 98.5849000280723
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 60.1794000249356
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0.1&disagreement_max=0.9&limit=5",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 76.61129999905825
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?candidate=%27+OR+1%3D1+--&limit=5",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 60.35029998747632
+      },
+      {
+        "path": "/api/v1/experiments/task05/metrics",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 50.52839999552816
+      },
+      {
+        "path": "/api/v1/experiments/task05/status",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 49.566400004550815
+      },
+      {
+        "path": "/api/v1/benchmarks/task06",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 43.248699977993965
+      },
+      {
+        "path": "/api/v1/experiments",
+        "method": "POST",
+        "status": 201,
+        "latency_ms": 379.72839997382835
+      },
+      {
+        "path": "/api/v1/experiments/api_task08_http_191ab3e172/run",
+        "method": "POST",
+        "status": 200,
+        "latency_ms": 5705.712599970866
+      },
+      {
+        "path": "/api/v1/experiments/api_task08_http_191ab3e172/status",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 65.88359997840598
+      },
+      {
+        "path": "/api/v1/experiments/api_task08_http_191ab3e172/results",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 45.70600000442937
+      },
+      {
+        "path": "/api/v1/experiments/api_task08_http_191ab3e172/resume",
+        "method": "POST",
+        "status": 200,
+        "latency_ms": 182.35919997096062
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 106.0283999540843
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 98.64839998772368
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 86.15970000391826
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 67.81119998777285
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 72.64630001736805
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 74.07899998361245
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 69.29319998016581
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 73.21810000576079
+      },
+      {
+        "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+        "method": "GET",
+        "status": 200,
+        "latency_ms": 81.66580001125112
+      }
+    ],
+    "request_count": 32,
+    "warm_result_latency_ms": {
+      "median": 74.07899998361245,
+      "p95": 106.0283999540843,
+      "samples": [
+        106.0283999540843,
+        98.64839998772368,
+        86.15970000391826,
+        67.81119998777285,
+        72.64630001736805,
+        74.07899998361245,
+        69.29319998016581,
+        73.21810000576079,
+        81.66580001125112
+      ]
+    },
+    "LLM_completion_calls": 0,
+    "live_enabled": false,
+    "mock_experiment_id": "api_task08_http_191ab3e172",
+    "OpenAPI_unchanged": true
+  },
+  "operational_integrity": {
+    "integrity_check": "ok",
+    "foreign_key_errors": [],
+    "schema_version": 1,
+    "journal_mode": "wal",
+    "counts": {
+      "datasets": 1,
+      "cases": 50,
+      "experiments": 5,
+      "candidate_outputs": 209,
+      "judge_evaluations": 408,
+      "semantic_comparisons": 209,
+      "evaluations": 410,
+      "jobs": 406,
+      "attempts": 328,
+      "metrics": 5,
+      "artifacts": 375,
+      "benchmarks": 1
+    }
+  },
+  "operational_provenance_counts": {
+    "experiments": {
+      "ACTUAL": 3,
+      "MOCK": 2
+    },
+    "evaluations": {
+      "ACTUAL": 408,
+      "MOCK": 2
+    }
+  },
+  "private_database_payload_credential_scan": "PASS",
+  "backup_CLI": "PASS",
+  "rebuild_CLI": "PASS",
+  "synthetic_performance": [
+    {
+      "record_count": 200,
+      "provenance": "SYNTHETIC_DATABASE_ONLY_NO_INFERENCE",
+      "import_seconds": 0.04571219999343157,
+      "database_bytes": 364544,
+      "source_file_bytes": 104870,
+      "queries": {
+        "first_page": {
+          "median_ms": 6.889300013426691,
+          "p95_ms": 11.567100009415299,
+          "samples_ms": [
+            11.567100009415299,
+            6.8159999791532755,
+            8.146999985910952,
+            6.915200036019087,
+            6.412999995518476,
+            6.495999987237155,
+            6.356299971230328,
+            6.889300013426691,
+            7.1353999665006995
+          ]
+        },
+        "deep_page": {
+          "median_ms": 7.9842000268399715,
+          "p95_ms": 8.575899992138147,
+          "samples_ms": [
+            8.525900018867105,
+            7.875300012528896,
+            8.575899992138147,
+            7.677900022827089,
+            8.109699992928654,
+            7.9842000268399715,
+            7.4075000011362135,
+            7.504999986849725,
+            8.232699998188764
+          ]
+        },
+        "model_filter": {
+          "median_ms": 7.851900008972734,
+          "p95_ms": 8.570100006181747,
+          "samples_ms": [
+            6.549100042320788,
+            7.748599979095161,
+            8.338100044056773,
+            7.25700001930818,
+            7.142400019802153,
+            8.570100006181747,
+            7.851900008972734,
+            8.414699987042695,
+            8.547000004909933
+          ]
+        },
+        "domain_reasoning_range": {
+          "median_ms": 6.964099942706525,
+          "p95_ms": 7.67770002130419,
+          "samples_ms": [
+            6.9138999679125845,
+            6.7959000007249415,
+            7.029100030194968,
+            7.67770002130419,
+            6.788900005631149,
+            6.964099942706525,
+            6.503799988422543,
+            7.466200040653348,
+            7.252299983520061
+          ]
+        }
+      },
+      "old_file_comparison": {
+        "fresh_parse_sort_page": {
+          "median_ms": 16.899599984753877,
+          "p95_ms": 18.298899987712502,
+          "samples_ms": [
+            18.298899987712502,
+            16.899599984753877,
+            13.670400017872453,
+            16.71989995520562,
+            17.46349997119978
+          ]
+        },
+        "warm_cached_sort_page": {
+          "median_ms": 0.9304999839514494,
+          "p95_ms": 1.5592999989166856,
+          "samples_ms": [
+            1.1261000181548297,
+            0.7727000047452748,
+            0.7586000137962401,
+            1.5592999989166856,
+            0.9304999839514494
+          ]
+        }
+      },
+      "query_plan": [
+        [
+          5,
+          0,
+          60,
+          "SEARCH evaluations USING INDEX evaluations_models (experiment_id=? AND candidate_model=? AND judge_model=?)"
+        ],
+        [
+          36,
+          0,
+          0,
+          "USE TEMP B-TREE FOR LAST TERM OF ORDER BY"
+        ]
+      ]
+    },
+    {
+      "record_count": 10000,
+      "provenance": "SYNTHETIC_DATABASE_ONLY_NO_INFERENCE",
+      "import_seconds": 1.1235357000259683,
+      "database_bytes": 10948608,
+      "source_file_bytes": 5286670,
+      "queries": {
+        "first_page": {
+          "median_ms": 14.565500023309141,
+          "p95_ms": 20.285400038119406,
+          "samples_ms": [
+            17.757499997969717,
+            15.788400021847337,
+            14.594000007491559,
+            12.805800011847168,
+            14.565500023309141,
+            14.285799989011139,
+            20.285400038119406,
+            14.33139998698607,
+            13.094199995975941
+          ]
+        },
+        "deep_page": {
+          "median_ms": 55.57490000501275,
+          "p95_ms": 56.98230001144111,
+          "samples_ms": [
+            54.830499982926995,
+            56.86539999442175,
+            56.83759995736182,
+            53.340099984779954,
+            55.57490000501275,
+            56.98230001144111,
+            56.67429999448359,
+            54.06400002539158,
+            53.4588000155054
+          ]
+        },
+        "model_filter": {
+          "median_ms": 39.334499975666404,
+          "p95_ms": 40.9114999929443,
+          "samples_ms": [
+            39.73620000761002,
+            40.9114999929443,
+            39.426299976184964,
+            37.3630000394769,
+            38.866100017912686,
+            37.26070001721382,
+            35.54640000220388,
+            39.334499975666404,
+            40.16449995106086
+          ]
+        },
+        "domain_reasoning_range": {
+          "median_ms": 21.304699999745935,
+          "p95_ms": 22.55749999312684,
+          "samples_ms": [
+            21.55610005138442,
+            21.304699999745935,
+            20.495700009632856,
+            22.55749999312684,
+            21.512100007385015,
+            21.823399991262704,
+            19.990200002212077,
+            18.36429996183142,
+            20.46259999042377
+          ]
+        }
+      },
+      "old_file_comparison": {
+        "fresh_parse_sort_page": {
+          "median_ms": 979.9094000482,
+          "p95_ms": 1132.2917999932542,
+          "samples_ms": [
+            979.9094000482,
+            1027.7367999660783,
+            961.271200038027,
+            902.251299994532,
+            1132.2917999932542
+          ]
+        },
+        "warm_cached_sort_page": {
+          "median_ms": 16.76139998016879,
+          "p95_ms": 21.431899978779256,
+          "samples_ms": [
+            16.76139998016879,
+            15.981299977283925,
+            16.139800020027906,
+            17.98210002016276,
+            21.431899978779256
+          ]
+        }
+      },
+      "query_plan": [
+        [
+          5,
+          0,
+          60,
+          "SEARCH evaluations USING INDEX evaluations_models (experiment_id=? AND candidate_model=? AND judge_model=?)"
+        ],
+        [
+          36,
+          0,
+          0,
+          "USE TEMP B-TREE FOR LAST TERM OF ORDER BY"
+        ]
+      ]
+    },
+    {
+      "record_count": 50000,
+      "provenance": "SYNTHETIC_DATABASE_ONLY_NO_INFERENCE",
+      "import_seconds": 4.228686499991454,
+      "database_bytes": 54263808,
+      "source_file_bytes": 26566670,
+      "queries": {
+        "first_page": {
+          "median_ms": 28.614899958483875,
+          "p95_ms": 39.79050001362339,
+          "samples_ms": [
+            39.79050001362339,
+            29.429999995045364,
+            29.176200041547418,
+            27.93290000408888,
+            28.739299974404275,
+            27.084500005003065,
+            28.04689999902621,
+            28.614899958483875,
+            27.01560000423342
+          ]
+        },
+        "deep_page": {
+          "median_ms": 252.22979998216033,
+          "p95_ms": 281.8214999861084,
+          "samples_ms": [
+            194.29590000072494,
+            256.285100011155,
+            252.22979998216033,
+            262.5489000347443,
+            245.02580001717433,
+            281.8214999861084,
+            260.2718999842182,
+            248.11799998860806,
+            250.08960004197434
+          ]
+        },
+        "model_filter": {
+          "median_ms": 161.83230001479387,
+          "p95_ms": 179.43059996468946,
+          "samples_ms": [
+            166.74529999727383,
+            158.39739999501035,
+            179.43059996468946,
+            160.7742999913171,
+            156.15290001733229,
+            161.37119999621063,
+            161.83230001479387,
+            164.60919997189194,
+            164.60530000040308
+          ]
+        },
+        "domain_reasoning_range": {
+          "median_ms": 64.40959998872131,
+          "p95_ms": 73.9060000050813,
+          "samples_ms": [
+            64.40959998872131,
+            64.85069997143,
+            63.45260003581643,
+            66.98609999148175,
+            64.08099998952821,
+            68.22369998553768,
+            73.9060000050813,
+            62.746700015850365,
+            58.14069998450577
+          ]
+        }
+      },
+      "old_file_comparison": {
+        "skipped": "Exceeds the existing file repository 8 MiB read contract; no unlimited-file baseline invented."
+      },
+      "query_plan": [
+        [
+          5,
+          0,
+          60,
+          "SEARCH evaluations USING INDEX evaluations_models (experiment_id=? AND candidate_model=? AND judge_model=?)"
+        ],
+        [
+          36,
+          0,
+          0,
+          "USE TEMP B-TREE FOR LAST TERM OF ORDER BY"
+        ]
+      ]
+    }
+  ],
+  "regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "1",
+    "tests": "362",
+    "time": "207.215",
+    "timestamp": "2026-11-30T00:13:43.141608+05:30",
+    "hostname": "Keyur-Pandya",
+    "passed": 361,
+    "prior_case_identities_preserved": 339,
+    "new_cases": 23
+  },
+  "targeted_release": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "25",
+    "time": "43.574",
+    "timestamp": "2026-11-30T00:12:36.570426+05:30",
+    "hostname": "Keyur-Pandya",
+    "passed": 25
+  },
+  "initial_regression": {
+    "passed": 359,
+    "failed": 2,
+    "skipped": 1,
+    "corrected": [
+      "Windows read/publication sharing race",
+      "Deadline test startup-speed assumption; original assertions preserved"
+    ]
+  },
+  "additional_LLM_completion_calls": 0,
+  "model_inference_calls": 0,
+  "new_dependencies": 0,
+  "GPU_work": false,
+  "live_enabled": false,
+  "server_url": "http://127.0.0.1:8000",
+  "remaining_blockers": [],
+  "limitations": [
+    "Synthetic retrieval is not inference throughput.",
+    "Warm local single-process queries; nine repetitions, no concurrent stress test.",
+    "Files/ledgers/checkpoints are authoritative; SQLite is a rebuildable query projection.",
+    "Read signatures use size/mtime; use explicit import/rebuild for forensic revalidation.",
+    "References remain unreviewed; disagreement does not establish judge failure.",
+    "Active status uses bounded authoritative progress files; idle/final status reconciles SQL aggregates.",
+    "Source watching excludes figure bytes; explicit import refreshes artifact metadata.",
+    "Deep OFFSET/count/filter work scales with rows; 50k old-file comparison exceeds the existing 8 MiB contract.",
+    "HTTP timings were measured during CPU verification and remain slower than TASK07 small cached-file reads.",
+    "Live dispatch intentionally untested; references/human labels remain unverified."
+  ],
+  "review_archive": "B:/MLSE/JudgeBreakPoint_TASK08_REVIEW.zip",
+  "archive_receipt": "B:/MLSE/JudgeBreakPoint_TASK08_REVIEW.verification.json"
+}

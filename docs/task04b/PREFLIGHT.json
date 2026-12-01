@@ -1,0 +1,188 @@
+{
+  "status": "READY WITH LIMITATIONS",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "reference_status": "DRAFT_UNVERIFIED",
+  "human_correctness_labels": "UNAVAILABLE",
+  "primary_action": null,
+  "config_sha256": "36bc93d179f3976801f9de14cad79807eb2f1f1f9b3f42f6242fa9362e077f5e",
+  "checks": [
+    {
+      "check": "experiment_mode",
+      "status": "PASS",
+      "detail": "Separate exploratory and scientific modes only."
+    },
+    {
+      "check": "exploratory_scope",
+      "status": "PASS",
+      "detail": "Only the five explicitly authorized authored drafts may use this exploratory adapter."
+    },
+    {
+      "check": "completion_budget",
+      "status": "PASS",
+      "detail": {
+        "cases": 50,
+        "candidate_configurations": 2,
+        "judge_configurations": 2,
+        "reference_calls": 0,
+        "candidate_calls": 100,
+        "ordinary_judge_calls": 200,
+        "controlled_judge_calls": 0,
+        "planned_completions": 300,
+        "max_provider_attempts": 600,
+        "judge_repeats": 1,
+        "max_attempts_per_request": 2,
+        "counts_are_planned_not_executed": true
+      }
+    },
+    {
+      "check": "timeout",
+      "status": "PASS",
+      "detail": "Explicit timeout must be <=120 seconds."
+    },
+    {
+      "check": "task04b_matrix",
+      "status": "PASS",
+      "detail": "Explicit 50-case, two-candidate, two-judge free-only progressive workload; no challenges."
+    },
+    {
+      "check": "approved_runtime_contract",
+      "status": "PASS",
+      "detail": "Actual prompts, schema and model parameters sealed."
+    },
+    {
+      "check": "experiment_scope",
+      "status": "PASS",
+      "detail": "This first-run gate executes ordinary candidate generation once with reviewed authored references. Controlled/repeated runs need a separate approved adapter/configuration."
+    },
+    {
+      "check": "benchmark_membership",
+      "status": "PASS",
+      "detail": {
+        "available_cases": 50,
+        "selected_cases": 50,
+        "source_kind": "ai_assisted_authored"
+      }
+    },
+    {
+      "check": "unreviewed_authored_integrity",
+      "status": "PASS",
+      "detail": "Original authored drafts only; human labels unavailable and references explicitly unverified."
+    },
+    {
+      "check": "usage_authorization",
+      "status": "PASS",
+      "detail": "Explicit owner instruction permits this exact bounded, free-only exploratory external evaluation; not human review."
+    },
+    {
+      "check": "source_policy",
+      "status": "PASS",
+      "detail": "Existing Reddit governance restriction retained."
+    },
+    {
+      "check": "published_model_capabilities",
+      "status": "PASS",
+      "detail": {
+        "candidate_models": [
+          "openai/gpt-oss-20b",
+          "qwen/qwen3.8-27b"
+        ],
+        "judge_models": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ]
+      }
+    },
+    {
+      "check": "credential_presence",
+      "status": "PASS",
+      "detail": "PRESENT"
+    },
+    {
+      "check": "account_availability_and_quotas",
+      "status": "PASS",
+      "detail": "Dated <=7-day owner-approved account availability and RPM/TPM/RPD/TPD evidence required; public docs do not prove entitlement."
+    },
+    {
+      "check": "planned_quota_capacity",
+      "status": "PASS",
+      "detail": "Daily request/token headroom and a single-request TPM allowance must cover the retry plan; RPM/TPM scheduling and shared-account traffic still require operator pacing."
+    },
+    {
+      "check": "free_only_account",
+      "status": "PASS",
+      "detail": "Authenticated account evidence must establish no paid charges; paid or unknown billing requires owner approval before dispatch."
+    },
+    {
+      "check": "actual_embedding_readiness",
+      "status": "PASS",
+      "detail": "Pinned local weights, required files and an actual offline CPU encoding receipt required."
+    },
+    {
+      "check": "output_safety",
+      "status": "PASS",
+      "detail": "New child directory under experiment_runs only; existing outputs preserved."
+    },
+    {
+      "check": "owner_run_authorization",
+      "status": "PASS",
+      "detail": {
+        "config_sha256": "36bc93d179f3976801f9de14cad79807eb2f1f1f9b3f42f6242fa9362e077f5e",
+        "requirement": "Exact instruction-bound exploratory budget."
+      }
+    }
+  ],
+  "limitations": [
+    "EXPLORATORY_UNREVIEWED: authored references remain DRAFT_UNVERIFIED; human H labels unavailable; no validated breakpoint claim.",
+    "Expanded workload is progressive: full retry-plan token allowance may exceed daily quota. Permanent governor stops before insufficient remaining daily headroom; completion is not guaranteed by preflight.",
+    "Difficulty ordering and judge-failure thresholds remain uncalibrated; public capabilities are not account-specific runtime guarantees."
+  ],
+  "budget": {
+    "cases": 50,
+    "candidate_configurations": 2,
+    "judge_configurations": 2,
+    "reference_calls": 0,
+    "candidate_calls": 100,
+    "ordinary_judge_calls": 200,
+    "controlled_judge_calls": 0,
+    "planned_completions": 300,
+    "max_provider_attempts": 600,
+    "judge_repeats": 1,
+    "max_attempts_per_request": 2,
+    "counts_are_planned_not_executed": true
+  },
+  "quota_plan": {
+    "per_model": {
+      "openai/gpt-oss-20b": {
+        "nominal_calls": 50,
+        "max_provider_attempts": 100,
+        "input_token_allowance_total": 409600,
+        "output_token_cap_total": 80000,
+        "max_single_request_allowance": 4896,
+        "total_token_allowance": 489600,
+        "estimated_usd_at_full_allowance": 0.05472
+      },
+      "qwen/qwen3.8-27b": {
+        "nominal_calls": 150,
+        "max_provider_attempts": 300,
+        "input_token_allowance_total": 1228800,
+        "output_token_cap_total": 489600,
+        "max_single_request_allowance": 6144,
+        "total_token_allowance": 1718400,
+        "estimated_usd_at_full_allowance": 2.94144
+      },
+      "openai/gpt-oss-120b": {
+        "nominal_calls": 100,
+        "max_provider_attempts": 200,
+        "input_token_allowance_total": 819200,
+        "output_token_cap_total": 409600,
+        "max_single_request_allowance": 6144,
+        "total_token_allowance": 1228800,
+        "estimated_usd_at_full_allowance": 0.36864
+      }
+    },
+    "input_tokens_per_request_assumed": 4096,
+    "interpretation": "Planning allowance only, includes every allowed retry at full input allowance and output cap. Actual input/reasoning tokens, prices, quotas and bills require observation; not a hard spend limit."
+  },
+  "live_calls_executed": 0,
+  "auto_execution": false
+}

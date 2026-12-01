@@ -1,0 +1,28 @@
+issue_id,severity,status,task02_evidence_and_remaining_work
+R01,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R02,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R03,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R04,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R05,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R06,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R07,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R08,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R09,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R10,HIGH,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R11,HIGH,DEFERRED WITH JUSTIFICATION,OPEN RESEARCH LIMITATION: analysis never equates disagreement/crossing with independent correctness; TASK04 remains required.
+R12,HIGH,BLOCKED,BLOCKED: no real inputs; actual missing-input CLI run produced UNAVAILABLE manifest and no fake charts.
+R13,HIGH,OPEN,OPEN: no live provider validation authorized or executed.
+R14,MEDIUM,DEFERRED WITH JUSTIFICATION,Placeholder detection and breakpoint gates tested; scientific taxonomy remains TASK03.
+R15,MEDIUM,DEFERRED WITH JUSTIFICATION,Prior resolution preserved; original foundation source/tests remain unchanged.
+R16,MEDIUM,PARTIALLY RESOLVED,Operational aggregation/denominators added and tested; source telemetry/error classification and live cost/quotas remain incomplete.
+R17,MEDIUM,DEFERRED WITH JUSTIFICATION,"Embedding optimization remains TASK06. Separate synthetic analysis scalability measured through 50,000 records."
+R18,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R19,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R20,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R21,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R22,LOW,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R23,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R24,MEDIUM,RESOLVED,Prior resolution preserved; original foundation source/tests remain unchanged.
+R25,MEDIUM,OPEN,"Current merged format lacks full request payloads and some metadata; optional upstream binding mitigates, unknown revisions remain explicit."
+R26,HIGH,DEFERRED WITH JUSTIFICATION,Thresholds/labels/independent correctness and bootstrap precision require an approved research protocol; exploratory outputs cannot establish reliability failure.
+R27,LOW,PARTIALLY RESOLVED,Recoverable single-writer directory replacement tested; concurrent writers and multi-file reader transactions remain unsupported.

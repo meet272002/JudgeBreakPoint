@@ -1,0 +1,713 @@
+{
+  "task": "TASK11",
+  "status": "PARTIAL",
+  "evidence": "Actual local software timing with deterministic synthetic providers/encoders; NOT LLM inference",
+  "hosted_calls": 0,
+  "sheshnag_connections": 0,
+  "gpu_benchmarks": 0,
+  "pipeline": [
+    {
+      "target_completions": 100,
+      "planned_completions": 99,
+      "planned_candidates": 33,
+      "planned_judges": 66,
+      "planned_semantics": 33,
+      "planned_jobs": 132,
+      "status": "COMPLETED",
+      "completed_provider_completions": 99,
+      "completed_jobs": 132,
+      "failed_jobs": 0,
+      "unknown_jobs": 0,
+      "pending_jobs": 0,
+      "blocked_jobs": 0,
+      "duplicate_successful_jobs": 0,
+      "complete_cases": 33,
+      "merged_records": 66,
+      "wall_seconds": 3.7818757999921218,
+      "initialization_seconds": 0.02362130000256002,
+      "checkpoint_seconds": 2.486636800225824,
+      "checkpoint_publications": 462,
+      "execute_callback_seconds": 0.3888585999375209,
+      "scheduler_other_seconds": 0.8827590998262167,
+      "simulated_provider_service_seconds": 24.75,
+      "simulated_quota_wait_seconds": 40.75,
+      "simulated_elapsed_seconds": 65.5,
+      "merge_seconds": 0.09441560000414029,
+      "analysis_seconds": 4.9507790000061505,
+      "database_import_seconds": 0.027275400003418326,
+      "storage_bytes": 1121107,
+      "checkpoint_bytes": 36379,
+      "peak_rss_bytes": 100139008,
+      "software_completions_per_second": 26.177485786340796,
+      "synthetic": true,
+      "hosted_calls": 0,
+      "completed_candidates": 33,
+      "completed_judges": 66,
+      "completed_semantics": 33
+    },
+    {
+      "target_completions": 1000,
+      "planned_completions": 999,
+      "planned_candidates": 333,
+      "planned_judges": 666,
+      "planned_semantics": 333,
+      "planned_jobs": 1332,
+      "status": "BOUNDED_STOP",
+      "completed_provider_completions": 423,
+      "completed_jobs": 634,
+      "failed_jobs": 0,
+      "unknown_jobs": 0,
+      "pending_jobs": 332,
+      "blocked_jobs": 366,
+      "duplicate_successful_jobs": 0,
+      "complete_cases": 105,
+      "merged_records": 210,
+      "wall_seconds": 45.06285019998904,
+      "initialization_seconds": 0.23429730004863814,
+      "checkpoint_seconds": 25.25450729962904,
+      "checkpoint_publications": 2114,
+      "execute_callback_seconds": 1.8335556994425133,
+      "scheduler_other_seconds": 17.74048990086885,
+      "simulated_provider_service_seconds": 105.75,
+      "simulated_quota_wait_seconds": 105.5,
+      "simulated_elapsed_seconds": 211.25,
+      "merge_seconds": 0.18298009998397902,
+      "analysis_seconds": 4.461092200013809,
+      "database_import_seconds": 0.05485449999105185,
+      "storage_bytes": 3814889,
+      "checkpoint_bytes": 272682,
+      "peak_rss_bytes": 105648128,
+      "software_completions_per_second": 9.386889602471324,
+      "synthetic": true,
+      "hosted_calls": 0,
+      "completed_candidates": 212,
+      "completed_judges": 211,
+      "completed_semantics": 211
+    }
+  ],
+  "deferred_workloads": [
+    {
+      "target_completions": 10000,
+      "planned_completions": 9999,
+      "planned_candidates": 3333,
+      "planned_judges": 6666,
+      "planned_semantics": 3333,
+      "planned_jobs": 13332,
+      "status": "DEFERRED_LOCAL_PRACTICAL_LIMIT",
+      "executed": false,
+      "reason": "999-completion matrix hit 45-second bound with 423 completions; full-checkpoint serialization and repeated scheduler scans dominate. Larger matrices not dispatched."
+    },
+    {
+      "target_completions": 50000,
+      "planned_completions": 49998,
+      "planned_candidates": 16666,
+      "planned_judges": 33332,
+      "planned_semantics": 16666,
+      "planned_jobs": 66664,
+      "status": "DEFERRED_LOCAL_PRACTICAL_LIMIT",
+      "executed": false,
+      "reason": "999-completion matrix hit 45-second bound with 423 completions; full-checkpoint serialization and repeated scheduler scans dominate. Larger matrices not dispatched."
+    }
+  ],
+  "largest_fully_completed_matrix": {
+    "provider_completions": 99,
+    "candidates": 33,
+    "judges": 66,
+    "semantic_jobs": 33,
+    "total_jobs": 132,
+    "failed": 0,
+    "duplicate_successes": 0
+  },
+  "largest_bounded_execution": {
+    "provider_completions": 423,
+    "total_jobs": 634,
+    "complete_cases": 105,
+    "merged_records": 210,
+    "failed": 0,
+    "duplicate_successes": 0,
+    "pending": 332,
+    "blocked": 366
+  },
+  "api": {
+    "requests": 474,
+    "errors": 0,
+    "summary": [
+      {
+        "records": 200,
+        "concurrency": 1,
+        "requests": 36,
+        "wall_seconds": 1.5958603999461047,
+        "median_ms": 26.900400000158697,
+        "p95_ms": 90.41665002587251,
+        "p99_ms": 325.68673002242525,
+        "requests_per_second": 22.558364128350945,
+        "error_rate": 0.0
+      },
+      {
+        "records": 200,
+        "concurrency": 5,
+        "requests": 36,
+        "wall_seconds": 0.4507525999797508,
+        "median_ms": 57.25340003846213,
+        "p95_ms": 104.91589999583084,
+        "p99_ms": 113.78731499426065,
+        "requests_per_second": 79.86642784005512,
+        "error_rate": 0.0
+      },
+      {
+        "records": 200,
+        "concurrency": 10,
+        "requests": 36,
+        "wall_seconds": 0.46843329997500405,
+        "median_ms": 125.43909999658354,
+        "p95_ms": 160.17614999145735,
+        "p99_ms": 169.15434498805553,
+        "requests_per_second": 76.85192321280529,
+        "error_rate": 0.0
+      },
+      {
+        "records": 200,
+        "concurrency": 25,
+        "requests": 50,
+        "wall_seconds": 0.6477451999671757,
+        "median_ms": 285.04655000870116,
+        "p95_ms": 334.5130299945595,
+        "p99_ms": 345.13639999669977,
+        "requests_per_second": 77.19084603410991,
+        "error_rate": 0.0
+      },
+      {
+        "records": 10000,
+        "concurrency": 1,
+        "requests": 36,
+        "wall_seconds": 1.3714397000148892,
+        "median_ms": 36.4652999851387,
+        "p95_ms": 57.053749973420054,
+        "p99_ms": 60.97801500000059,
+        "requests_per_second": 26.24978699363097,
+        "error_rate": 0.0
+      },
+      {
+        "records": 10000,
+        "concurrency": 5,
+        "requests": 36,
+        "wall_seconds": 0.5256974999792874,
+        "median_ms": 62.74320001830347,
+        "p95_ms": 127.33319995459169,
+        "p99_ms": 129.2795899877092,
+        "requests_per_second": 68.48044740828786,
+        "error_rate": 0.0
+      },
+      {
+        "records": 10000,
+        "concurrency": 10,
+        "requests": 36,
+        "wall_seconds": 0.48368920001666993,
+        "median_ms": 133.2435499643907,
+        "p95_ms": 177.99897500663064,
+        "p99_ms": 230.36541997862506,
+        "requests_per_second": 74.42795910836813,
+        "error_rate": 0.0
+      },
+      {
+        "records": 10000,
+        "concurrency": 25,
+        "requests": 50,
+        "wall_seconds": 0.67547169997124,
+        "median_ms": 269.5458000234794,
+        "p95_ms": 359.83036998077296,
+        "p99_ms": 386.2006910092896,
+        "requests_per_second": 74.02234616510044,
+        "error_rate": 0.0
+      },
+      {
+        "records": 50000,
+        "concurrency": 1,
+        "requests": 36,
+        "wall_seconds": 1.8721495000063442,
+        "median_ms": 60.161500005051494,
+        "p95_ms": 84.69694999803323,
+        "p99_ms": 149.35650999541383,
+        "requests_per_second": 19.22923356274593,
+        "error_rate": 0.0
+      },
+      {
+        "records": 50000,
+        "concurrency": 5,
+        "requests": 36,
+        "wall_seconds": 1.131083199987188,
+        "median_ms": 129.91024999064393,
+        "p95_ms": 316.09802502498496,
+        "p99_ms": 354.0007600007811,
+        "requests_per_second": 31.82789736458625,
+        "error_rate": 0.0
+      },
+      {
+        "records": 50000,
+        "concurrency": 10,
+        "requests": 36,
+        "wall_seconds": 0.8076416999683715,
+        "median_ms": 194.95289999758825,
+        "p95_ms": 351.82790002727415,
+        "p99_ms": 371.2193600396858,
+        "requests_per_second": 44.57422146653623,
+        "error_rate": 0.0
+      },
+      {
+        "records": 50000,
+        "concurrency": 25,
+        "requests": 50,
+        "wall_seconds": 1.4043659000308253,
+        "median_ms": 614.1948000295088,
+        "p95_ms": 985.8369149937062,
+        "p99_ms": 1081.1654380214165,
+        "requests_per_second": 35.60325695668239,
+        "error_rate": 0.0
+      }
+    ],
+    "memory": {
+      "sampled_peak_server_rss_bytes": 93536256,
+      "samples": 360,
+      "interval_seconds": 0.02,
+      "server_process_lifetime_peak_rss_bytes": 93536256
+    },
+    "scope": "Actual loopback HTTP, real FastAPI routes/Store; preseeded synthetic projection adapter bypasses historical file reconciliation. 36 or 50 requests per cell; warm cache; not sustained capacity."
+  },
+  "database": {
+    "before": {
+      "label": "before",
+      "pages": [
+        {
+          "records": 200,
+          "offset": 0,
+          "median_ms": 6.936499965377152,
+          "samples_ms": [
+            6.246700009796768,
+            6.936499965377152,
+            6.097200035583228,
+            9.44230001186952,
+            8.308199991006404
+          ]
+        },
+        {
+          "records": 200,
+          "offset": 100,
+          "median_ms": 7.0825000293552876,
+          "samples_ms": [
+            8.065200003329664,
+            7.0825000293552876,
+            6.947600049898028,
+            6.89100002637133,
+            7.15319998562336
+          ]
+        },
+        {
+          "records": 200,
+          "offset": 100,
+          "median_ms": 7.202900014817715,
+          "samples_ms": [
+            8.23200005106628,
+            7.344599987845868,
+            7.202900014817715,
+            6.710299989208579,
+            6.509200029540807
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 0,
+          "median_ms": 12.26909999968484,
+          "samples_ms": [
+            13.280100014526397,
+            11.385700025130063,
+            12.088300019968301,
+            12.96999998157844,
+            12.26909999968484
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 5000,
+          "median_ms": 36.84590000193566,
+          "samples_ms": [
+            36.47430002456531,
+            36.84590000193566,
+            35.744399996474385,
+            39.327099977526814,
+            37.06230001989752
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 9900,
+          "median_ms": 56.93950003478676,
+          "samples_ms": [
+            58.587900013662875,
+            55.17960002180189,
+            64.57119999686256,
+            55.325500026810914,
+            56.93950003478676
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 0,
+          "median_ms": 32.31219999724999,
+          "samples_ms": [
+            32.86739997565746,
+            32.32300002127886,
+            30.84269998362288,
+            32.31219999724999,
+            32.13569999206811
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 25000,
+          "median_ms": 124.58469998091459,
+          "samples_ms": [
+            138.24939995538443,
+            268.83259997703135,
+            123.49920003907755,
+            124.58469998091459,
+            123.88669996289536
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 49900,
+          "median_ms": 206.437399960123,
+          "samples_ms": [
+            203.6705000209622,
+            211.2277999985963,
+            204.96539998566732,
+            206.437399960123,
+            217.0505999820307
+          ]
+        }
+      ],
+      "query_plan": [
+        {
+          "id": 8,
+          "parent": 0,
+          "notused": 62,
+          "detail": "SEARCH evaluations USING INDEX evaluations_order (experiment_id=?)"
+        }
+      ]
+    },
+    "after": {
+      "label": "after",
+      "pages": [
+        {
+          "records": 200,
+          "offset": 0,
+          "median_ms": 7.981100003235042,
+          "samples_ms": [
+            9.450300014577806,
+            6.519399990793318,
+            6.517099973279983,
+            9.00069996714592,
+            7.981100003235042
+          ]
+        },
+        {
+          "records": 200,
+          "offset": 100,
+          "median_ms": 8.282699971459806,
+          "samples_ms": [
+            8.282699971459806,
+            8.642999979201704,
+            8.06580000789836,
+            8.34739999845624,
+            6.861700036097318
+          ]
+        },
+        {
+          "records": 200,
+          "offset": 100,
+          "median_ms": 24.27319996058941,
+          "samples_ms": [
+            8.74160003149882,
+            8.964599983301014,
+            36.30099998554215,
+            24.27319996058941,
+            36.33760003140196
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 0,
+          "median_ms": 31.52269998099655,
+          "samples_ms": [
+            51.57030001282692,
+            33.572299988009036,
+            23.9280000096187,
+            31.52269998099655,
+            13.542100030463189
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 5000,
+          "median_ms": 18.602099968120456,
+          "samples_ms": [
+            19.045000022742897,
+            18.602099968120456,
+            19.20759998029098,
+            18.406999995931983,
+            18.117400002665818
+          ]
+        },
+        {
+          "records": 10000,
+          "offset": 9900,
+          "median_ms": 24.66409996850416,
+          "samples_ms": [
+            21.435100003145635,
+            23.077799996826798,
+            26.340400043409318,
+            24.66409996850416,
+            24.90289998240769
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 0,
+          "median_ms": 39.87259999848902,
+          "samples_ms": [
+            37.24769997643307,
+            39.87259999848902,
+            40.18880001967773,
+            42.271100042853504,
+            39.85399997327477
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 25000,
+          "median_ms": 59.10699995001778,
+          "samples_ms": [
+            59.10699995001778,
+            55.99119997350499,
+            59.13510004756972,
+            63.74630000209436,
+            55.29470002511516
+          ]
+        },
+        {
+          "records": 50000,
+          "offset": 49900,
+          "median_ms": 71.98960002278909,
+          "samples_ms": [
+            81.19240001542494,
+            71.98960002278909,
+            75.61990001704544,
+            71.06769998790696,
+            71.12999999662861
+          ]
+        }
+      ],
+      "query_plan": [
+        {
+          "id": 3,
+          "parent": 0,
+          "notused": 91,
+          "detail": "SEARCH evaluations USING INTEGER PRIMARY KEY (rowid=?)"
+        },
+        {
+          "id": 7,
+          "parent": 0,
+          "notused": 0,
+          "detail": "LIST SUBQUERY 1"
+        },
+        {
+          "id": 15,
+          "parent": 7,
+          "notused": 55,
+          "detail": "SEARCH evaluations USING COVERING INDEX evaluations_page (experiment_id=?)"
+        },
+        {
+          "id": 30,
+          "parent": 7,
+          "notused": 0,
+          "detail": "CREATE BLOOM FILTER"
+        },
+        {
+          "id": 47,
+          "parent": 0,
+          "notused": 0,
+          "detail": "USE TEMP B-TREE FOR ORDER BY"
+        }
+      ]
+    },
+    "seed": [
+      {
+        "seconds": 0.043986800010316074,
+        "records": 200,
+        "bytes": 520192
+      },
+      {
+        "seconds": 1.44307719997596,
+        "records": 10000,
+        "bytes": 19132416
+      },
+      {
+        "seconds": 9.790249200013932,
+        "records": 50000,
+        "bytes": 112074752
+      }
+    ],
+    "seed_storage_scope": "One isolated database after cumulative 200, 10,200 and 60,200 rows, before covering-index addition; values are whole database file sizes, not per-experiment estimates.",
+    "final_database_bytes": 122486784,
+    "change": "Additive evaluations_page covering index for schema-v1 and rowid subquery to fetch only selected page JSON payloads. API order/filter/count/read-transaction semantics preserved.",
+    "samples_per_page": 5
+  },
+  "recovery": {
+    "status": "PASS",
+    "actual_abrupt_exit_code": 23,
+    "resume_exit_code": 0,
+    "successful_jobs_preserved": 1,
+    "unknown_jobs_not_retried": 1,
+    "dependent_jobs_blocked": 1,
+    "total_attempts": 2,
+    "duplicate_successes": 0,
+    "synthetic_projection_rebuild_exact_records": 200,
+    "scope": "Abrupt subprocess interruption with unknown dispatch; successful result reused, unknown retained without fabricated success.",
+    "hosted_calls": 0
+  },
+  "foreground_status": {
+    "status": "PASS",
+    "completed_jobs": 20,
+    "simulated_attempts": 20,
+    "status_requests": 100,
+    "active_status_observations": 95,
+    "max_observed_attempts": 19,
+    "wall_seconds": 6.462467400007881,
+    "foreground_request_tracked": true,
+    "concurrent_status_readers": 5,
+    "hosted_calls": 0
+  },
+  "dashboard": {
+    "status": "PASS",
+    "synthetic": true,
+    "method": "Isolated installed Chrome headless/native CDP; actual synthetic localhost API",
+    "checks": [
+      {
+        "name": "Small synthetic charts render with complete n=200",
+        "passed": true
+      },
+      {
+        "name": "Large charts reject oversize data explicitly rather than label one page as total",
+        "passed": true
+      },
+      {
+        "name": "50,000-row explorer renders bounded ten-row page",
+        "passed": true
+      },
+      {
+        "name": "Next page makes offset=10 HTTP request",
+        "passed": true
+      },
+      {
+        "name": "Candidate filtering resets pagination and returns 25,000 matching rows",
+        "passed": true
+      },
+      {
+        "name": "Animation frame responds within 500 ms after large page load",
+        "passed": true
+      },
+      {
+        "name": "No page overflow at 1440 px",
+        "passed": true
+      },
+      {
+        "name": "All large result requests bounded to <=100 rows",
+        "passed": true
+      },
+      {
+        "name": "Large snapshot request count bounded",
+        "passed": true
+      },
+      {
+        "name": "No post-selection JavaScript exceptions/console errors",
+        "passed": true
+      }
+    ],
+    "requests": [
+      "/api/v1/datasets/authored_v1",
+      "/api/v1/datasets/authored_v1/cases?limit=100&offset=0",
+      "/api/v1/models",
+      "/api/v1/experiments?limit=100",
+      "/api/v1/benchmarks/task06",
+      "/api/v1/health",
+      "/api/v1/experiments/task05/results?limit=100&offset=0",
+      "/api/v1/experiments/task05/metrics",
+      "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=0",
+      "/api/v1/experiments/api_synthetic_200/metrics",
+      "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=100",
+      "/api/v1/experiments/api_synthetic_50000/results?limit=100&offset=0",
+      "/api/v1/experiments/api_synthetic_50000/metrics",
+      "/api/v1/experiments/api_synthetic_50000/results?disagreement_min=0&disagreement_max=1&offset=0&limit=10",
+      "/api/v1/experiments/api_synthetic_50000/results?disagreement_min=0&disagreement_max=1&offset=10&limit=10",
+      "/api/v1/experiments/api_synthetic_50000/results?candidate=SIM_CANDIDATE_0&disagreement_min=0&disagreement_max=1&offset=0&limit=10"
+    ],
+    "console_errors": [],
+    "exceptions": [],
+    "hosted_calls": 0,
+    "responsiveness_ms": 6.800000011920929
+  },
+  "verification": {
+    "backend_passed": 374,
+    "backend_skip": 1,
+    "backend_cases": 375,
+    "complete_regression_runs": 1,
+    "seconds": 193.345,
+    "all_369_prior_backend_and_deployment_cases_preserved": true,
+    "protected_historical_files_unchanged": 900,
+    "targeted_passed": 24,
+    "frontend_tests_passed": 12,
+    "frontend_typecheck": "PASS",
+    "frontend_build": {
+      "command": "npm run build (includes TypeScript checking)",
+      "exit_code": 0,
+      "seconds": 44.00462379999226,
+      "build_files": [
+        {
+          "path": "assets/index-Dxm5eRxF.css",
+          "bytes": 19360,
+          "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+        },
+        {
+          "path": "assets/index-wJW7tP48.js",
+          "bytes": 772566,
+          "sha256": "1fb6cf1caf4b94d6bccd54e0eac961178820a602e0d010d014885fb861589f88"
+        },
+        {
+          "path": "index.html",
+          "bytes": 575,
+          "sha256": "b1bfca3bfe2aea91c8b19f821a37eecc5b90e763cb9a4cb5d3d14108a7474863"
+        }
+      ]
+    },
+    "frontend_tests": {
+      "command": "npm test",
+      "exit_code": 0,
+      "seconds": 2.7432005999726243
+    },
+    "sandbox_process_retries": "Node test runner/esbuild initially failed spawn EPERM; host-access retry passed. No dependency changes."
+  },
+  "limitations": [
+    "9999 and 49998 completion matrices not executed; 999 plan stopped after 423 outputs. Checkpoint preserved privately.",
+    "49,998 mocked completions are not claimed; no actual large-scale inference.",
+    "Time bound checked during preparation; initialization/save can extend nominal bound slightly.",
+    "Scheduler timing includes real atomic fsync checkpoints and a deterministic synthetic durable ledger, not BudgetedClient/network/provider tokenization or actual encoding. Callback service and governor waits use a simulated clock.",
+    "Summary analysis uses the existing summarize kernel and 20 bootstrap repetitions; not a complete scientific analysis or new judge failure evidence.",
+    "Process-lifetime RSS peaks include imports/analysis; API RSS sampled every 20ms. No isolated OS-wide memory measurement.",
+    "HTTP load uses preseeded SQL, bypasses historical projection refresh. Separate synthetic rebuild verifies exact rows; not a historical reimport.",
+    "Small five-sample pagination measurements are noisy; first-page gains are not established. OFFSET/count remain linear; 25 readers show contention.",
+    "Large aggregate charts explicitly refuse >5000 rows; server-wide aggregate charts for 50000 rows are not implemented. Explorer pagination remains functional.",
+    "Synthetic DB/state and private headless profiles stay isolated under .local-tmp; test server is stopped after verification.",
+    "Vite retains main-chunk size advisory; Starlette/httpx TestClient retains one deprecation warning.",
+    "No remote deployment, institutional hardware or hosted provider performance verified."
+  ]
+}

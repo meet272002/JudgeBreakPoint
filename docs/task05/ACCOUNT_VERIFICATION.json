@@ -1,0 +1,57 @@
+{
+  "checked_at_utc": "2026-11-29T05:44:08.592451+00:00",
+  "authenticated_access": {
+    "checked_at_utc": "2026-11-29T05:41:17.009031+00:00",
+    "completion_calls": 0,
+    "status": "PASS",
+    "http_status": 200,
+    "available_model_ids": [
+      "openai/gpt-oss-120b",
+      "qwen/qwen3.8-27b"
+    ],
+    "wall_seconds": 6.004717999981949
+  },
+  "current_plan_observation": [
+    "Free",
+    "$0",
+    "Current Plan"
+  ],
+  "limits": {
+    "openai/gpt-oss-120b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    },
+    "qwen/qwen3.8-27b": {
+      "rpm": 30,
+      "rpd": 1000,
+      "tpm": 8000,
+      "tpd": 200000
+    }
+  },
+  "project_observation": "No custom rate limits set for this project.",
+  "urls": [
+    "https://console.groq.com/settings/billing/plans",
+    "https://console.groq.com/settings/limits",
+    "https://console.groq.com/settings/project/limits"
+  ],
+  "conservative_prior_usage": {
+    "openai/gpt-oss-120b": {
+      "tokens": 110226,
+      "requests": 119
+    },
+    "qwen/qwen3.8-27b": {
+      "tokens": 152549,
+      "requests": 191
+    }
+  },
+  "worst_case_extra_token_allowance": {
+    "qwen/qwen3.8-27b": 24576,
+    "openai/gpt-oss-120b": 12288
+  },
+  "recovery_fits_verified_daily_limits": true,
+  "narrower_limit_policy": "Honor actual server headers and temporarily lower effective request rate only on fresh response evidence; previous TASK04B sublimit observations are not assumed permanent.",
+  "paid_upgrade_performed": false,
+  "actual_invoice_amount_usd": null
+}

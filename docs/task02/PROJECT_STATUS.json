@@ -1,0 +1,251 @@
+{
+  "task_identifier": "TASK02",
+  "task_status": "COMPLETED",
+  "timestamp": "2026-11-28T12:17:54.901787+05:30",
+  "baseline_commit": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92",
+  "regression_tests": {
+    "tests": 149,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 149,
+    "seconds": 20.909
+  },
+  "dependency_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "pytest": "9.0.2"
+  },
+  "prior_evidence_and_baseline_sources_preserved": true,
+  "historical_preservation_checks": {
+    "Scripts/api.py": true,
+    "Scripts/common.py": true,
+    "Scripts/compute_similarity.py": true,
+    "Scripts/evaluation.py": true,
+    "Scripts/generate_cases.py": true,
+    "Scripts/generate_qa.py": true,
+    "Scripts/get_data.py": true,
+    "Scripts/identity.py": true,
+    "Scripts/merge_results.py": true,
+    "Scripts/preprocess_data.py": true,
+    "Scripts/prompts.py": true,
+    "Scripts/runtime.py": true,
+    "Scripts/run_judge.py": true,
+    "Scripts/run_models.py": true,
+    "Scripts/__init__.py": true,
+    "tests/conftest.py": true,
+    "tests/test_embedding_runner.py": true,
+    "tests/test_identity.py": true,
+    "tests/test_merge.py": true,
+    "tests/test_stages.py": true,
+    "tests/test_validation.py": true,
+    "docs/task01/audit_checks.py": true,
+    "docs/task01/audit_evidence.json": true,
+    "docs/task01/build_reports.py": true,
+    "docs/task01/COMMAND_EXECUTION_LOG.md": true,
+    "docs/task01/DATA_SCHEMA_AUDIT.md": true,
+    "docs/task01/ENVIRONMENT_REPORT.md": true,
+    "docs/task01/final_verification.json": true,
+    "docs/task01/installed_packages.json": true,
+    "docs/task01/MLSE_ALIGNMENT.md": true,
+    "docs/task01/PIPELINE_VERIFICATION.md": true,
+    "docs/task01/PROJECT_STATUS.json": true,
+    "docs/task01/REPOSITORY_AUDIT.md": true,
+    "docs/task01/RESEARCH_METHODOLOGY_AUDIT.md": true,
+    "docs/task01/RISK_REGISTER.csv": true,
+    "docs/task01/TASK01_COMPLETION_REPORT.md": true,
+    "docs/task01/synthetic_fixtures/candidate_cache.jsonl": true,
+    "docs/task01/synthetic_fixtures/candidate_failure_output.jsonl": true,
+    "docs/task01/synthetic_fixtures/changed_hash_judge.jsonl": true,
+    "docs/task01/synthetic_fixtures/changed_hash_merged.jsonl": true,
+    "docs/task01/synthetic_fixtures/changed_hash_similarity.jsonl": true,
+    "docs/task01/synthetic_fixtures/duplicate_cases.jsonl": true,
+    "docs/task01/synthetic_fixtures/duplicate_judge.jsonl": true,
+    "docs/task01/synthetic_fixtures/duplicate_merged.jsonl": true,
+    "docs/task01/synthetic_fixtures/duplicate_similarity.jsonl": true,
+    "docs/task01/synthetic_fixtures/nonfinite_judge.jsonl": true,
+    "docs/task01/synthetic_fixtures/nonfinite_merged.jsonl": true,
+    "docs/task01/synthetic_fixtures/nonfinite_similarity.jsonl": true,
+    "docs/task01/synthetic_fixtures/out_of_range_judge.jsonl": true,
+    "docs/task01/synthetic_fixtures/out_of_range_merged.jsonl": true,
+    "docs/task01/synthetic_fixtures/out_of_range_similarity.jsonl": true,
+    "docs/task01/synthetic_fixtures/qa_existing_output.jsonl": true,
+    "docs/task01/synthetic_fixtures/qa_input.jsonl": true,
+    "docs/task01/synthetic_fixtures/valid_judge.jsonl": true,
+    "docs/task01/synthetic_fixtures/valid_merged.jsonl": true,
+    "docs/task01/synthetic_fixtures/valid_similarity.jsonl": true,
+    "docs/task01b/build_reports.py": true,
+    "docs/task01b/commands.jsonl": true,
+    "docs/task01b/COMMAND_EXECUTION_LOG.md": true,
+    "docs/task01b/DATA_VALIDATION_CONTRACT.md": true,
+    "docs/task01b/dependency_installation.json": true,
+    "docs/task01b/DEPENDENCY_VERIFICATION.md": true,
+    "docs/task01b/ENVIRONMENT_SETUP_REPORT.md": true,
+    "docs/task01b/EXPERIMENT_IDENTITY_SPECIFICATION.md": true,
+    "docs/task01b/final_verification.json": true,
+    "docs/task01b/final_verification.py": true,
+    "docs/task01b/HANDOVER_RECONCILIATION.md": true,
+    "docs/task01b/initial_state.json": true,
+    "docs/task01b/interim_tests.xml": true,
+    "docs/task01b/MERGE_VALIDATION_REPORT.md": true,
+    "docs/task01b/original_prompt_configuration.json": true,
+    "docs/task01b/OUTPUT_AND_RECOVERY_POLICY.md": true,
+    "docs/task01b/PROJECT_STATUS.json": true,
+    "docs/task01b/record_command.py": true,
+    "docs/task01b/regression_tests.xml": true,
+    "docs/task01b/REGRESSION_TEST_REPORT.md": true,
+    "docs/task01b/RISK_REGISTER_UPDATE.csv": true,
+    "docs/task01b/runtime_verification.json": true,
+    "docs/task01b/TASK01B_COMPLETION_REPORT.md": true,
+    "docs/task01b/verify_runtime.py": true,
+    "PROJECT_HANDOVER.md": true
+  },
+  "synthetic_demos": {
+    "synthetic_demo": {
+      "rows": 160,
+      "figures": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "breakpoint_status": "INCOMPATIBLE_EVALUATOR_CONFIGURATIONS"
+    },
+    "ordered_synthetic_demo": {
+      "rows": 80,
+      "figures": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "breakpoint_status": "THRESHOLD_CROSSING_OBSERVED"
+    }
+  },
+  "synthetic_scalability": {
+    "timestamp_utc": "2026-11-28T06:47:30.595273+00:00",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 16,
+    "physical_cpus": 10,
+    "ram_bytes": 16790884352,
+    "results": [
+      {
+        "records": 100,
+        "synthetic": true,
+        "bootstrap_repetitions": 20,
+        "timings_seconds": {
+          "input_parsing": 0.007122800016077235,
+          "validation": 0.014344199997140095,
+          "statistical_calculation": 1.3823961000016425,
+          "plot_generation": 5.3624534999835305,
+          "total_analysis_before_publication": 6.877972899994347,
+          "total_wall_clock_analysis": 6.887490500026615
+        },
+        "peak_process_memory_bytes": 338202624,
+        "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+        "output_bytes": 2288885,
+        "input_bytes": 215504,
+        "figure_counts": {
+          "GENERATED": 17,
+          "SKIPPED": 1
+        },
+        "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+      },
+      {
+        "records": 1000,
+        "synthetic": true,
+        "bootstrap_repetitions": 20,
+        "timings_seconds": {
+          "input_parsing": 0.03616609997698106,
+          "validation": 0.07319369999459013,
+          "statistical_calculation": 1.4412157000042498,
+          "plot_generation": 5.216652299975976,
+          "total_analysis_before_publication": 6.902264799980912,
+          "total_wall_clock_analysis": 6.918825599976117
+        },
+        "peak_process_memory_bytes": 348303360,
+        "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+        "output_bytes": 2689771,
+        "input_bytes": 2157700,
+        "figure_counts": {
+          "GENERATED": 17,
+          "SKIPPED": 1
+        },
+        "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+      },
+      {
+        "records": 10000,
+        "synthetic": true,
+        "bootstrap_repetitions": 20,
+        "timings_seconds": {
+          "input_parsing": 0.396328300004825,
+          "validation": 0.8526123000192456,
+          "statistical_calculation": 3.5901832999952603,
+          "plot_generation": 5.803693299996667,
+          "total_analysis_before_publication": 10.800161499995738,
+          "total_wall_clock_analysis": 10.841625100001693
+        },
+        "peak_process_memory_bytes": 424861696,
+        "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+        "output_bytes": 2360046,
+        "input_bytes": 21577000,
+        "figure_counts": {
+          "GENERATED": 17,
+          "SKIPPED": 1
+        },
+        "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+      },
+      {
+        "records": 50000,
+        "synthetic": true,
+        "bootstrap_repetitions": 20,
+        "timings_seconds": {
+          "input_parsing": 2.067504700011341,
+          "validation": 4.479347600019537,
+          "statistical_calculation": 16.661819900007686,
+          "plot_generation": 8.317431100003887,
+          "total_analysis_before_publication": 31.841886800015345,
+          "total_wall_clock_analysis": 32.0637410999916
+        },
+        "peak_process_memory_bytes": 829685760,
+        "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+        "output_bytes": 2363858,
+        "input_bytes": 107885000,
+        "figure_counts": {
+          "GENERATED": 17,
+          "SKIPPED": 1
+        },
+        "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+      }
+    ],
+    "fixture_location": "B:\\MLSE\\JudgeBreakPoint\\.local-tmp\\task02-synthetic-benchmark-aff6347b79bf4f61a0d9f3c36bdbe4e8",
+    "fixture_generation_excluded_from_analysis_timings": true
+  },
+  "real_artifact_status": "UNAVAILABLE \u2014 INPUT MISSING",
+  "risk_status_counts": {
+    "RESOLVED": 17,
+    "DEFERRED WITH JUSTIFICATION": 5,
+    "BLOCKED": 1,
+    "OPEN": 2,
+    "PARTIALLY RESOLVED": 2
+  },
+  "git_status": " M .gitignore\n M Scripts/compute_similarity.py\n M Scripts/generate_cases.py\n M Scripts/generate_qa.py\n M Scripts/get_data.py\n M Scripts/merge_results.py\n M Scripts/preprocess_data.py\n M Scripts/run_judge.py\n M Scripts/run_models.py\n M run_pipeline.py\n?? .env.example\n?? PROJECT_HANDOVER.md\n?? README.md\n?? Scripts/__init__.py\n?? Scripts/analysis/\n?? Scripts/analyze_results.py\n?? Scripts/api.py\n?? Scripts/common.py\n?? Scripts/evaluation.py\n?? Scripts/identity.py\n?? Scripts/prompts.py\n?? Scripts/runtime.py\n?? docs/\n?? pytest.ini\n?? requirements-dev.txt\n?? requirements-lock-windows-cpu.txt\n?? requirements.txt\n?? tests/\n",
+  "constraints": {
+    "live_completions": 0,
+    "dataset_downloads": 0,
+    "model_weight_downloads": 0,
+    "cuda_retries": 0,
+    "pushes": 0,
+    "task03_started": false
+  },
+  "limitations": [
+    "No real research outcomes or independently validated judge failure",
+    "Missing upstream payloads limit merged-only identity verification",
+    "Threshold defaults and bootstrap precision exploratory",
+    "GPU/Linux/Sheshnag/provider compatibility remain unverified",
+    "Single-writer recovery only; no concurrent transaction guarantee"
+  ],
+  "review_archive_evidence": "archive_verification.json (external final digest)",
+  "next_action": "Project Manager source/archive review; authorize next task separately"
+}

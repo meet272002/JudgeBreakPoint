@@ -1,0 +1,12 @@
+{
+  "dataset": "sentence-transformers/reddit-title-body",
+  "revision": "60f9fef73b56b73dfaefeab3729410f3cf9f846d",
+  "config": "default",
+  "split": "train",
+  "status": "BLOCKED",
+  "reason": "No verified license/usage basis for intended local pilot; no external LLM transfer authorized.",
+  "max_scan": 5000,
+  "max_accepted": 1000,
+  "max_http_body_bytes": 20971520,
+  "max_seconds": 120
+}

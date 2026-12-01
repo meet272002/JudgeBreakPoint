@@ -1,0 +1,4268 @@
+[
+  {
+    "path": "/experiments?limit=100",
+    "ms": 447.1060000360012,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 87.15760003542528,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 43.4743000078015,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 37.39389998372644,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 27.149599976837635,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 24.13109998451546,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 44.171699963044375,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 7.380700029898435,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 100.19379999721423,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 21.51569997658953,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 26.38890000525862,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 37.66239999094978,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 26.16349997697398,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 27.010400022845715,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 23.989300010725856,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 22.927400015760213,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 7.978999987244606,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 36.30650002742186,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 26.79039997747168,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 25.736599985975772,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 37.95030002947897,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 24.760200001765043,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 38.715900038369,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 46.280300011858344,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 47.7567000198178,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 15.336399956140667,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 21.318400045856833,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 10.243899945635349,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 24.897800001781434,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 27.11220004130155,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 42.325700051151216,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 44.853400031570345,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 25.38409997941926,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 38.70510001434013,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 11.791099968831986,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 17.959499964490533,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 39.51919998507947,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 78.69019999634475,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 37.45779994642362,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 75.31030004611239,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 51.33810004917905,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 87.51230000052601,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 62.68809997709468,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 47.50799998873845,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 31.127800000831485,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 33.41169998748228,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 40.98409996367991,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 92.54560002591461,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 109.40299998037517,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 58.53519996162504,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 90.09889996377751,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 50.38289999356493,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 56.77340005058795,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 45.91700003948063,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 38.46419998444617,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 58.65090002771467,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 34.3775000073947,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 103.42020000098273,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 74.02739999815822,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 51.80409998865798,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 77.49659998808056,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 20.71120002074167,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 116.14810000173748,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 45.0808999594301,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 77.73170003201813,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 57.73340002633631,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 72.8759000194259,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 65.74509997153655,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 61.07039999915287,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 43.821899977046996,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 42.82769997371361,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 41.339200048241764,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 18.44760001404211,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 90.33149998867884,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 72.3918000003323,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 46.82909999974072,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 88.80579995457083,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 108.64099999889731,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 136.48929999908432,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 82.11080002365634,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 132.7879999880679,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 96.79879999021068,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 129.76929999422282,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 137.18099996913224,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 139.81099997181445,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 125.82620000466704,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 147.864899947308,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 158.80999999353662,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 125.05199998850003,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 148.76869996078312,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 120.96870003733784,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 144.99820000492036,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 171.7818999895826,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 142.7698999759741,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 113.09140000957996,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 164.27459998521954,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 120.69439998595044,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 94.98310001799837,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 127.96190002700314,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 92.26140001555905,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 140.29670000309125,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 129.0971000562422,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 140.94479999039322,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 100.5126999807544,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 128.34170000860468,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 123.89059999259189,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 82.67580001847818,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 108.2524000084959,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 13.65599996643141,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 77.35740003408864,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 74.72650002455339,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 116.13449995638803,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 137.73039996158332,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 101.26450000097975,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 102.08639997290447,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 94.13099999073893,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 130.3351999958977,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 122.13149998569861,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 159.4333999673836,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 167.3261999967508,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 167.9646000266075,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 182.94719996629283,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 222.3748000105843,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 205.51820000400767,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 181.49970000376925,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 236.0554999904707,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 218.02489995025098,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 256.97889999719337,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 236.09690001467243,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 264.3183999462053,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 293.1300000054762,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 305.3722000331618,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 301.634399977047,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 299.1185000282712,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 302.0971000078134,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 292.1826000092551,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 300.0294999801554,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 298.3904999564402,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 330.8816000353545,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 349.0417000139132,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 317.71240005036816,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 328.3458999940194,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 327.22109998576343,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 310.2684000041336,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 288.62970002228394,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 317.1961000189185,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 341.0716999787837,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 337.48419996118173,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 330.5986999766901,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 330.0786000327207,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 323.90570000279695,
+    "status": 200,
+    "items": 82,
+    "total": 82,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/metrics",
+    "ms": 306.3245000084862,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/status",
+    "ms": 308.0319000291638,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 287.3088999767788,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "ms": 299.8309999820776,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 272.0026000170037,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "ms": 282.78420004062355,
+    "status": 200,
+    "items": 100,
+    "total": 200,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_200/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 272.32119999825954,
+    "status": 200,
+    "items": 100,
+    "total": 100,
+    "records": 200,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 25.755099952220917,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 31.646299990825355,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 36.1024999874644,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 56.00169999524951,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 59.2534999595955,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 36.759399983566254,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 56.32049997802824,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 22.150999982841313,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 46.51260003447533,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 35.05910001695156,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 54.057200031820685,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 49.68550003832206,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 38.24599995277822,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 54.52129995683208,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 35.89759999886155,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 33.033300016541034,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 9.149999998044223,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 26.01730002788827,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 9.099500020965934,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 40.04659998463467,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 33.24379998957738,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 37.23610000452027,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 33.52969995466992,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 34.57640000851825,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 51.42099998192862,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 24.12960003130138,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 38.162500015459955,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 26.199799962341785,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 53.889799979515374,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 36.93589998874813,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 61.906600021757185,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 46.95969994645566,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 36.00409999489784,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 54.23999996855855,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 7.848500041291118,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 36.171199986711144,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 17.56599999498576,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 59.73709997488186,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 88.56789994752035,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 88.54470000369474,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 101.86130000511184,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 93.89229997759685,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 99.78719998616725,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 29.85449996776879,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 34.602400031872094,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 27.323300018906593,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 63.20720002986491,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 121.79669999750331,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 126.81279995013028,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 107.64589998871088,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 102.63209999538958,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 65.18470001174137,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 36.59289999632165,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 47.67689999425784,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 35.390299977734685,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 60.80480001401156,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 61.459099990315735,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 81.42689999658614,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 128.89439996797591,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 51.94509995635599,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 79.99399997061118,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 20.725300011690706,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 37.25520003354177,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 24.193899997044355,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 62.27920000674203,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 71.20010000653565,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 129.4869999983348,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 124.93019999237731,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 101.42890003044158,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 57.54060001345351,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 41.195199999492615,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 46.09429999254644,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 88.38550001382828,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 54.85040001804009,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 133.61730001633987,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 112.71640000632033,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 113.7258000089787,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 108.94080001162365,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 71.39419997110963,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 69.69340000068769,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 67.48430000152439,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 42.27729997364804,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 133.62210005288944,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 156.32890001870692,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 166.60299996146932,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 168.98100002435967,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 192.85729998955503,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 157.4541000300087,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 57.226100005209446,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 91.16619999986142,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 51.255300000775605,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 133.2336999475956,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 155.72249999968335,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 250.56209997273982,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 160.12570000020787,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 173.04620001232252,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 165.89699999894947,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 49.38919999403879,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 105.53850000724196,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 45.410600025206804,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 157.3352999985218,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 151.03539999108762,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 134.7121999715455,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 145.58220002800226,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 137.2607999946922,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 133.2533999811858,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 109.20300002908334,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 87.86690002307296,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 17.631999973673373,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 77.04999996349216,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 142.46050000656396,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 196.01880002301186,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 135.7234999886714,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 187.99330003093928,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 129.93589998222888,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 21.51559997582808,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 188.5255000088364,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 23.096999968402088,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 167.8859000094235,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 157.20239997608587,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 220.94089997699484,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 198.02200002595782,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 198.15690000541508,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 190.98399998620152,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 182.5428999727592,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 202.56479998352006,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 200.1466000219807,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 269.367000029888,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 363.6775999912061,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 306.73479998949915,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 307.5023000128567,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 355.12819996802136,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 303.51659998996183,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 231.43009998602793,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 303.0136000015773,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 255.92209998285398,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 350.7587999920361,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 313.2194000063464,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 291.48989997338504,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 337.7127000130713,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 305.1931000081822,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 283.44420000212267,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 281.2079999712296,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 296.2011999916285,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 290.9535000217147,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 307.81150003895164,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 331.0487999697216,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 393.15580000402406,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 325.4245000425726,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 378.96170001477003,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 342.39229996455833,
+    "status": 200,
+    "items": 100,
+    "total": 2848,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/metrics",
+    "ms": 250.45350001892075,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/status",
+    "ms": 269.72460001707077,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 211.78569999756292,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=0",
+    "ms": 303.26790001709014,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=5000",
+    "ms": 228.21639996254817,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&offset=9900",
+    "ms": 287.75299998233095,
+    "status": 200,
+    "items": 100,
+    "total": 10000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_10000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 274.05810001073405,
+    "status": 200,
+    "items": 100,
+    "total": 5000,
+    "records": 10000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 9.847899957094342,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 73.40679998742417,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 62.306399981025606,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 76.78920001490042,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 62.9649999900721,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 70.60829998226836,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 50.64999999012798,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 7.688399986363947,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 29.488599975593388,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 19.781999988481402,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 72.02279998455197,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 61.61209999118,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 72.27840000996366,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 60.56340003851801,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 69.9474000139162,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 47.43079998297617,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 7.989000005181879,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 12.675300007686019,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 8.078699989710003,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 47.976400004699826,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 64.89899998996407,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 93.79880002234131,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 59.759599971584976,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 81.66299998993054,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 46.74899997189641,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 7.533499971032143,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 13.100099982693791,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 7.110600010491908,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 75.57799998903647,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 62.81819997821003,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 75.09520003804937,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 179.2721999809146,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 79.04780004173517,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 50.991800031624734,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 25.041199987754226,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 21.962900005746633,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 1
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 26.027100044302642,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 81.58499997807667,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 133.47140001133084,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 162.7413000096567,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 115.61630002688617,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 139.2028999980539,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 96.13620000891387,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 46.41879996052012,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 54.73240005085245,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 34.38550001010299,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 118.10449999757111,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 218.4836000087671,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 267.5788000342436,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 253.4054999705404,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 183.82380000548437,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 119.89819997688755,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 76.4690000214614,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 81.68430003570393,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 63.914199999999255,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 184.52239996986464,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 333.71139998780563,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 364.925800007768,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 310.2269000373781,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 266.2353999912739,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 193.9466000185348,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 90.2366999653168,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 69.89879999309778,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 56.415900005958974,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 142.4432000494562,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 293.0282999877818,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 250.72650000220165,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 191.68679998256266,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 257.41000002017245,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 126.34909996995702,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 29.54139997018501,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 71.77020004019141,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 5
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 17.248600022867322,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 184.93489996762946,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 315.5459000263363,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 379.12670004880056,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 273.8872999907471,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 251.25830003526062,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 189.96689998311922,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 20.562199992127717,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 43.87620004126802,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 35.18840001197532,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 207.34129997435957,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 306.3799000228755,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 350.25910002877936,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 327.5630999705754,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 238.73040004400536,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 190.84920000750571,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 170.1183000113815,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 167.03620000043884,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 139.38249996863306,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 262.03119999263436,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 327.4667999939993,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 356.53430002275854,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 324.8289000475779,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 320.90719998814166,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 183.7023999541998,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 40.3844999964349,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 61.625100031960756,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 41.989299992565066,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 196.16880000103265,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 260.09549997979775,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 312.9682000144385,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 296.92430002614856,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 177.14350001187995,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 193.73699999414384,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 24.719599983654916,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 147.18899998115376,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 10
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 12.721699953544885,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 278.30460004042834,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 214.72539997193962,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 729.644000006374,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 471.1126000038348,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 542.1403999789618,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 157.15169999748468,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 31.97589999763295,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 38.925500004552305,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 21.40600001439452,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 282.3570999898948,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 681.9155000266619,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 820.8125999663025,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 436.5172000252642,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 684.7375999786891,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 251.54379999730736,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 63.96380002843216,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 125.38010004209355,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 96.77170001668856,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 767.0864999527112,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 753.4486999502406,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 735.4796000290662,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 768.7074999557808,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 737.5182000105269,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 725.2844000468031,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 578.3590000355616,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 739.3766000168398,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 702.1884000278078,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 756.154400005471,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 977.2704999777488,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 1143.671700032428,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 965.621400042437,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 1016.1079000099562,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 992.8458000067621,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 708.5769000113942,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 716.9530999963172,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 685.3432999923825,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 741.5073000011034,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 853.1010000151582,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 828.1875000102445,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 577.2605999954976,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&judge=SIM_JUDGE_1",
+    "ms": 650.0306000234559,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&disagreement_min=0.2&disagreement_max=0.4",
+    "ms": 528.6025000386871,
+    "status": 200,
+    "items": 100,
+    "total": 14237,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/metrics",
+    "ms": 360.31769996043295,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/status",
+    "ms": 232.8063999884762,
+    "status": 200,
+    "items": 0,
+    "total": null,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments?limit=100",
+    "ms": 297.604700026568,
+    "status": 200,
+    "items": 3,
+    "total": 3,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "ms": 414.81649997876957,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=25000",
+    "ms": 464.7768999566324,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&offset=49900",
+    "ms": 515.0718000368215,
+    "status": 200,
+    "items": 100,
+    "total": 50000,
+    "records": 50000,
+    "concurrency": 25
+  },
+  {
+    "path": "/experiments/api_synthetic_50000/results?limit=100&candidate=SIM_CANDIDATE_0",
+    "ms": 504.9316000076942,
+    "status": 200,
+    "items": 100,
+    "total": 25000,
+    "records": 50000,
+    "concurrency": 25
+  }
+]

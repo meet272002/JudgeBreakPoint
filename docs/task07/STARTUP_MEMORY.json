@@ -1,0 +1,15 @@
+{
+  "scope": "Fresh-process backend import only; not total Uvicorn server overhead",
+  "import_seconds": 3.0904487000079826,
+  "before": {
+    "rss_bytes": 22847488,
+    "process_lifetime_peak_rss_bytes": 22847488
+  },
+  "after": {
+    "rss_bytes": 47136768,
+    "process_lifetime_peak_rss_bytes": 48431104
+  },
+  "torch_imported": false,
+  "transformer_library_imported": false,
+  "RSS_delta_bytes": 24289280
+}

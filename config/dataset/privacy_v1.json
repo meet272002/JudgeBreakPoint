@@ -1,0 +1,19 @@
+{
+  "version": "privacy-v1",
+  "default_action": "redact_obvious_identifiers_and_require_review",
+  "exclude": [
+    "credential",
+    "highly_sensitive_personal"
+  ],
+  "review": [
+    "email",
+    "phone",
+    "address",
+    "account",
+    "user_mention",
+    "url",
+    "possible_name",
+    "prompt_injection"
+  ],
+  "guarantee": "Pattern screening is incomplete; no claim of complete anonymization."
+}

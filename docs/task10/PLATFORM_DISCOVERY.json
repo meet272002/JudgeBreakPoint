@@ -1,0 +1,48 @@
+{
+  "remote_access": {
+    "configured_authorized_host": false,
+    "configured_platform_endpoint": false,
+    "connection_attempts": 0,
+    "ssh_config_present": false,
+    "project_vscode_settings_present": false,
+    "platform_env_key_names": [],
+    "blocker": "No institution deployment URL/personal platform key or authorized SSH host/user/access method configured. Public upstream docs do not identify an institutional allocation.",
+    "git_ssh_command_mentions_platform": false
+  },
+  "local": {
+    "wsl_inventory": {
+      "exit_code": 0,
+      "stdout": "Ubuntu\r\nEduPathTask17Eval-a98d9ffe\r\ndocker-desktop",
+      "stderr": ""
+    },
+    "docker_inventory": {
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "failed to connect to the docker API at npipe:////./pipe/dockerDesktopLinuxEngine; check if the path is correct and if the daemon is running: open //./pipe/dockerDesktopLinuxEngine: The system cannot find the file specified.\n"
+    }
+  },
+  "git": {
+    "origin": "https://github.com/meet272002/JudgeBreakPoint",
+    "local_branch": "main",
+    "tracking_branch": "origin/main",
+    "HEAD": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92",
+    "working_tree_changed_paths": 59,
+    "remote_network_verification": false
+  },
+  "public_upstream": {
+    "documentation": "https://sheshnag.io/",
+    "repository": "https://github.com/gamekeepers/sheshnag",
+    "institution_deployment_identity_confirmed": false,
+    "interface": "Documented batch inference service; shell/project hosting access is not established"
+  },
+  "unverified_remote_fields": [
+    "institution deployment URL/authorization",
+    "OS/Python",
+    "CPU/GPU/RAM/storage",
+    "CUDA driver/runtime",
+    "scheduler/allocation lifetime",
+    "network egress/external API policy",
+    "storage persistence/local filesystem locking",
+    "remote checkout/branch and current account quotas"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "command": "npm run build (includes TypeScript checking)",
+  "exit_code": 0,
+  "seconds": 44.00462379999226,
+  "build_files": [
+    {
+      "path": "assets/index-Dxm5eRxF.css",
+      "bytes": 19360,
+      "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+    },
+    {
+      "path": "assets/index-wJW7tP48.js",
+      "bytes": 772566,
+      "sha256": "1fb6cf1caf4b94d6bccd54e0eac961178820a602e0d010d014885fb861589f88"
+    },
+    {
+      "path": "index.html",
+      "bytes": 575,
+      "sha256": "b1bfca3bfe2aea91c8b19f821a37eecc5b90e763cb9a4cb5d3d14108a7474863"
+    }
+  ]
+}

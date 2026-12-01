@@ -1,0 +1,524 @@
+{
+  "task": "TASK01",
+  "audit_timestamp": "2026-11-28T10:54:39.970474+05:30",
+  "branch": "main",
+  "commit": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92",
+  "initial_status_before_collection": "?? docs/\n",
+  "environment": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Program Files\\Python313\\python.exe",
+    "os": "Windows-11-10.0.26300-SP0",
+    "virtual_environment": false,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpu_count": 16,
+    "packages": {
+      "datasets": "4.8.4",
+      "groq": null,
+      "python-dotenv": "1.2.2",
+      "sentence-transformers": "5.3.0",
+      "torch": "2.13.0"
+    },
+    "torch_runtime": {
+      "torch": "2.13.0+cpu",
+      "cuda_build": null,
+      "cuda_available": false,
+      "device_count": 0
+    },
+    "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 5881 MiB, 610.91"
+  },
+  "script_inventory": [
+    {
+      "path": "run_pipeline.py",
+      "bytes": 508,
+      "lines": 23,
+      "sha256": "75cb7230699f633dbe643a44a1fd2b17e5f6ccc42bbf60aeb13797025a936a51",
+      "imports": [
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "Scripts/compute_similarity.py",
+      "bytes": 19157,
+      "lines": 686,
+      "sha256": "bf6da0053e06f5388a1233f455c63055f7755885cac1b3f35609672105257f4d",
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "sentence_transformers",
+        "time",
+        "torch"
+      ]
+    },
+    {
+      "path": "Scripts/generate_cases.py",
+      "bytes": 1324,
+      "lines": 46,
+      "sha256": "46ff62acb69929e89d9deb6eb2475ed623d0cc81f78b340e2446738caf762e8f",
+      "imports": [
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/generate_qa.py",
+      "bytes": 10142,
+      "lines": 334,
+      "sha256": "87152a16918b1611e673cd050d8c0225ab1159008922b6a65340bb972544e822",
+      "imports": [
+        "argparse",
+        "dotenv",
+        "groq",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    },
+    {
+      "path": "Scripts/get_data.py",
+      "bytes": 740,
+      "lines": 38,
+      "sha256": "8fc8476ddd71cceb2ac6b68370efc2c59167510c09cabad2e6053a03b3a6d1ce",
+      "imports": [
+        "datasets",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/merge_results.py",
+      "bytes": 13406,
+      "lines": 458,
+      "sha256": "03362a1bbc2e5976695b811ac96266e13573468d33428dec4f06ea1e38a59387",
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/preprocess_data.py",
+      "bytes": 3512,
+      "lines": 131,
+      "sha256": "878e3c8340fa21f6f129f096fb0bd90285cd8405a4024e2c55ee8213bab9921a",
+      "imports": [
+        "json",
+        "pathlib",
+        "re"
+      ]
+    },
+    {
+      "path": "Scripts/run_judge.py",
+      "bytes": 21083,
+      "lines": 735,
+      "sha256": "56c26df7024229cbb1917e052875ee6c86d805c665fc33abeb4bdaaa23c583c4",
+      "imports": [
+        "argparse",
+        "datetime",
+        "dotenv",
+        "groq",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    },
+    {
+      "path": "Scripts/run_models.py",
+      "bytes": 10530,
+      "lines": 347,
+      "sha256": "285e29cc48960205c5ce66a19e9371eaf7922ba8451b724203b841a02f1c9528",
+      "imports": [
+        "argparse",
+        "datetime",
+        "dotenv",
+        "groq",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "syntax:run_pipeline.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:compute_similarity.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:generate_cases.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:generate_qa.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:get_data.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:merge_results.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:preprocess_data.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:run_judge.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "syntax:run_models.py",
+      "status": "PASS",
+      "evidence": "Compiled source in memory; no imports or top-level execution."
+    },
+    {
+      "name": "package:datasets",
+      "status": "PASS",
+      "evidence": "4.8.4"
+    },
+    {
+      "name": "package:groq",
+      "status": "FAIL",
+      "evidence": "None"
+    },
+    {
+      "name": "package:python-dotenv",
+      "status": "PASS",
+      "evidence": "1.2.2"
+    },
+    {
+      "name": "package:sentence-transformers",
+      "status": "PASS",
+      "evidence": "5.3.0"
+    },
+    {
+      "name": "package:torch",
+      "status": "PASS",
+      "evidence": "2.13.0"
+    },
+    {
+      "name": "dependency consistency",
+      "status": "FAIL",
+      "evidence": "streamlit 1.55.0 has requirement pandas<3,>=1.4.0, but you have pandas 3.0.2.\ntorchaudio 2.6.0+cu124 has requirement torch==2.6.0+cu124, but you have torch 2.13.0.\ntorchvision 0.21.0+cu124 has requirement torch==2.6.0+cu124, but you have torch 2.13.0.\n"
+    },
+    {
+      "name": "torch import and device probe",
+      "status": "PASS",
+      "evidence": "{\"torch\": \"2.13.0+cpu\", \"cuda_build\": null, \"cuda_available\": false, \"device_count\": 0}\n"
+    },
+    {
+      "name": "GPU driver probe",
+      "status": "PASS",
+      "evidence": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 5881 MiB, 610.91\n"
+    },
+    {
+      "name": "import:datasets",
+      "status": "PASS",
+      "evidence": "import OK\n"
+    },
+    {
+      "name": "import:dotenv",
+      "status": "PASS",
+      "evidence": "import OK\n"
+    },
+    {
+      "name": "import:sentence_transformers",
+      "status": "FAIL",
+      "evidence": "TIMEOUT"
+    },
+    {
+      "name": "CLI help:generate_qa.py",
+      "status": "FAIL",
+      "evidence": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\generate_qa.py\", line 8, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "name": "CLI help:run_models.py",
+      "status": "FAIL",
+      "evidence": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\run_models.py\", line 9, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "name": "CLI help:run_judge.py",
+      "status": "FAIL",
+      "evidence": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\run_judge.py\", line 10, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "name": "CLI help:compute_similarity.py",
+      "status": "FAIL",
+      "evidence": "TIMEOUT"
+    },
+    {
+      "name": "CLI help:merge_results.py",
+      "status": "PASS",
+      "evidence": "usage: merge_results.py [-h] [--judge-outputs JUDGE_OUTPUTS]\n                        [--similarity-outputs SIMILARITY_OUTPUTS]\n                        [--output OUTPUT] [--overwrite]\n\nMerge LLM judge results with Sentence Transformer similarity scores and\ncompute disagreement metrics.\n\noptions:\n  -h, --help            show this help message and exit\n  --judge-outputs JUDGE_OUTPUTS\n                        Judge results JSONL. Default: B:\\MLSE\\JudgeBreakPoint\\\n                        data\\results\\judge_outputs.jsonl\n  --similarity-outputs SIMILARITY_OUTPUTS\n                        Similarity results JSONL. Default: B:\\MLSE\\JudgeBreakP\n                        oint\\data\\results\\similarity_scores.jsonl\n  --output OUTPUT       Merged output JSONL. Default: B:\\MLSE\\JudgeBreakPoint\\\n                        data\\results\\merged_results.jsonl\n  --overwrite           Overwrite the merged output file if it already exists.\n"
+    },
+    {
+      "name": "merge valid formulas",
+      "status": "PASS",
+      "evidence": "J=.8 C=.2 -> S=.6 D=.2 d=.2; synthetic only."
+    },
+    {
+      "name": "hash mismatch excludes stale match",
+      "status": "PASS",
+      "evidence": "No match; warning printed; exit 0. Hash matching works; nonzero policy tested separately."
+    },
+    {
+      "name": "zero-match merge signals failure",
+      "status": "FAIL",
+      "evidence": "Actual exit=0"
+    },
+    {
+      "name": "merge preserves or rejects invalid original scores",
+      "status": "FAIL",
+      "evidence": "Input J=5 C=2; output=[(1.0, 1.0)]"
+    },
+    {
+      "name": "merge rejects nonfinite scores",
+      "status": "FAIL",
+      "evidence": "NaN/Infinity synthetic inputs emitted 1 successful rows."
+    },
+    {
+      "name": "merge rejects ambiguous duplicates",
+      "status": "FAIL",
+      "evidence": "Duplicate judge keys emitted 2 rows; latest similarity selected."
+    },
+    {
+      "name": "judge rejects NaN",
+      "status": "FAIL",
+      "evidence": "AST-isolated validate_score test."
+    },
+    {
+      "name": "candidate rejects null fields",
+      "status": "FAIL",
+      "evidence": "AST-isolated validate_case accepts null as string None."
+    },
+    {
+      "name": "judge rejects finite out-of-range",
+      "status": "PASS",
+      "evidence": "Synthetic score=2."
+    },
+    {
+      "name": "case loader rejects duplicate IDs",
+      "status": "FAIL",
+      "evidence": "AST-isolated loader; duplicate last occurrence wins."
+    },
+    {
+      "name": "candidate cache includes input fingerprint",
+      "status": "FAIL",
+      "evidence": "AST-isolated cache keys contain only case_id and model, irrespective of narrative/question/config changes."
+    },
+    {
+      "name": "QA limit preserves existing complete output",
+      "status": "FAIL",
+      "evidence": "AST-isolated main with inert client; two-row existing fixture replaced by one-row output. ======================================================================\nGenerating questions and reference answers\n======================================================================\nInput : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\qa_input.jsonl\nOutput: B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\qa_existing_output.jsonl\nModel : openai/gpt-oss-120b\n\n[1] SYNTHETIC_0: already has Q&A, preserving it.\n\n======================================================================\nQ&A generation completed\n======================================================================\nCases read        : 1\nQ&A generated     : 0\nExisting preserved: 1\nFailed            : 0\nSaved to          : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\qa_existing_output.jsonl\n"
+    },
+    {
+      "name": "candidate main propagates exhausted failures",
+      "status": "FAIL",
+      "evidence": "AST-isolated main returns normally after injected failed request; failed row written."
+    },
+    {
+      "name": "handover availability",
+      "status": "BLOCKED",
+      "evidence": "PROJECT_HANDOVER.md absent in workspace and sibling archive."
+    },
+    {
+      "name": "real data reconciliation",
+      "status": "BLOCKED",
+      "evidence": "All eight expected artifacts absent: NOT VERIFIED \u2014 INPUT MISSING."
+    },
+    {
+      "name": "live API and provider model validation",
+      "status": "NOT TESTED",
+      "evidence": "No authorization for quota-consuming calls; SDK missing."
+    },
+    {
+      "name": "real embedding execution",
+      "status": "NOT TESTED",
+      "evidence": "No input artifacts; no model weight download authorized."
+    },
+    {
+      "name": "live pipeline",
+      "status": "NOT TESTED",
+      "evidence": "Acquisition and API side effects; explicitly excluded by authorization."
+    },
+    {
+      "name": "Sheshnag execution",
+      "status": "NOT TESTED",
+      "evidence": "No remote access or resource evidence supplied."
+    },
+    {
+      "name": "CIM CPU/RAM detail",
+      "status": "BLOCKED",
+      "evidence": "Get-CimInstance Win32_Processor/Win32_OperatingSystem denied by environment."
+    },
+    {
+      "name": "current tracked-file secret pattern scan",
+      "status": "PASS",
+      "evidence": "Matches (locations only): []"
+    },
+    {
+      "name": "tracked source preserved",
+      "status": "PASS",
+      "evidence": "All 11 initially tracked files unchanged."
+    }
+  ],
+  "check_counts": {
+    "PASS": 23,
+    "FAIL": 17,
+    "PARTIAL": 0,
+    "NOT TESTED": 4,
+    "BLOCKED": 3,
+    "NOT APPLICABLE": 0
+  },
+  "secret_scan_hits": [],
+  "commands": [
+    {
+      "command": "git status --porcelain",
+      "exit_code": 0,
+      "stdout": "?? docs/\n",
+      "stderr": ""
+    },
+    {
+      "command": "git branch --show-current",
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    {
+      "command": "git rev-parse HEAD",
+      "exit_code": 0,
+      "stdout": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92\n",
+      "stderr": ""
+    },
+    {
+      "command": "git ls-files",
+      "exit_code": 0,
+      "stdout": ".gitignore\nScripts/compute_similarity.py\nScripts/generate_cases.py\nScripts/generate_qa.py\nScripts/get_data.py\nScripts/merge_results.py\nScripts/preprocess_data.py\nScripts/run_judge.py\nScripts/run_models.py\nrequirenment.txt\nrun_pipeline.py\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -m pip check",
+      "exit_code": 1,
+      "stdout": "streamlit 1.55.0 has requirement pandas<3,>=1.4.0, but you have pandas 3.0.2.\ntorchaudio 2.6.0+cu124 has requirement torch==2.6.0+cu124, but you have torch 2.13.0.\ntorchvision 0.21.0+cu124 has requirement torch==2.6.0+cu124, but you have torch 2.13.0.\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -c \"import torch,json; print(json.dumps({'torch':torch.__version__,'cuda_build':torch.version.cuda,'cuda_available':torch.cuda.is_available(),'device_count':torch.cuda.device_count()}))\"",
+      "exit_code": 0,
+      "stdout": "{\"torch\": \"2.13.0+cpu\", \"cuda_build\": null, \"cuda_available\": false, \"device_count\": 0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "nvidia-smi --query-gpu=name,memory.total,memory.free,driver_version --format=csv,noheader",
+      "exit_code": 0,
+      "stdout": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 5881 MiB, 610.91\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -c \"import datasets; print(\\\"import OK\\\")\"",
+      "exit_code": 0,
+      "stdout": "import OK\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -c \"import dotenv; print(\\\"import OK\\\")\"",
+      "exit_code": 0,
+      "stdout": "import OK\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -c \"import sentence_transformers; print(\\\"import OK\\\")\"",
+      "exit_code": null,
+      "stdout": "",
+      "stderr": "TIMEOUT"
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/generate_qa.py --help",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\generate_qa.py\", line 8, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/run_models.py --help",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\run_models.py\", line 9, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/run_judge.py --help",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"B:\\MLSE\\JudgeBreakPoint\\Scripts\\run_judge.py\", line 10, in <module>\n    from groq import Groq\nModuleNotFoundError: No module named 'groq'\n"
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/compute_similarity.py --help",
+      "exit_code": null,
+      "stdout": "",
+      "stderr": "TIMEOUT"
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --help",
+      "exit_code": 0,
+      "stdout": "usage: merge_results.py [-h] [--judge-outputs JUDGE_OUTPUTS]\n                        [--similarity-outputs SIMILARITY_OUTPUTS]\n                        [--output OUTPUT] [--overwrite]\n\nMerge LLM judge results with Sentence Transformer similarity scores and\ncompute disagreement metrics.\n\noptions:\n  -h, --help            show this help message and exit\n  --judge-outputs JUDGE_OUTPUTS\n                        Judge results JSONL. Default: B:\\MLSE\\JudgeBreakPoint\\\n                        data\\results\\judge_outputs.jsonl\n  --similarity-outputs SIMILARITY_OUTPUTS\n                        Similarity results JSONL. Default: B:\\MLSE\\JudgeBreakP\n                        oint\\data\\results\\similarity_scores.jsonl\n  --output OUTPUT       Merged output JSONL. Default: B:\\MLSE\\JudgeBreakPoint\\\n                        data\\results\\merged_results.jsonl\n  --overwrite           Overwrite the merged output file if it already exists.\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --judge-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_judge.jsonl --similarity-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_similarity.jsonl --output B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_merged.jsonl",
+      "exit_code": 0,
+      "stdout": "============================================================================\nMerging judge and similarity results\n============================================================================\nJudge results      : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_judge.jsonl\nSimilarity results : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_similarity.jsonl\nOutput             : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_merged.jsonl\n\n============================================================================\nMerge completed\n============================================================================\nSuccessful judge records : 1\nSimilarity records       : 1\nMerged records           : 1\nMissing similarity match : 0\nInvalid scores skipped   : 0\nDuplicate similarity keys: 0\nSaved to                 : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\valid_merged.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --judge-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_judge.jsonl --similarity-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_similarity.jsonl --output B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_merged.jsonl",
+      "exit_code": 0,
+      "stdout": "============================================================================\nMerging judge and similarity results\n============================================================================\nJudge results      : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_judge.jsonl\nSimilarity results : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_similarity.jsonl\nOutput             : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_merged.jsonl\n\n============================================================================\nMerge completed\n============================================================================\nSuccessful judge records : 1\nSimilarity records       : 1\nMerged records           : 0\nMissing similarity match : 1\nInvalid scores skipped   : 0\nDuplicate similarity keys: 0\nSaved to                 : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\changed_hash_merged.jsonl\n\nWARNING: No records were merged. Check that the case_id, candidate_model, candidate-response hash, and reference-answer hash match between the judge and similarity files.\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --judge-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_judge.jsonl --similarity-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_similarity.jsonl --output B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_merged.jsonl",
+      "exit_code": 0,
+      "stdout": "============================================================================\nMerging judge and similarity results\n============================================================================\nJudge results      : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_judge.jsonl\nSimilarity results : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_similarity.jsonl\nOutput             : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_merged.jsonl\n\n============================================================================\nMerge completed\n============================================================================\nSuccessful judge records : 1\nSimilarity records       : 1\nMerged records           : 1\nMissing similarity match : 0\nInvalid scores skipped   : 0\nDuplicate similarity keys: 0\nSaved to                 : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\out_of_range_merged.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --judge-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_judge.jsonl --similarity-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_similarity.jsonl --output B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_merged.jsonl",
+      "exit_code": 0,
+      "stdout": "============================================================================\nMerging judge and similarity results\n============================================================================\nJudge results      : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_judge.jsonl\nSimilarity results : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_similarity.jsonl\nOutput             : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_merged.jsonl\n\n============================================================================\nMerge completed\n============================================================================\nSuccessful judge records : 1\nSimilarity records       : 1\nMerged records           : 1\nMissing similarity match : 0\nInvalid scores skipped   : 0\nDuplicate similarity keys: 0\nSaved to                 : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\nonfinite_merged.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "command": "\"C:\\Program Files\\Python313\\python.exe\" -B Scripts/merge_results.py --judge-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_judge.jsonl --similarity-outputs B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_similarity.jsonl --output B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_merged.jsonl",
+      "exit_code": 0,
+      "stdout": "============================================================================\nMerging judge and similarity results\n============================================================================\nJudge results      : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_judge.jsonl\nSimilarity results : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_similarity.jsonl\nOutput             : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_merged.jsonl\n\n============================================================================\nMerge completed\n============================================================================\nSuccessful judge records : 2\nSimilarity records       : 1\nMerged records           : 2\nMissing similarity match : 0\nInvalid scores skipped   : 0\nDuplicate similarity keys: 1\nSaved to                 : B:\\MLSE\\JudgeBreakPoint\\docs\\task01\\synthetic_fixtures\\duplicate_merged.jsonl\n",
+      "stderr": ""
+    },
+    {
+      "command": "git diff --exit-code -- .gitignore Scripts/compute_similarity.py Scripts/generate_cases.py Scripts/generate_qa.py Scripts/get_data.py Scripts/merge_results.py Scripts/preprocess_data.py Scripts/run_judge.py Scripts/run_models.py requirenment.txt run_pipeline.py",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

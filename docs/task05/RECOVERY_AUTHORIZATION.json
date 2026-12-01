@@ -1,0 +1,15 @@
+{
+  "source_type": "EXPLICIT_PROJECT_OWNER_INSTRUCTION",
+  "instruction_sha256": "ec006d45d3df868244f4aa7202c72dc92e23fbe92123f0075e15aebd8ca506bc",
+  "config_sha256": "f39f5ad10e5a68ef7960de44b4f6f75973fbdd904ea8ae0d55b9ad6725708b77",
+  "case_id": "AUTHORED_V1_F03_B",
+  "candidate_model": "qwen/qwen3.8-27b",
+  "judges": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "new_attempt_limit": 6,
+  "additional_per_job_limit": 2,
+  "free_only": true,
+  "note": "Exact owner-supplied TASK05 recovery allowance; separate from and additional to preserved TASK04B history. No fabricated signature or human review."
+}

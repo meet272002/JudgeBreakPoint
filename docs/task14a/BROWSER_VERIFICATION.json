@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "synthetic": false,
+  "actual_institution_calls": 0,
+  "hosted_completions": 0,
+  "pages": [
+    "overview",
+    "dataset",
+    "reliability",
+    "responses",
+    "performance",
+    "system",
+    "artifacts",
+    "experiments",
+    "experiments"
+  ],
+  "checks": [
+    {
+      "name": "Original overview displays canonical 200 records",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Controlled overview shows unreviewed provenance",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Frozen dataset remains 50 cases",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "No fabricated human error or breakpoint",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Essential responsive layout has no viewport overflow",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Navigation and snapshot selection remain available",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Response categories are visible",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Response context and unreviewed reference retained",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "GPU evidence is displayed without executing benchmarks",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Local monitor retains LIVE disabled warning",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Research artifacts are accessible",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Plan preview does not automatically execute",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_d4cfa292b983489d90/status",
+      "passed": true
+    },
+    {
+      "name": "Creating does not execute MOCK jobs",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_d4cfa292b983489d90/status",
+      "passed": true
+    },
+    {
+      "name": "Explicit MOCK completed three jobs and two attempts",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_d4cfa292b983489d90/status",
+      "passed": true
+    },
+    {
+      "name": "Completed MOCK resume repeats no attempts",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_d4cfa292b983489d90/results",
+      "passed": true
+    },
+    {
+      "name": "MOCK output stays synthetic",
+      "passed": true
+    },
+    {
+      "name": "HTTP /providers/sheshnag",
+      "passed": true
+    },
+    {
+      "name": "Sheshnag status is local and campus-deferred",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task05/results?limit=1",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task13/results?limit=1",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/task12/results?limit=1",
+      "passed": true
+    },
+    {
+      "name": "Study snapshot counts remain 200/205/217",
+      "passed": true
+    },
+    {
+      "name": "HTTP /health",
+      "passed": true
+    },
+    {
+      "name": "No hosted execution or model initialization enabled",
+      "passed": true
+    },
+    {
+      "name": "Eight application pages verified",
+      "passed": true
+    },
+    {
+      "name": "No browser console errors or exceptions",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "mock_experiment_id": "api_ui_d4cfa292b983489d90",
+  "screenshots": 2
+}

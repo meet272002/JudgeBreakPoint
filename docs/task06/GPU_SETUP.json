@@ -1,0 +1,25 @@
+{
+  "status": "INSTALLED",
+  "download_bytes": 2867409626,
+  "reused_partial_bytes": 164626432,
+  "range_connections": 16,
+  "max_retries_per_range": 1,
+  "wheel_sha256": "fbde8f6a9ec8c76979a0d14df21c10b9e5cab6f0d106a73ca73e2179bc597cae",
+  "wheel_url": "https://download-r2.pytorch.org/whl/cu128/torch-2.10.0%2Bcu128-cp312-cp312-win_amd64.whl",
+  "resumed_setup_wall_seconds": 888.2358841999667,
+  "isolation": "GPU torch in .venv-gpu; read-only dependency reuse from CPU environment via .pth",
+  "CPU_environment_modified": false,
+  "driver_changes": false,
+  "model_downloads": 0,
+  "returncode": 0,
+  "official_references": [
+    "https://pytorch.org/get-started/previous-versions/",
+    "https://docs.nvidia.com/deploy/cuda-compatibility/latest/minor-version-compatibility.html"
+  ],
+  "storage_budget": {
+    "initial_free_GiB": 25.210739135742188,
+    "wheel_GiB": 2.6704833153635263,
+    "estimated_wheel_plus_install_GiB": 8,
+    "actual_GPU_environment_bytes": 4584061531
+  }
+}

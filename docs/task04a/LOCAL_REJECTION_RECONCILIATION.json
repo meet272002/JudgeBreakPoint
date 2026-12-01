@@ -1,0 +1,25 @@
+{
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "reason": "Temporary execution-wrapper byte guard rejected requests locally before SDK dispatch; byte bound was stricter than the token planning assumption.",
+  "original_ledger_sha256": "f85c2c9f50f1a739127e741269cb704bea3142a77688bcfd766b8030a70ceca9",
+  "original_ledger_copy": "provider_attempts.before_local_rejection_recovery.jsonl",
+  "not_dispatched_reservations": [
+    14,
+    15,
+    17,
+    18,
+    20,
+    21
+  ],
+  "affected_logical_jobs": {
+    "54b1b4e6b0b8581b9f4d87dfa2350570ea62421a15ce95312d48f8bf61739ad9": 2,
+    "fc43e13a2d1d9001be8efe05ba55c608f5d5c0974b81949aa47590f0c95258a8": 2,
+    "cfe9995b47ed64e8ad204bbaac9559ed7356019598c65465252a5e744aedcc92": 2
+  },
+  "provider_dispatches_before_recovery": 17,
+  "local_rejections": 6,
+  "global_reservations_still_count_towards_limit": 40,
+  "actual_per_job_provider_dispatch_limit": 2,
+  "successful_cached_jobs_not_repeated": true,
+  "method": "Retain all ledger rows and global ceiling. For only the three proven local-rejection fingerprints, discount their two non-dispatch reservations from the per-job actual-provider-attempt check during this recovery. No unknown, network-failed or successful dispatch is discounted."
+}

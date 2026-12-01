@@ -1,0 +1,26 @@
+
+> judgebreakpoint-dashboard@1.0.0 test
+> node --test src/math.test.ts src/api.test.ts
+
+✔ API client retains sanitized unauthorized errors (128.0674ms)
+✔ invalid collection is rejected (3.1274ms)
+✔ non-object response is rejected (1.204ms)
+✔ analysis rows use bounded 100-record pages (6.5671ms)
+✔ oversized analysis collections are rejected rather than downloaded (1.7032ms)
+✔ runtime bearer token stays in the request header (1.1148ms)
+✔ read-only Sheshnag actual runs retain provider and LIVE label (0.7812ms)
+✔ mock Sheshnag runs are never labeled actual (0.8194ms)
+✔ strict exploratory threshold and distinct candidate counts (5.8907ms)
+✔ histograms include upper edge exactly once (2.0018ms)
+✔ signed bins retain negative values (0.5931ms)
+✔ empty samples have no fabricated mean (0.3562ms)
+✔ strict shortcut excludes exact threshold with inclusive API bounds (3.5604ms)
+✔ CSV escapes quotes and spreadsheet formulas (0.7519ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 803.8023

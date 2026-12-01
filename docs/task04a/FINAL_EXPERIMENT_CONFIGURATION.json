@@ -1,0 +1,62 @@
+{
+  "status": "PROPOSED_NOT_FINAL_NOT_AUTHORIZED",
+  "configuration": {
+    "account_evidence": ".local-tmp/task04a-approvals/account.json",
+    "candidate_aliases": [
+      "gpt_oss_20b",
+      "qwen_3_8_27b"
+    ],
+    "case_ids": [
+      "AUTHORED_V1_F03_A",
+      "AUTHORED_V1_F07_B",
+      "AUTHORED_V1_F05_B",
+      "AUTHORED_V1_F19_B",
+      "AUTHORED_V1_F18_B"
+    ],
+    "cases": ".local-tmp/task04a-reviewed/accepted_cases.jsonl",
+    "completion_budget": 20,
+    "controlled_variant_count": 0,
+    "dataset_manifest": ".local-tmp/task04a-reviewed/dataset_manifest.json",
+    "embedding_cache": ".cache/huggingface/hub",
+    "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "embedding_readiness": "docs/task03b/environment_readiness.json",
+    "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "embedding_weights_sha256": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+    "experiment_id": "TASK04A_SMOKE_V1",
+    "experiment_kind": "ordinary_candidate_generation",
+    "judge_profiles": [
+      "gpt_oss_baseline_bounded"
+    ],
+    "judge_repeats": 1,
+    "max_attempts": 2,
+    "output_dir": "experiment_runs/task04a_smoke_v1",
+    "owner_approval": ".local-tmp/task04a-approvals/run_owner.json",
+    "protocol": "TASK04A_SMOKE_V1",
+    "provider_attempt_budget": 40,
+    "reference_generation_required": false,
+    "runtime_contract_sha256": "6fe879fbe38e83199fa70f40106191bd6195064bf2ddb74f46c59860efcfd787",
+    "status": "PROPOSED_NOT_AUTHORIZED_AWAITING_GENUINE_REVIEW",
+    "timeout_seconds": 60,
+    "usage_authorization": ".local-tmp/task04a-approvals/usage.json"
+  },
+  "config_sha256": "320b535f3384d924529efde84dd56651b4caa368e8d1579eab3e3574aa75b1f9",
+  "accepted_dataset_manifest_id": null,
+  "actual_human_review_count": 0,
+  "owner_adoption_approval": false,
+  "external_processing_approval": false,
+  "authenticated_metadata_permission": false,
+  "live_run_approval": false,
+  "blocking_gates": [
+    "benchmark_membership",
+    "independent_annotation_coverage",
+    "reference_validity",
+    "usage_authorization",
+    "accepted_five_case_snapshot",
+    "owner_adoption_and_external_scope",
+    "credential_presence",
+    "account_availability_and_quotas",
+    "planned_quota_capacity",
+    "owner_run_authorization"
+  ],
+  "finalization": "Replace missing accepted snapshot only after genuine review; refresh preflight and obtain owner approval of the exact resulting digest."
+}

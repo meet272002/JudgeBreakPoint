@@ -1,0 +1,300 @@
+{
+  "retrieved_at_utc": "2026-11-28T07:53:07.400567+00:00",
+  "authenticated": false,
+  "sources": {
+    "drop": {
+      "url": "https://huggingface.co/api/datasets/allenai/drop",
+      "status": "FAILED",
+      "error_code": "HTTPError"
+    },
+    "musique": {
+      "url": "https://api.github.com/repos/StonyBrookNLP/musique/commits/main",
+      "status": 200,
+      "response_bytes": 36197,
+      "response_sha256": "5178eaf9303a711913c0dcd02d129d8e1dec80ca84ed2ecd650546bbf8c35e7d",
+      "metadata": {
+        "sha": "922ac98f19a201998dbdae6d7f2887a5258dbdeb",
+        "commit_date": "2024-06-12T19:40:56Z",
+        "html_url": "https://github.com/StonyBrookNLP/musique/commit/922ac98f19a201998dbdae6d7f2887a5258dbdeb"
+      }
+    },
+    "hotpot": {
+      "url": "https://api.github.com/repos/hotpotqa/hotpot/commits/master",
+      "status": 200,
+      "response_bytes": 6432,
+      "response_sha256": "47db6c6adf4c2f721c252c8942eb77c6df33cfc8430752002d243e54d64f4577",
+      "metadata": {
+        "sha": "3635853403a8735609ee997664e1528f4480762a",
+        "commit_date": "2019-02-14T18:01:48Z",
+        "html_url": "https://github.com/hotpotqa/hotpot/commit/3635853403a8735609ee997664e1528f4480762a"
+      }
+    },
+    "narrativeqa": {
+      "url": "https://api.github.com/repos/google-deepmind/narrativeqa/commits/master",
+      "status": 200,
+      "response_bytes": 12594,
+      "response_sha256": "cf6f02f74910064cd9a9cd376a9137b1c3559e78d1efcedc07c87ca24937448e",
+      "metadata": {
+        "sha": "904246f6d1fe99a99a08a03501fe3e619af2cee5",
+        "commit_date": "2020-04-15T09:16:12Z",
+        "html_url": "https://github.com/google-deepmind/narrativeqa/commit/904246f6d1fe99a99a08a03501fe3e619af2cee5"
+      }
+    },
+    "embedding": {
+      "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2?blobs=true",
+      "status": 200,
+      "response_bytes": 10391,
+      "response_sha256": "c243639119fdda008961f49330ad21a89735a530bb08b616e78e098040f84723",
+      "metadata": {
+        "id": "sentence-transformers/all-mpnet-base-v2",
+        "author": "sentence-transformers",
+        "sha": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+        "cardData": {
+          "language": "en",
+          "license": "apache-2.0",
+          "library_name": "sentence-transformers",
+          "tags": [
+            "sentence-transformers",
+            "feature-extraction",
+            "sentence-similarity",
+            "transformers",
+            "text-embeddings-inference"
+          ],
+          "datasets": [
+            "s2orc",
+            "flax-sentence-embeddings/stackexchange_xml",
+            "ms_marco",
+            "gooaq",
+            "yahoo_answers_topics",
+            "code_search_net",
+            "search_qa",
+            "eli5",
+            "snli",
+            "multi_nli",
+            "wikihow",
+            "natural_questions",
+            "trivia_qa",
+            "embedding-data/sentence-compression",
+            "embedding-data/flickr30k-captions",
+            "embedding-data/altlex",
+            "embedding-data/simple-wiki",
+            "embedding-data/QQP",
+            "embedding-data/SPECTER",
+            "embedding-data/PAQ_pairs",
+            "embedding-data/WikiAnswers"
+          ],
+          "pipeline_tag": "sentence-similarity"
+        },
+        "siblings": [
+          {
+            "rfilename": ".gitattributes",
+            "blobId": "2bf99854609538f90af03c921c41a0cbde670b2f",
+            "size": 1229
+          },
+          {
+            "rfilename": "1_Pooling/config.json",
+            "blobId": "4e09f293dfe90bba49f87cfe7996271f07be2666",
+            "size": 190
+          },
+          {
+            "rfilename": "README.md",
+            "blobId": "1452a960a1189347d079efa950d3c87d5706c0d6",
+            "size": 11612
+          },
+          {
+            "rfilename": "config.json",
+            "blobId": "b9fd4298819da011007a6a4ceb728c860914fc88",
+            "size": 571
+          },
+          {
+            "rfilename": "config_sentence_transformers.json",
+            "blobId": "fd1b291129c607e5d49799f87cb219b27f98acdf",
+            "size": 116
+          },
+          {
+            "rfilename": "data_config.json",
+            "blobId": "2e85f0eac205cf444bdf97ede4935603ca6a0416",
+            "size": 39265
+          },
+          {
+            "rfilename": "model.safetensors",
+            "blobId": "8a4d902ecd2fe30af6f3ccb0d37b7e280992d8ad",
+            "size": 437971872,
+            "lfs": {
+              "sha256": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+              "size": 437971872,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "modules.json",
+            "blobId": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+            "size": 349
+          },
+          {
+            "rfilename": "onnx/model.onnx",
+            "blobId": "f2c572c400f18dfce7d6dd28788b47c8b6fc8d33",
+            "size": 435826548,
+            "lfs": {
+              "sha256": "74187b16d9c946fea252e120cfd7a12c5779d8b8b86838a2e4c56573c47941bd",
+              "size": 435826548,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_O1.onnx",
+            "blobId": "5c8850a2679393189f75be4113fa653791d27cfd",
+            "size": 435730180,
+            "lfs": {
+              "sha256": "5c0b47004076ab40bf15a2c52b98a53e985ebb84faaeeb6d2551768f96e384b0",
+              "size": 435730180,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_O2.onnx",
+            "blobId": "148b23cd035aa6b6aad9f15e9e71879323f1b8a8",
+            "size": 435666661,
+            "lfs": {
+              "sha256": "14d01256f5f3d2245b15b596173bca4367c9405fde5700dd7fb4e110708c1793",
+              "size": 435666661,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_O3.onnx",
+            "blobId": "cb220e8df4b826b7fef4d6dcdd709456964bf4aa",
+            "size": 435666516,
+            "lfs": {
+              "sha256": "dd55510706038d0817b7d41bf2078f01472e4865190584ad624e8ab79bbcb310",
+              "size": 435666516,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_O4.onnx",
+            "blobId": "37e2d7943e64361ddc7131075fe16cb708b46372",
+            "size": 217894954,
+            "lfs": {
+              "sha256": "cab2a54139fc4fd5b8e2a23cb5729ee28dc44cfde685ad3356d533653e635310",
+              "size": 217894954,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_qint8_arm64.onnx",
+            "blobId": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+            "size": 110124379,
+            "lfs": {
+              "sha256": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+              "size": 110124379,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_qint8_avx512.onnx",
+            "blobId": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+            "size": 110124379,
+            "lfs": {
+              "sha256": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+              "size": 110124379,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_qint8_avx512_vnni.onnx",
+            "blobId": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+            "size": 110124379,
+            "lfs": {
+              "sha256": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+              "size": 110124379,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "onnx/model_quint8_avx2.onnx",
+            "blobId": "38be8d1e74075429c6ade2f16bd74a59a328895e",
+            "size": 110207323,
+            "lfs": {
+              "sha256": "aa5c27172d77bbd1cbae3628cbac4b26d7c12adabff25d2d4285d0f29159b237",
+              "size": 110207323,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "openvino/openvino_model.bin",
+            "blobId": "6dbc2ce15f36a06ab7d9870dca7f031cc2261408",
+            "size": 435583684,
+            "lfs": {
+              "sha256": "5c3279d833888eaab745e24b652126c5a71375af185ac21aa47e112e2468dec0",
+              "size": 435583684,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "openvino/openvino_model.xml",
+            "blobId": "ee7a352b38786bc47c75ea02bc17d0317ecd1a21",
+            "size": 432773
+          },
+          {
+            "rfilename": "openvino/openvino_model_qint8_quantized.bin",
+            "blobId": "2e8a02f7325f31f0ade43ee1ec36ac70391b2cfa",
+            "size": 109974792,
+            "lfs": {
+              "sha256": "fde0c650018f5e244f793316b666aaf4758d4e19072f430e59eb2bcc414895ce",
+              "size": 109974792,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "openvino/openvino_model_qint8_quantized.xml",
+            "blobId": "da85b306e7dd0ab41bff24c857cced1bba95f101",
+            "size": 741875
+          },
+          {
+            "rfilename": "pytorch_model.bin",
+            "blobId": "30f684bec488ea3bf1b2c7816f997243b6e86434",
+            "size": 438011953,
+            "lfs": {
+              "sha256": "a8fd120b1a0032e70ff3d4b8ab8e46a6d01c2cb08ffe7c007a021c1788928146",
+              "size": 438011953,
+              "pointerSize": 134
+            }
+          },
+          {
+            "rfilename": "sentence_bert_config.json",
+            "blobId": "4eb670bb4e7f34e9031acec2b86d39e5c921198e",
+            "size": 53
+          },
+          {
+            "rfilename": "special_tokens_map.json",
+            "blobId": "378d4fa393d5eaccf69c437a20f1cda6ac65c14d",
+            "size": 239
+          },
+          {
+            "rfilename": "tokenizer.json",
+            "blobId": "7c8e194053bc80e27e19bb2125469e4f289ab2b3",
+            "size": 466021
+          },
+          {
+            "rfilename": "tokenizer_config.json",
+            "blobId": "20ae1276042f43d1c80f4f7b7f084a8704592c1d",
+            "size": 363
+          },
+          {
+            "rfilename": "train_script.py",
+            "blobId": "4ac8dde434b7e7919dff242b49154d1af9d1b620",
+            "size": 13123
+          },
+          {
+            "rfilename": "vocab.txt",
+            "blobId": "1c51ab79a2298a340952d3e6012042a9c84bbe4d",
+            "size": 231536
+          }
+        ],
+        "private": false,
+        "gated": false
+      }
+    }
+  }
+}

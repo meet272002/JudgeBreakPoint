@@ -1,0 +1,41 @@
+{
+  "account_evidence": ".local-tmp/task04a-approvals/exploratory_account.json",
+  "candidate_aliases": [
+    "gpt_oss_20b",
+    "qwen_3_8_27b"
+  ],
+  "case_ids": [
+    "AUTHORED_V1_F03_A",
+    "AUTHORED_V1_F07_B",
+    "AUTHORED_V1_F05_B",
+    "AUTHORED_V1_F19_B",
+    "AUTHORED_V1_F18_B"
+  ],
+  "cases": "docs/task04a/review_package/selected_drafts.jsonl",
+  "completion_budget": 20,
+  "controlled_variant_count": 0,
+  "dataset_manifest": "docs/task04a/review_package/review_content_manifest.json",
+  "embedding_cache": ".cache/huggingface/hub",
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "embedding_readiness": "docs/task03b/environment_readiness.json",
+  "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "embedding_weights_sha256": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+  "experiment_id": "TASK04A_EXPLORATORY_V1",
+  "experiment_kind": "ordinary_candidate_generation",
+  "judge_profiles": [
+    "gpt_oss_baseline_bounded"
+  ],
+  "judge_repeats": 1,
+  "max_attempts": 2,
+  "output_dir": "experiment_runs/task04a_exploratory_v1",
+  "owner_approval": "docs/task04a/exploratory_owner_instruction.json",
+  "protocol": "TASK04A_SMOKE_V1",
+  "provider_attempt_budget": 40,
+  "reference_generation_required": false,
+  "runtime_contract_sha256": "6fe879fbe38e83199fa70f40106191bd6195064bf2ddb74f46c59860efcfd787",
+  "status": "AUTHORIZED_EXPLORATORY_PENDING_PRIVATE_CREDENTIAL_AND_ACCOUNT_CHECKS",
+  "timeout_seconds": 60,
+  "usage_authorization": "docs/task04a/exploratory_owner_instruction.json",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "input_token_allowance": 4096
+}

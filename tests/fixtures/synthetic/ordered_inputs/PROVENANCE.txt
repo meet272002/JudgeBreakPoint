@@ -1,0 +1,2 @@
+SYNTHETIC TEST DATA — NOT EXPERIMENTAL RESULTS
+Scores, token counts, and request timings are constructed controls, not model measurements.

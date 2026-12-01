@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "system": "Linux",
+  "python": "3.12.3",
+  "dataset_cases": 50,
+  "historical_counts": {
+    "task04a": 10,
+    "task04b": 198,
+    "task05": 200
+  },
+  "canonical_records_exact": 200,
+  "offline_remerged_records": 100,
+  "idempotent_import": true,
+  "integrity": {
+    "integrity_check": "ok",
+    "foreign_key_errors": [],
+    "schema_version": 1,
+    "journal_mode": "wal",
+    "counts": {
+      "datasets": 1,
+      "cases": 50,
+      "experiments": 3,
+      "candidate_outputs": 209,
+      "judge_evaluations": 408,
+      "semantic_comparisons": 209,
+      "evaluations": 408,
+      "jobs": 400,
+      "attempts": 324,
+      "metrics": 3,
+      "artifacts": 373,
+      "benchmarks": 1
+    }
+  },
+  "backup_restore": true,
+  "scope": "Local offline validation/import/merge/SQLite recovery; no model or provider execution",
+  "hosted_calls": 0
+}

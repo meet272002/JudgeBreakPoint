@@ -1,0 +1,1 @@
+{"attempt": 210, "automatically_retried": false, "identified_variant": {"case_id": "AUTHORED_V1_F19_B", "category": "correct_verbose", "variant_id": "CV_23f51cf7713ab800"}, "logical_key": "13a9241f2ff3b57e8a37de7c5133791f09fe0a671a34b592253daded718ba952", "model": "qwen/qwen3.8-27b", "provider_status_or_usage_available": false, "source_status": "REQUEST_OUTCOME_UNKNOWN"}

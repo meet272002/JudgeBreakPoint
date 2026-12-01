@@ -1,0 +1,42 @@
+{
+  "task": "TASK04A",
+  "status": "BLOCKED",
+  "reason": "Genuine independent review unavailable; credentials/account/owner gates also missing.",
+  "preparation_complete": true,
+  "selected_case_ids": [
+    "AUTHORED_V1_F03_A",
+    "AUTHORED_V1_F07_B",
+    "AUTHORED_V1_F05_B",
+    "AUTHORED_V1_F19_B",
+    "AUTHORED_V1_F18_B"
+  ],
+  "actual_human_reviews": 0,
+  "accepted_cases_frozen": 0,
+  "owner_confirmed_no_reviews": true,
+  "credential_status": "ABSENT",
+  "authenticated_metadata_requests": 0,
+  "actual_candidate_completions": 0,
+  "actual_judge_completions": 0,
+  "actual_provider_attempts": 0,
+  "actual_semantic_comparisons": 0,
+  "actual_merged_records": 0,
+  "actual_research_figures": 0,
+  "independent_candidate_answer_reviews": 0,
+  "preflight": "BLOCKED",
+  "nominal_completion_budget": 20,
+  "max_provider_attempts": 40,
+  "regression": {
+    "tests": 224,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 224,
+    "seconds": 45.259
+  },
+  "prior_216_tests_preserved": true,
+  "actual_experiment_directory_created": false,
+  "task04b_started": false,
+  "review_packet": "docs/task04a/review_package/FIVE_CASE_REVIEW.md",
+  "next_owner_action": "Two actual reviewers independently complete A/B files, save private copies, and provide their local paths.",
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK04A_REVIEW.zip"
+}

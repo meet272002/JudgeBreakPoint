@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "original_task04b_snapshot_files_unchanged": 206,
+  "prior_198_measurements_preserved": true,
+  "additional_provider_attempts": 3,
+  "additional_successful_completions": 3,
+  "additional_provider_failures": 0,
+  "repeated_successful_requests": 0,
+  "additional_semantic_comparisons": 1,
+  "reused_provider_successes": 297,
+  "reused_semantic_successes": 99,
+  "final_coverage": {
+    "candidate_responses": 100,
+    "judge_evaluations": 200,
+    "semantic_comparisons": 100,
+    "merged_records": 200
+  },
+  "checkpoint": {
+    "planned": 400,
+    "completed": 400,
+    "pending": 0,
+    "failed": 0,
+    "blocked": 0,
+    "unknown": 0,
+    "states": {
+      "SUCCEEDED": 400
+    },
+    "quota_wait_seconds": 0.0
+  },
+  "actual_updated_figure_pairs": 46,
+  "all_unreviewed_exploratory_provenance": true,
+  "validated_breakpoint_claims": false
+}

@@ -1,0 +1,408 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "/api/v1/health HTTP status",
+      "passed": true
+    },
+    {
+      "check": "live disabled",
+      "passed": true
+    },
+    {
+      "check": "/openapi.json HTTP status",
+      "passed": true
+    },
+    {
+      "check": "all 22 REST operations preserved",
+      "passed": true
+    },
+    {
+      "check": "OpenAPI contracts unchanged",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/datasets HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/datasets/authored_v1 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/datasets/authored_v1/cases?limit=2&offset=1 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "dataset page",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/datasets/authored_v1/cases?domain=technology&reasoning=constraint_satisfaction&limit=2 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments HTTP status",
+      "passed": true
+    },
+    {
+      "check": "snapshots separate",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task04a HTTP status",
+      "passed": true
+    },
+    {
+      "check": "task04a count",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task04b HTTP status",
+      "passed": true
+    },
+    {
+      "check": "task04b count",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "task05 count",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=100&offset=0 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=100&offset=100 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "all 200 returned rows exactly match source and stable order",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0.1&disagreement_max=0.9&limit=5 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?candidate=%27+OR+1%3D1+--&limit=5 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "injection treated as literal",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/metrics HTTP status",
+      "passed": true
+    },
+    {
+      "check": "saved metrics",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/status HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/benchmarks/task06 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/api_task08_http_191ab3e172/run HTTP status",
+      "passed": true
+    },
+    {
+      "check": "mock foreground completed",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/api_task08_http_191ab3e172/status HTTP status",
+      "passed": true
+    },
+    {
+      "check": "persisted job/attempt status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/api_task08_http_191ab3e172/results HTTP status",
+      "passed": true
+    },
+    {
+      "check": "mock provenance remains separate",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/api_task08_http_191ab3e172/resume HTTP status",
+      "passed": true
+    },
+    {
+      "check": "completed resume does not repeat attempts",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    },
+    {
+      "check": "/api/v1/experiments/task05/results?limit=25&offset=25 HTTP status",
+      "passed": true
+    }
+  ],
+  "checks_passed": 47,
+  "requests": [
+    {
+      "path": "/api/v1/health",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 240.94699998386204
+    },
+    {
+      "path": "/openapi.json",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 137.53350003389642
+    },
+    {
+      "path": "/api/v1/datasets",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 24.715200008358806
+    },
+    {
+      "path": "/api/v1/datasets/authored_v1",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 23.967399960383773
+    },
+    {
+      "path": "/api/v1/datasets/authored_v1/cases?limit=2&offset=1",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 30.379300005733967
+    },
+    {
+      "path": "/api/v1/datasets/authored_v1/cases?domain=technology&reasoning=constraint_satisfaction&limit=2",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 54.27090002922341
+    },
+    {
+      "path": "/api/v1/experiments",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 153.80390000063926
+    },
+    {
+      "path": "/api/v1/experiments/task04a",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 41.19580000406131
+    },
+    {
+      "path": "/api/v1/experiments/task04b",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 48.597400018479675
+    },
+    {
+      "path": "/api/v1/experiments/task05",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 67.93750001816079
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=100&offset=0",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 149.09790002275258
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=100&offset=100",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 98.5849000280723
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 60.1794000249356
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0.1&disagreement_max=0.9&limit=5",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 76.61129999905825
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?candidate=%27+OR+1%3D1+--&limit=5",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 60.35029998747632
+    },
+    {
+      "path": "/api/v1/experiments/task05/metrics",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 50.52839999552816
+    },
+    {
+      "path": "/api/v1/experiments/task05/status",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 49.566400004550815
+    },
+    {
+      "path": "/api/v1/benchmarks/task06",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 43.248699977993965
+    },
+    {
+      "path": "/api/v1/experiments",
+      "method": "POST",
+      "status": 201,
+      "latency_ms": 379.72839997382835
+    },
+    {
+      "path": "/api/v1/experiments/api_task08_http_191ab3e172/run",
+      "method": "POST",
+      "status": 200,
+      "latency_ms": 5705.712599970866
+    },
+    {
+      "path": "/api/v1/experiments/api_task08_http_191ab3e172/status",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 65.88359997840598
+    },
+    {
+      "path": "/api/v1/experiments/api_task08_http_191ab3e172/results",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 45.70600000442937
+    },
+    {
+      "path": "/api/v1/experiments/api_task08_http_191ab3e172/resume",
+      "method": "POST",
+      "status": 200,
+      "latency_ms": 182.35919997096062
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 106.0283999540843
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 98.64839998772368
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 86.15970000391826
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 67.81119998777285
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 72.64630001736805
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 74.07899998361245
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 69.29319998016581
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 73.21810000576079
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=25&offset=25",
+      "method": "GET",
+      "status": 200,
+      "latency_ms": 81.66580001125112
+    }
+  ],
+  "request_count": 32,
+  "warm_result_latency_ms": {
+    "median": 74.07899998361245,
+    "p95": 106.0283999540843,
+    "samples": [
+      106.0283999540843,
+      98.64839998772368,
+      86.15970000391826,
+      67.81119998777285,
+      72.64630001736805,
+      74.07899998361245,
+      69.29319998016581,
+      73.21810000576079,
+      81.66580001125112
+    ]
+  },
+  "LLM_completion_calls": 0,
+  "live_enabled": false,
+  "mock_experiment_id": "api_task08_http_191ab3e172",
+  "OpenAPI_unchanged": true
+}

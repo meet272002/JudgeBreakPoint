@@ -1,0 +1,100 @@
+{
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "started_at_utc": "2026-11-28T17:49:59.446185+00:00",
+  "status": "COMPLETED",
+  "stages": {
+    "Scripts.run_models": {
+      "wall_seconds": 0.05675879999762401
+    },
+    "Scripts.run_judge": {
+      "wall_seconds": 120.53490389999934
+    },
+    "Scripts.compute_similarity": {
+      "wall_seconds": 30.735460200026864
+    },
+    "Scripts.analyze_results": {
+      "wall_seconds": 12.87406539998483
+    }
+  },
+  "requests": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "status": "RESPONSE_RECEIVED",
+      "logical_request_fingerprint": "54b1b4e6b0b8581b9f4d87dfa2350570ea62421a15ce95312d48f8bf61739ad9",
+      "network_wall_seconds": 1.406817700015381,
+      "input_byte_upper_bound": 4186,
+      "usage": {
+        "completion_tokens": 156,
+        "prompt_tokens": 930,
+        "total_tokens": 1086,
+        "completion_time": 0.360918081,
+        "completion_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "prompt_time": 0.01796612,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "queue_time": 0.166050568,
+        "total_time": 0.378884201
+      },
+      "finish_reason": "stop"
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "status": "RESPONSE_RECEIVED",
+      "logical_request_fingerprint": "fc43e13a2d1d9001be8efe05ba55c608f5d5c0974b81949aa47590f0c95258a8",
+      "network_wall_seconds": 1.0230560000054538,
+      "input_byte_upper_bound": 4426,
+      "usage": {
+        "completion_tokens": 174,
+        "prompt_tokens": 952,
+        "total_tokens": 1126,
+        "completion_time": 0.362219676,
+        "completion_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "prompt_time": 0.458402999,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "queue_time": 0.163138614,
+        "total_time": 0.820622675
+      },
+      "finish_reason": "stop"
+    },
+    {
+      "model": "openai/gpt-oss-120b",
+      "status": "RESPONSE_RECEIVED",
+      "logical_request_fingerprint": "cfe9995b47ed64e8ad204bbaac9559ed7356019598c65465252a5e744aedcc92",
+      "network_wall_seconds": 0.7350658999930602,
+      "input_byte_upper_bound": 4165,
+      "usage": {
+        "completion_tokens": 212,
+        "prompt_tokens": 902,
+        "total_tokens": 1114,
+        "completion_time": 0.464085819,
+        "completion_tokens_details": {
+          "reasoning_tokens": 71
+        },
+        "prompt_time": 0.017843462,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "queue_time": 0.162734388,
+        "total_time": 0.481929281
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "pacing_wait_seconds": 117.07346659997711,
+  "local_rejection_reconciliation": "docs/task04a/LOCAL_REJECTION_RECONCILIATION.json",
+  "result": {
+    "status": "COMPLETED",
+    "execution_mode": "LIVE",
+    "experiment_mode": "EXPLORATORY_UNREVIEWED",
+    "output_dir": "B:\\MLSE\\JudgeBreakPoint\\experiment_runs\\task04a_exploratory_v1"
+  },
+  "ended_at_utc": "2026-11-28T17:52:45.966474+00:00",
+  "total_wall_seconds": 166.5202746000141
+}

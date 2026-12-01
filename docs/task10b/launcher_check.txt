@@ -1,0 +1,1 @@
+Start-Sheshnag-Experiment.cmd default invocation returned exit code 0, displayed campus guide/preflight instructions and made no remote call.

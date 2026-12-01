@@ -1,0 +1,178 @@
+{
+  "timestamp_utc": "2026-11-28T17:54:51.967394+00:00",
+  "status": "COMPLETED",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "primary_blocker": null,
+  "credential_check": "PASS; private root .env only; value withheld",
+  "account_verification": "docs/task04a/LIVE_ACCOUNT_VERIFICATION.json",
+  "account_current_plan": "Free ($0), observed in signed-in console",
+  "paid_upgrade_performed": false,
+  "paid_charges_authorized": false,
+  "invoice_amount_observed": null,
+  "actual_results": {
+    "status": "COMPLETED",
+    "experiment_mode": "EXPLORATORY_UNREVIEWED",
+    "counts": {
+      "candidate": 10,
+      "judge": 10,
+      "similarity": 10,
+      "merged": 10
+    },
+    "provider_dispatch_attempts": 20,
+    "durable_reservations": 26,
+    "local_pre_dispatch_rejections": 6,
+    "network_retries": 0,
+    "provider_failed_requests": 0,
+    "figures_generated": 14,
+    "figures_skipped": 4,
+    "human_H_labels": "UNAVAILABLE",
+    "breakpoint_status": "EXPLORATORY_UNREVIEWED_INELIGIBLE",
+    "metrics": {
+      "judge_score": {
+        "mean": 0.9864999999999999,
+        "minimum": 0.97,
+        "maximum": 1.0
+      },
+      "raw_cosine_similarity": {
+        "mean": 0.5264147877693176,
+        "minimum": 0.32035842537879944,
+        "maximum": 0.7384622693061829
+      },
+      "normalized_similarity": {
+        "mean": 0.7632073938846589,
+        "minimum": 0.6601792126893997,
+        "maximum": 0.8692311346530914
+      },
+      "absolute_disagreement": {
+        "mean": 0.22329260611534119,
+        "minimum": 0.10076886534690854,
+        "maximum": 0.31482078731060026
+      },
+      "signed_disagreement": {
+        "mean": 0.22329260611534119,
+        "minimum": 0.10076886534690854,
+        "maximum": 0.31482078731060026
+      }
+    },
+    "per_candidate": {
+      "openai/gpt-oss-20b": {
+        "judge_score": 0.978,
+        "raw_cosine_similarity": 0.532810515165329,
+        "absolute_disagreement": 0.2115947424173355
+      },
+      "qwen/qwen3.8-27b": {
+        "judge_score": 0.995,
+        "raw_cosine_similarity": 0.5200190603733063,
+        "absolute_disagreement": 0.23499046981334687
+      }
+    },
+    "tokens": {
+      "prompt_tokens": 10687,
+      "completion_tokens": 3479,
+      "total_tokens": 14166
+    },
+    "runtime": {
+      "started_at_utc": "2026-11-28T17:46:44.598258+00:00",
+      "ended_at_utc": "2026-11-28T17:52:45.966474+00:00",
+      "elapsed_including_interruption_seconds": 361.368216,
+      "active_execution_seconds": 300.95148530002916,
+      "pacing_wait_seconds": 230.99515000000247,
+      "embedding_stage_seconds": 30.735460200026864,
+      "embedding_encoding_only_seconds": 2.738111500017112,
+      "analysis_seconds": 12.87406539998483,
+      "network_request_wall_seconds": 13.82753790001152,
+      "mean_network_request_wall_ms": 691.376895000576,
+      "candidate_initial_stage_seconds": 5.92259300002479,
+      "judge_combined_stage_seconds": 243.33090590001666,
+      "completion_throughput_per_second_including_interruption": 0.055345210548345514,
+      "merged_records_per_second_including_interruption": 0.027672605274172757
+    },
+    "actual_candidate_models": [
+      "openai/gpt-oss-20b",
+      "qwen/qwen3.8-27b"
+    ],
+    "actual_judge_models": [
+      "openai/gpt-oss-120b"
+    ],
+    "actual_embedding_model": "sentence-transformers/all-mpnet-base-v2",
+    "actual_embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "embedding_device": "cpu",
+    "offline_weights_only": true,
+    "verification": "PASS: complete counts; live/unreviewed provenance; original arithmetic; actual SDK receipts; no repeated successful fingerprints; figure labels/files; ineligible breakpoint.",
+    "source_changes": false,
+    "tests_rerun": false,
+    "prior_regression_passed": 236
+  },
+  "scope": {
+    "case_count": 5,
+    "candidate_models": 2,
+    "baseline_judges": 1,
+    "nominal_completions": 20,
+    "max_total_reservations": 40,
+    "reference_generation_calls": 0,
+    "controlled_response_calls": 0
+  },
+  "execution_adjustments": {
+    "input_token_planning_allowance": 4096,
+    "prompts_and_model_parameters_changed": false,
+    "temporary_pacing_wrapper": true,
+    "local_guard_error": "Overly strict byte-bound check rejected three judge jobs locally, twice each, before SDK calls.",
+    "recovery": "Only the three proven non-dispatched logical jobs received a recovery allowance discounting their two local rejections. Every ledger row retained; all 26 reservations still count against 40; at most two actual provider dispatches per job. Seventeen successful calls were reused.",
+    "reconciliation": "docs/task04a/LOCAL_REJECTION_RECONCILIATION.json"
+  },
+  "tests": {
+    "required_this_resumption": false,
+    "reason": "No application source or dependency changes; execution/configuration and measured evidence only.",
+    "previous_accepted_regression": {
+      "passed": 236,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 163.5,
+      "evidence": "docs/task04a/exploratory_regression.xml"
+    },
+    "actual_result_verification": "PASS",
+    "new_synthetic_experiments": 0
+  },
+  "verification": {
+    "counts_and_pairing": "PASS",
+    "original_C_J_S_D_d_arithmetic": "PASS",
+    "all_actual_rows_live_unreviewed_and_nonsynthetic": "PASS",
+    "unique_successful_provider_fingerprints": 20,
+    "all_completion_finish_reasons": "stop",
+    "provider_reservation_ceiling": "PASS: 26 <= 40",
+    "source_governance": "UNCHANGED",
+    "human_H_labels": "UNAVAILABLE",
+    "references": "DRAFT_UNVERIFIED",
+    "validated_breakpoint_claims": false,
+    "pinned_cpu_offline_embeddings": "PASS",
+    "experimental_figures": {
+      "generated": 14,
+      "skipped": 4,
+      "formats": [
+        "PNG",
+        "SVG"
+      ],
+      "watermark_checks": "PASS",
+      "visual_inspection": "PASS: normalized-score scatter and candidate disagreement comparison"
+    },
+    "unchanged_application_and_test_source_from_236_tested_package": {
+      "status": "PASS",
+      "files": 62,
+      "baseline_archive": "JudgeBreakPoint_TASK04A_FINAL_REVIEW.zip"
+    }
+  },
+  "artifacts": {
+    "run": "experiment_runs/task04a_exploratory_v1",
+    "analysis": "experiment_runs/task04a_exploratory_v1/gpt_oss_baseline_bounded.analysis",
+    "summary": "docs/task04a/LIVE_RESULT_SUMMARY.json",
+    "timing": "docs/task04a/LIVE_EXECUTION_TIMING.json",
+    "archive": "B:/MLSE/JudgeBreakPoint_TASK04A_LIVE_FINAL_REVIEW.zip"
+  },
+  "limitations": [
+    "Five unreviewed authored cases; no independent human correctness labels.",
+    "Judge/semantic disagreement is not confirmed judge error or a validated reliability breakpoint.",
+    "Initial local-guard interruption and quota pacing affect elapsed throughput.",
+    "Historical synthetic demonstrations remain separate from this actual experiment."
+  ]
+}

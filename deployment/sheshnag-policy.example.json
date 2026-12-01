@@ -1,0 +1,15 @@
+{
+  "config_sha256": "COPY_FROM_PRIVATE_PLAN",
+  "catalogue_sha256": "COPY_FROM_PRIVATE_PLAN",
+  "verified_by": "",
+  "verified_at": "",
+  "expires_at": "",
+  "institution_authorized": false,
+  "remaining_requests": 0,
+  "remaining_tokens": 0,
+  "worker_retry_allowance": 3,
+  "applicable_cost_usd": null,
+  "quota_evidence": "",
+  "cost_evidence": "",
+  "parameter_compatibility_evidence": ""
+}
