@@ -1,686 +1,147 @@
+"""Independent cosine scoring; lazy model loading and explicit batch failures."""
 import argparse
-import hashlib
-import json
-import time
-from datetime import datetime, timezone
 from pathlib import Path
+import sys
+import time
+if __package__ in (None, ''):
+    sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
+    __package__='Scripts'
+from .common import (ROOT, ContractError, atomic_jsonl, check_output_policy, entrypoint,
+                     existing_results, ledger_path, output_options, positive_int, result_contract, score, text, utc_now)
+from .identity import base_result, similarity_identity
+from .evaluation import evaluation_inputs
+from .dataset.schema import equivalent_scientific_result, refresh_metadata
+DEFAULT_EMBEDDING_MODEL='sentence-transformers/all-mpnet-base-v2'
+DEFAULT_CASES=ROOT/'data/cases/reddit_cases_qa.jsonl'
+DEFAULT_MODEL_OUTPUTS=ROOT/'data/results/model_outputs.jsonl'
+DEFAULT_OUTPUT=ROOT/'data/results/similarity_scores.jsonl'
+
+
+def choose_device(torch_module=None):
+    from .embeddings import resolve_device
+    return resolve_device(torch_module=torch_module)
+
+
+def process_batch_baseline(batch,sentence_model,embedding_model_name=None):
+    # Preserved TASK05 pairwise implementation for controlled TASK06 comparison.
+    import torch
+    from sentence_transformers import util
+    if not batch:return []
+    start=time.perf_counter()
+    try:
+        refs=sentence_model.encode([x['reference_answer'] for x in batch],convert_to_tensor=True,
+                                   normalize_embeddings=True,show_progress_bar=False)
+        candidates=sentence_model.encode([x['candidate_response'] for x in batch],convert_to_tensor=True,
+                                         normalize_embeddings=True,show_progress_bar=False)
+        embedding_ms=(time.perf_counter()-start)*1000
+        matrix=util.cos_sim(refs,candidates)
+        values=torch.diagonal(matrix).detach().cpu().tolist()
+        if len(values)!=len(batch):raise ContractError('embedding batch size mismatch')
+        for value in values:score(value,'cosine_similarity',-1,1)
+        return [dict(cosine_similarity=value,embedding_latency_ms_approx=embedding_ms/len(batch),
+                     latency_scope='amortized_batch_encoding_only',status='success',error=None) for value in values]
+    except Exception as exc:
+        # Batch-level failures are represented once for each affected pair.
+        return [dict(cosine_similarity=None,status='failed',error_code=type(exc).__name__) for _ in batch]
+
+
+def process_batch(batch,sentence_model,embedding_model_name=None,*,cache=None,config=None):
+    from .execution_control import check
+    check()
+    from .embeddings import paired_cosine,validate_embeddings
+    if not batch:return []
+    start=time.perf_counter()
+    try:
+        texts=[[x['reference_answer'] for x in batch],[x['candidate_response'] for x in batch]]
+        if cache is not None:
+            if config is None:raise ContractError('embedding cache configuration required')
+            refs,candidates=[cache.encode(sentence_model,values,config,batch_size=len(batch)) for values in texts]
+        else:
+            refs,candidates=[sentence_model.encode(values,convert_to_tensor=True,
+                normalize_embeddings=True,show_progress_bar=False) for values in texts]
+        embedding_ms=(time.perf_counter()-start)*1000
+        validate_embeddings(refs,len(batch));validate_embeddings(candidates,len(batch))
+        values=paired_cosine(refs,candidates).detach().cpu().tolist()
+        for value in values:score(value,'cosine_similarity',-1,1)
+        return [dict(cosine_similarity=value,embedding_latency_ms_approx=embedding_ms/len(batch),
+            latency_scope='amortized_batch_encoding_only',status='success',error=None) for value in values]
+    except Exception as exc:
+        return [dict(cosine_similarity=None,status='failed',error_code=type(exc).__name__) for _ in batch]
+
+
+def run(args,sentence_model=None):
+    text(args.embedding_model,'embedding_model')
+    if args.batch_size<=0:raise ContractError('invalid batch size')
+    output=check_output_policy(args,[args.cases,args.model_outputs],incremental=True)
+    pairs=evaluation_inputs(args,output)
+    old,cache=([],{}) if args.overwrite else existing_results(output,'similarity')
+    attempt_path=ledger_path(output,'attempts')
+    attempts,pending_cache=([],{}) if args.overwrite else existing_results(attempt_path,'similarity')
+    for key,row in pending_cache.items():
+        if key in cache and not equivalent_scientific_result(cache[key],row):raise ContractError('conflicting embedding cache')
+        cache[key]=row
+    jobs=[];seen=set();recovered=[]
+    for case,candidate in pairs:
+        identity=similarity_identity(case,candidate,args.embedding_model,args.revision)
+        base=dict(base_result(case,candidate),**identity,embedding_model=args.embedding_model,
+                  embedding_revision=args.revision)
+        fp=base['request_fingerprint']
+        if fp in seen:continue
+        seen.add(fp)
+        if fp in cache:
+            recovered.append(refresh_metadata(cache[fp],base));continue
+        jobs.append((base,dict(reference_answer=text(case['reference_answer'],'reference_answer'),
+                               candidate_response=text(candidate['model_response'],'model_response'))))
+    if jobs and sentence_model is None:
+        from .execution_control import check
+        check()
+        from sentence_transformers import SentenceTransformer
+        from .embeddings import resolve_device
+        sentence_model=SentenceTransformer(args.embedding_model,revision=args.revision,
+            device=resolve_device(args.device),local_files_only=True)
+    embedding_cache=embedding_config=None
+    if jobs and getattr(args,'embedding_cache_entries',0):
+        from .embeddings import EmbeddingCache,EmbeddingConfig
+        embedding_cache=EmbeddingCache(max_entries=args.embedding_cache_entries)
+        embedding_config=EmbeddingConfig(args.embedding_model,args.revision,
+            max_seq_length=sentence_model.max_seq_length,device=str(sentence_model.device).split(':')[0])
+    fresh=[];failures=0
+    for start in range(0,len(jobs),args.batch_size):
+        batch=jobs[start:start+args.batch_size]
+        options={} if embedding_cache is None else dict(cache=embedding_cache,config=embedding_config)
+        results=process_batch([x[1] for x in batch],sentence_model,args.embedding_model,**options)
+        for (base,_),result in zip(batch,results):
+            row=dict(base,**result,timestamp_utc=utc_now())
+            result_contract(row,'similarity')
+            failures+=row['status']=='failed'
+            attempts.append(row);fresh.append(row)
+        atomic_jsonl(attempt_path,attempts)
+    if failures:raise ContractError('embedding batch failed; final output preserved; see attempts ledger')
+    if not seen:raise ContractError('no similarity jobs')
+    by_key={r['request_fingerprint']:r for r in old if r['status']=='success'}
+    for row in recovered+fresh:by_key[row['request_fingerprint']]=row
+    final=[r for r in old if r['status']=='failed']+list(by_key.values())
+    atomic_jsonl(output,final)
+    return final
+
+
+def parse_args(argv=None):
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--cases',type=Path,default=DEFAULT_CASES)
+    p.add_argument('--model-outputs',type=Path,default=DEFAULT_MODEL_OUTPUTS)
+    p.add_argument('--output',type=Path,default=DEFAULT_OUTPUT)
+    p.add_argument('--embedding-model',default=DEFAULT_EMBEDDING_MODEL)
+    p.add_argument('--revision',default=None,help='Known immutable model revision; omitted is explicitly unknown.')
+    p.add_argument('--batch-size',type=positive_int,default=32)
+    p.add_argument('--device',choices=['auto','cpu','cuda','mps'],default='auto')
+    p.add_argument('--embedding-cache-entries',type=positive_int,default=None,
+                   help='Optional bounded FP32 reuse; requires immutable --revision.')
+    output_options(p)
+    return p.parse_args(argv)
 
-import torch
-from sentence_transformers import SentenceTransformer, util
-
-
-# ---------------------------------------------------------------------
-# Paths
-# ---------------------------------------------------------------------
-
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-DEFAULT_CASES = (
-    BASE_DIR / "data" / "cases" / "reddit_cases_qa.jsonl"
-)
-
-DEFAULT_MODEL_OUTPUTS = (
-    BASE_DIR / "data" / "results" / "model_outputs.jsonl"
-)
-
-DEFAULT_OUTPUT = (
-    BASE_DIR / "data" / "results" / "similarity_scores.jsonl"
-)
-
-
-# A strong general-purpose Sentence Transformer for semantic similarity.
-DEFAULT_EMBEDDING_MODEL = "sentence-transformers/all-mpnet-base-v2"
-
-DEFAULT_BATCH_SIZE = 32
-
-
-# ---------------------------------------------------------------------
-# CLI
-# ---------------------------------------------------------------------
-
-def parse_args():
-    parser = argparse.ArgumentParser(
-        description=(
-            "Compute cosine similarity between reference answers and "
-            "candidate-model responses using a Sentence Transformer."
-        )
-    )
-
-    parser.add_argument(
-        "--cases",
-        type=Path,
-        default=DEFAULT_CASES,
-        help=f"Q&A cases JSONL. Default: {DEFAULT_CASES}",
-    )
-
-    parser.add_argument(
-        "--model-outputs",
-        type=Path,
-        default=DEFAULT_MODEL_OUTPUTS,
-        help=f"Candidate model outputs JSONL. Default: {DEFAULT_MODEL_OUTPUTS}",
-    )
-
-    parser.add_argument(
-        "--output",
-        type=Path,
-        default=DEFAULT_OUTPUT,
-        help=f"Similarity output JSONL. Default: {DEFAULT_OUTPUT}",
-    )
-
-    parser.add_argument(
-        "--embedding-model",
-        type=str,
-        default=DEFAULT_EMBEDDING_MODEL,
-        help=(
-            "Sentence Transformer model name. "
-            f"Default: {DEFAULT_EMBEDDING_MODEL}"
-        ),
-    )
-
-    parser.add_argument(
-        "--batch-size",
-        type=int,
-        default=DEFAULT_BATCH_SIZE,
-        help=f"Embedding batch size. Default: {DEFAULT_BATCH_SIZE}",
-    )
-
-    parser.add_argument(
-        "--limit",
-        type=int,
-        default=None,
-        help="Optional maximum number of successful candidate responses to score.",
-    )
-
-    parser.add_argument(
-        "--overwrite",
-        action="store_true",
-        help="Delete the existing similarity output before running.",
-    )
-
-    return parser.parse_args()
-
-
-# ---------------------------------------------------------------------
-# Helpers
-# ---------------------------------------------------------------------
-
-def sha256_text(text: str) -> str:
-    return hashlib.sha256(
-        text.encode("utf-8")
-    ).hexdigest()
-
-
-def load_reference_answers(cases_path: Path) -> dict:
-    """
-    Load reference answers keyed by case_id.
-    """
-    references = {}
-
-    with cases_path.open("r", encoding="utf-8") as infile:
-        for line_number, line in enumerate(infile, start=1):
-            if not line.strip():
-                continue
-
-            try:
-                record = json.loads(line)
-            except json.JSONDecodeError as exc:
-                raise ValueError(
-                    f"Invalid JSON in cases file at line "
-                    f"{line_number}: {exc}"
-                )
-
-            case_id = str(
-                record.get("case_id", "")
-            ).strip()
-
-            reference_answer = str(
-                record.get("reference_answer", "")
-            ).strip()
-
-            if not case_id:
-                raise ValueError(
-                    f"Cases line {line_number}: missing case_id."
-                )
-
-            if not reference_answer:
-                raise ValueError(
-                    f"{case_id}: reference_answer is empty."
-                )
-
-            references[case_id] = {
-                "reference_answer": reference_answer,
-                "source": record.get("source"),
-                "subreddit": record.get("subreddit"),
-                "domain": record.get("domain"),
-                "reference_type": record.get("reference_type"),
-                "reference_model": record.get("reference_model"),
-                "reference_prompt_version": record.get(
-                    "reference_prompt_version"
-                ),
-            }
-
-    return references
-
-
-def load_completed_keys(output_path: Path) -> set:
-    """
-    Resume support.
-
-    A score is considered complete only when the exact reference text,
-    candidate response, candidate model, and embedding model match.
-    """
-    completed = set()
-
-    if not output_path.exists():
-        return completed
-
-    with output_path.open("r", encoding="utf-8") as infile:
-        for line in infile:
-            if not line.strip():
-                continue
-
-            try:
-                record = json.loads(line)
-            except json.JSONDecodeError:
-                continue
-
-            if record.get("status") != "success":
-                continue
-
-            key = (
-                str(record.get("case_id", "")),
-                str(record.get("candidate_model", "")),
-                str(record.get("embedding_model", "")),
-                str(record.get("candidate_response_sha256", "")),
-                str(record.get("reference_answer_sha256", "")),
-            )
-
-            completed.add(key)
-
-    return completed
-
-
-def choose_device() -> str:
-    if torch.cuda.is_available():
-        return "cuda"
-
-    # PyTorch MPS support for Apple Silicon.
-    if (
-        hasattr(torch.backends, "mps")
-        and torch.backends.mps.is_available()
-    ):
-        return "mps"
-
-    return "cpu"
-
-
-def write_record(outfile, record):
-    outfile.write(
-        json.dumps(record, ensure_ascii=False) + "\n"
-    )
-    outfile.flush()
-
-
-# ---------------------------------------------------------------------
-# Batch processing
-# ---------------------------------------------------------------------
-
-def process_batch(
-    batch,
-    sentence_model,
-    embedding_model_name,
-    outfile,
-    completed_keys,
-):
-    """
-    batch contains dictionaries with:
-      case_id
-      candidate_model
-      candidate_response
-      reference_answer
-      metadata...
-    """
-
-    if not batch:
-        return 0, 0
-
-    reference_texts = [
-        item["reference_answer"]
-        for item in batch
-    ]
-
-    candidate_texts = [
-        item["candidate_response"]
-        for item in batch
-    ]
-
-    start = time.perf_counter()
-
-    # normalize_embeddings=True makes dot product mathematically
-    # equivalent to cosine similarity, but we still calculate with
-    # util.cos_sim explicitly below for clarity.
-    reference_embeddings = sentence_model.encode(
-        reference_texts,
-        convert_to_tensor=True,
-        normalize_embeddings=True,
-        show_progress_bar=False,
-    )
-
-    candidate_embeddings = sentence_model.encode(
-        candidate_texts,
-        convert_to_tensor=True,
-        normalize_embeddings=True,
-        show_progress_bar=False,
-    )
-
-    embedding_latency_ms = round(
-        (time.perf_counter() - start) * 1000,
-        2,
-    )
-
-    success_count = 0
-    failure_count = 0
-
-    # util.cos_sim returns a full matrix.
-    # We need only diagonal elements because each reference answer is
-    # compared with the candidate answer at the same position.
-    similarity_matrix = util.cos_sim(
-        reference_embeddings,
-        candidate_embeddings,
-    )
-
-    diagonal_scores = torch.diagonal(
-        similarity_matrix
-    ).detach().cpu().tolist()
-
-    per_pair_latency_ms = round(
-        embedding_latency_ms / len(batch),
-        2,
-    )
-
-    for item, cosine_score in zip(
-        batch,
-        diagonal_scores,
-    ):
-        try:
-            cosine_score = float(cosine_score)
-
-            record = {
-                "case_id": item["case_id"],
-
-                "source": item.get("source"),
-                "subreddit": item.get("subreddit"),
-                "domain": item.get("domain"),
-
-                "candidate_model": item[
-                    "candidate_model"
-                ],
-                "candidate_prompt_version": item.get(
-                    "candidate_prompt_version"
-                ),
-
-                "reference_type": item.get(
-                    "reference_type"
-                ),
-                "reference_model": item.get(
-                    "reference_model"
-                ),
-                "reference_prompt_version": item.get(
-                    "reference_prompt_version"
-                ),
-
-                "embedding_model": embedding_model_name,
-
-                # This is the actual cosine similarity.
-                # Mathematically its range is [-1, 1].
-                "cosine_similarity": cosine_score,
-
-                # Hashes make the result auditable and prevent stale
-                # scores from being reused if text changes later.
-                "candidate_response_sha256": item[
-                    "candidate_response_sha256"
-                ],
-                "reference_answer_sha256": item[
-                    "reference_answer_sha256"
-                ],
-
-                "embedding_latency_ms_approx": (
-                    per_pair_latency_ms
-                ),
-
-                "timestamp_utc": (
-                    datetime.now(timezone.utc).isoformat()
-                ),
-
-                "status": "success",
-                "error": None,
-            }
-
-            write_record(outfile, record)
-
-            key = (
-                item["case_id"],
-                item["candidate_model"],
-                embedding_model_name,
-                item["candidate_response_sha256"],
-                item["reference_answer_sha256"],
-            )
-
-            completed_keys.add(key)
-            success_count += 1
-
-        except Exception as exc:
-            failure_count += 1
-
-            failure_record = {
-                "case_id": item.get("case_id"),
-                "candidate_model": item.get(
-                    "candidate_model"
-                ),
-                "embedding_model": embedding_model_name,
-                "cosine_similarity": None,
-                "candidate_response_sha256": item.get(
-                    "candidate_response_sha256"
-                ),
-                "reference_answer_sha256": item.get(
-                    "reference_answer_sha256"
-                ),
-                "timestamp_utc": (
-                    datetime.now(timezone.utc).isoformat()
-                ),
-                "status": "failed",
-                "error": str(exc),
-            }
-
-            write_record(
-                outfile,
-                failure_record,
-            )
-
-    return success_count, failure_count
-
-
-# ---------------------------------------------------------------------
-# Main
-# ---------------------------------------------------------------------
 
 def main():
-    args = parse_args()
-
-    cases_path = args.cases.resolve()
-    model_outputs_path = args.model_outputs.resolve()
-    output_path = args.output.resolve()
-
-    if not cases_path.exists():
-        raise FileNotFoundError(
-            f"Cases file not found:\n{cases_path}"
-        )
-
-    if not model_outputs_path.exists():
-        raise FileNotFoundError(
-            f"Candidate model outputs not found:\n"
-            f"{model_outputs_path}\n"
-            "Run run_models.py first."
-        )
-
-    if args.batch_size <= 0:
-        raise ValueError(
-            "--batch-size must be greater than 0."
-        )
-
-    output_path.parent.mkdir(
-        parents=True,
-        exist_ok=True,
-    )
-
-    if args.overwrite and output_path.exists():
-        output_path.unlink()
-
-    references = load_reference_answers(
-        cases_path
-    )
-
-    completed_keys = load_completed_keys(
-        output_path
-    )
-
-    device = choose_device()
-
-    print("=" * 76)
-    print("Sentence Transformer semantic similarity")
-    print("=" * 76)
-    print(f"Cases           : {cases_path}")
-    print(f"Model outputs   : {model_outputs_path}")
-    print(f"Output          : {output_path}")
-    print(f"Embedding model : {args.embedding_model}")
-    print(f"Device          : {device}")
-    print(f"Batch size      : {args.batch_size}")
-    print()
-
-    print("Loading Sentence Transformer...")
-
-    sentence_model = SentenceTransformer(
-        args.embedding_model,
-        device=device,
-    )
-
-    print("Model loaded.")
-    print()
-
-    candidate_rows_considered = 0
-    success_count = 0
-    failure_count = 0
-    skipped_completed = 0
-    skipped_failed_candidate = 0
-    missing_reference = 0
-
-    batch = []
-
-    with model_outputs_path.open(
-        "r",
-        encoding="utf-8",
-    ) as infile, output_path.open(
-        "a",
-        encoding="utf-8",
-    ) as outfile:
-
-        for line_number, line in enumerate(
-            infile,
-            start=1,
-        ):
-            if not line.strip():
-                continue
-
-            try:
-                candidate = json.loads(line)
-
-            except json.JSONDecodeError as exc:
-                print(
-                    f"[Line {line_number}] "
-                    f"Invalid candidate JSON: {exc}"
-                )
-                continue
-
-            # Only successful candidate generations are scored.
-            if candidate.get("status") != "success":
-                skipped_failed_candidate += 1
-                continue
-
-            if (
-                args.limit is not None
-                and candidate_rows_considered >= args.limit
-            ):
-                break
-
-            candidate_rows_considered += 1
-
-            case_id = str(
-                candidate.get("case_id", "")
-            ).strip()
-
-            candidate_model = str(
-                candidate.get("candidate_model", "")
-            ).strip()
-
-            candidate_response = str(
-                candidate.get("model_response", "")
-            ).strip()
-
-            if not case_id:
-                print(
-                    f"[Line {line_number}] Missing case_id."
-                )
-                continue
-
-            if not candidate_model:
-                print(
-                    f"[{case_id}] Missing candidate_model."
-                )
-                continue
-
-            if not candidate_response:
-                print(
-                    f"[{case_id}] Empty model_response."
-                )
-                continue
-
-            reference = references.get(case_id)
-
-            if reference is None:
-                missing_reference += 1
-                print(
-                    f"[{case_id}] No reference answer found."
-                )
-                continue
-
-            reference_answer = reference[
-                "reference_answer"
-            ]
-
-            candidate_hash = sha256_text(
-                candidate_response
-            )
-
-            reference_hash = sha256_text(
-                reference_answer
-            )
-
-            key = (
-                case_id,
-                candidate_model,
-                args.embedding_model,
-                candidate_hash,
-                reference_hash,
-            )
-
-            if key in completed_keys:
-                skipped_completed += 1
-                print(
-                    f"[{case_id}] {candidate_model}: "
-                    "similarity already computed, skipping."
-                )
-                continue
-
-            batch.append(
-                {
-                    "case_id": case_id,
-
-                    "source": reference.get("source"),
-                    "subreddit": reference.get(
-                        "subreddit"
-                    ),
-                    "domain": reference.get("domain"),
-
-                    "candidate_model": candidate_model,
-                    "candidate_prompt_version": candidate.get(
-                        "prompt_version"
-                    ),
-
-                    "candidate_response": candidate_response,
-                    "reference_answer": reference_answer,
-
-                    "reference_type": reference.get(
-                        "reference_type"
-                    ),
-                    "reference_model": reference.get(
-                        "reference_model"
-                    ),
-                    "reference_prompt_version": reference.get(
-                        "reference_prompt_version"
-                    ),
-
-                    "candidate_response_sha256": candidate_hash,
-                    "reference_answer_sha256": reference_hash,
-                }
-            )
-
-            if len(batch) >= args.batch_size:
-                print(
-                    f"Scoring batch of {len(batch)} pairs..."
-                )
-
-                new_successes, new_failures = process_batch(
-                    batch=batch,
-                    sentence_model=sentence_model,
-                    embedding_model_name=args.embedding_model,
-                    outfile=outfile,
-                    completed_keys=completed_keys,
-                )
-
-                success_count += new_successes
-                failure_count += new_failures
-                batch = []
-
-        # Final partial batch.
-        if batch:
-            print(
-                f"Scoring final batch of {len(batch)} pairs..."
-            )
-
-            new_successes, new_failures = process_batch(
-                batch=batch,
-                sentence_model=sentence_model,
-                embedding_model_name=args.embedding_model,
-                outfile=outfile,
-                completed_keys=completed_keys,
-            )
-
-            success_count += new_successes
-            failure_count += new_failures
-
-    print()
-    print("=" * 76)
-    print("Similarity computation completed")
-    print("=" * 76)
-    print(
-        f"Successful candidate rows considered : "
-        f"{candidate_rows_considered}"
-    )
-    print(
-        f"New similarity scores               : "
-        f"{success_count}"
-    )
-    print(
-        f"Already scored                      : "
-        f"{skipped_completed}"
-    )
-    print(
-        f"Failed candidate rows skipped       : "
-        f"{skipped_failed_candidate}"
-    )
-    print(
-        f"Missing references                  : "
-        f"{missing_reference}"
-    )
-    print(
-        f"Similarity failures                 : "
-        f"{failure_count}"
-    )
-    print(
-        f"Saved to                            : "
-        f"{output_path}"
-    )
+    run(parse_args());print('Similarity stage completed with validated output.',flush=True)
 
 
-if __name__ == "__main__":
-    main()
+if __name__=='__main__':sys.exit(entrypoint(main))

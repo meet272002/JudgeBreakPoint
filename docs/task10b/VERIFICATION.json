@@ -1,0 +1,224 @@
+{
+  "task": "TASK10B",
+  "status": "OFFLINE_COMPLETED_REMOTE_DEFERRED",
+  "TASK10B_A": "COMPLETED",
+  "TASK10B_B": "DEFERRED \u2014 CAMPUS ACCESS REQUIRED",
+  "date": "2026-11-30",
+  "timezone": "Asia/Calcutta",
+  "institution_endpoint": "https://sheshnag.dau.ac.in",
+  "actual_institution_requests": 0,
+  "actual_institution_authentication": "NOT_ATTEMPTED",
+  "actual_remote_batches": 0,
+  "additional_Groq_completions": 0,
+  "paid_services": 0,
+  "dependency_installations": 0,
+  "model_downloads": 0,
+  "gpu_benchmarks": 0,
+  "public_upstream_commit": "c9fde6eec4492f834c131c4e2bda619576557314",
+  "operations": [
+    "private configuration",
+    "catalogue discovery",
+    "portable parameter/context/strict-schema checks",
+    "JSONL generation/validation",
+    "multipart upload",
+    "batch create",
+    "foreground status polling",
+    "batch/file listing",
+    "usage/content retrieval",
+    "exact output reconciliation",
+    "atomic checkpoints",
+    "cached resume",
+    "cross-process duplicate prevention",
+    "unknown upload/create reconciliation",
+    "candidate-to-judge dependencies",
+    "pinned offline CPU semantics",
+    "strict merge/descriptive analysis",
+    "read-only backend/dashboard registration"
+  ],
+  "tests": {
+    "targeted_passed": 38,
+    "targeted_seconds": 16.638,
+    "regression_passed": 412,
+    "regression_skipped": 1,
+    "regression_cases": 413,
+    "regression_seconds": 179.756,
+    "complete_regression_runs": 1,
+    "all_375_previous_backend_cases_preserved": true,
+    "frontend_passed": 14,
+    "all_12_previous_frontend_tests_preserved": true,
+    "typecheck": "PASS",
+    "production_build": "PASS",
+    "frontend_build": {
+      "command": "npm run build (includes TypeScript checking)",
+      "exit_code": 0,
+      "seconds": 40.78817389998585,
+      "build_files": [
+        {
+          "path": "assets/index-C2tkmaNx.js",
+          "bytes": 772832,
+          "sha256": "7fd9c5c1ad5b06daed5c051be1eeca667df3743341acd875ca64b201eac5e4d0"
+        },
+        {
+          "path": "assets/index-Dxm5eRxF.css",
+          "bytes": 19360,
+          "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+        },
+        {
+          "path": "index.html",
+          "bytes": 575,
+          "sha256": "3873717e8268c2a8a6cc79f16d2b609418c772719d5f9a1b5967c3b679e69def"
+        }
+      ]
+    },
+    "frontend_tests": {
+      "command": "npm test",
+      "exit_code": 0,
+      "seconds": 2.809051299991552
+    },
+    "dependency_consistency": "PASS: pip check found no broken requirements",
+    "headless_checks": 8
+  },
+  "smoke": {
+    "status": "PASS",
+    "method": "Reused successful final targeted integration fixture; deterministic MockTransport and synthetic CPU encoder",
+    "experiment_id": "sheshnag_31528c2730950cf0",
+    "counts": {
+      "candidates": 3,
+      "judges": 3,
+      "merged_records": 3,
+      "provider_completions": 6,
+      "reference_generations": 0,
+      "semantic_comparisons": 3
+    },
+    "batches": 2,
+    "each_request_successfully_reconciled": true,
+    "completed_resume_additional_mock_POSTs": 0,
+    "actual_institution_calls": 0,
+    "groq_completions": 0,
+    "actual_transformer_inference": 0,
+    "synthetic": true,
+    "source_fixture": "targeted-final/test_registered_run_appears_in0",
+    "backend_state": ".local-tmp/task10b/browser",
+    "current_backend_database_copied_read_only": true,
+    "production_database_modified": false,
+    "remote_verification": "DEFERRED_CAMPUS_ACCESS_REQUIRED"
+  },
+  "browser": {
+    "status": "PASS",
+    "synthetic": true,
+    "actual_institution_calls": 0,
+    "hosted_completions": 0,
+    "checks": [
+      {
+        "name": "Read-only Sheshnag snapshot appears without source changes",
+        "passed": true
+      },
+      {
+        "name": "Mock provider provenance is explicit",
+        "passed": true
+      },
+      {
+        "name": "Synthetic evaluation count label is accurate",
+        "passed": true
+      },
+      {
+        "name": "Actual registered three-row charts render",
+        "passed": true
+      },
+      {
+        "name": "Registered result cannot trigger local run/resume",
+        "passed": true
+      },
+      {
+        "name": "Provider status is local and campus verification deferred",
+        "passed": true
+      },
+      {
+        "name": "Canonical 200 actual records remain separate",
+        "passed": true
+      },
+      {
+        "name": "No browser exceptions or console API errors",
+        "passed": true
+      }
+    ],
+    "console_errors": [],
+    "exceptions": []
+  },
+  "launcher_default_help": "PASS_NO_NETWORK",
+  "isolated_server_stopped": true,
+  "normal_servers_and_private_database_unchanged": true,
+  "protected_historical_files": 900,
+  "unchanged_critical_source_and_locks": [
+    "Scripts/api.py",
+    "Scripts/run_models.py",
+    "Scripts/run_judge.py",
+    "Scripts/compute_similarity.py",
+    "Scripts/merge_results.py",
+    "Scripts/prompts.py",
+    "Scripts/identity.py",
+    "Scripts/common.py",
+    "Scripts/scheduling.py",
+    "Scripts/quota.py",
+    "Scripts/attempt_budget.py",
+    "backend/schema.sql",
+    "frontend/package-lock.json",
+    "requirements-lock-windows-cpu.txt",
+    "deployment/requirements-linux-common.txt"
+  ],
+  "source_sha256": {
+    "Scripts/sheshnag.py": "bf5a0201718a6299ddb63965d834b2b6f3891acdba74469f1d101f2ec82c193b",
+    "Scripts/sheshnag_experiment.py": "db0d8a38c1851de9c8c4ccadd76d60f4cfb00370f44824fd0e9a3e7a136e6f3e",
+    "Scripts/sheshnag_cli.py": "3d08bc84efe4e0df58da52659247832ebce590562a367f716f8e69eb754c5e58",
+    "Scripts/verify_sheshnag_browser.mjs": "aa19c35b4e6fa622a00001efd8a3793aa07d159a21c1c8e1a57e46b95f5b4623",
+    "Start-Sheshnag-Experiment.cmd": "22e9c10cc145ee1906437af39566f56ad2de899df2bc81b4df39f5b18182fed8",
+    "backend/main.py": "5e51ee631198a1b9e6407c20f71383fcf18b3ac24841edfdbf7cffff1140f9de",
+    "backend/repository.py": "8b8d3b68af6cc1f4ccdaaf73deb0a8b72233ee1b32e6cd0e0f461be73103221d",
+    "backend/services.py": "cc9dd2956565499ecdd3a46fa132cef07c43e514acd0df87277ba82598803ff3",
+    "backend/projection.py": "18f8c974142a841a269a4f78549e2d9a5a8b90da512ad32c4064baae372f5f6d",
+    "frontend/src/App.tsx": "223c6a01572856443397fe2172eaff3f6c207c247f3222a1eee23426ebd16e40",
+    "frontend/src/api.ts": "3d832377cd801d63b7256273fe131c81bf77681af3159fee8af8dd72ce067c42",
+    "frontend/src/workspace.tsx": "080d7d6934df3de560db847faa3c5964303bf7ff9f8d7187d2d22315bc4c90d1",
+    "frontend/src/api.test.ts": "00df0561363c40c8a1b498004cd203c27b93aed68ae7d2aaab6edca49784255e",
+    "tests/test_sheshnag_task10b.py": "3fbe58c1622ff7b0e807fda4c59195ad8c1b692dec1229dd4df2bedf0bc4a89d",
+    "deployment/sheshnag.env.example": "1d84b0a0472ef8b919e677e63ffc4c25327cb276e88c3d937399b6aee23bd7a9",
+    "deployment/sheshnag-policy.example.json": "c33b3ae76e50a0abaf1d3295fb3f7b62ff6cf3796bcd149a9fde98f715740dda",
+    "requirements.txt": "af517a9e954e97a352fdeed2e8b8beccfa3de149d652c5621f750f9996711f37"
+  },
+  "safeguards": {
+    "live_default": "OFF",
+    "api_routes_never_contact_campus": true,
+    "explicit_owner_confirmation_before_upload": true,
+    "private_policy_scope_and_freshness_required": true,
+    "positive_or_unknown_cost_blocked": true,
+    "paid_execution_authorized": false,
+    "auto_post_retry": false,
+    "empty_listing_cannot_clear_unknown": true,
+    "caller_and_batch_process_locks": true,
+    "model_availability_not_invented": true,
+    "scientific_review_not_fabricated": true,
+    "larger_workload_supported": false
+  },
+  "manual_configuration": [
+    "Personal SHESHNAG_API_KEY in private root .env",
+    "One/two actual catalogue IDs per candidate/judge role in private .env",
+    "Current private institution policy with exact plan/catalogue hashes, genuine verifier/timestamps/permission, request/token headroom, zero cost and compatibility evidence",
+    "Genuine owner confirmation of the displayed three-case plan on campus"
+  ],
+  "deferred": [
+    "Actual DAU campus connectivity/TLS and personal-key authentication",
+    "Actual catalogue, workers/runtime/schema compatibility and deployed version",
+    "Institution authorization/quota/cost/worker-retry evidence",
+    "Actual remote batches, result/usage retrieval, real local MPNet semantics and completed dashboard registration"
+  ],
+  "limitations": [
+    "All present batch/result/encoder evidence is deterministic software mocking, not actual remote inference or MPNet performance.",
+    "Quota/cost policy is manually verified institutional evidence; no unsupported endpoint or entitlement is inferred.",
+    "Remote workers can requeue/repeat work; client duplicate prevention is not a server exactly-once guarantee.",
+    "No undocumented cancellation endpoint; stopping local polling does not cancel accepted remote work.",
+    "Foreground polling is bounded; unknown outcomes and changed credentials/inputs require reconciliation rather than automatic retries.",
+    "Vite chunk-size advisory and Starlette/httpx TestClient deprecation remain.",
+    "Institutional access is deferred intentionally; no TASK11B started."
+  ],
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK10B_REVIEW.zip"
+}

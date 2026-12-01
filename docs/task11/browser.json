@@ -1,0 +1,69 @@
+{
+  "status": "PASS",
+  "synthetic": true,
+  "method": "Isolated installed Chrome headless/native CDP; actual synthetic localhost API",
+  "checks": [
+    {
+      "name": "Small synthetic charts render with complete n=200",
+      "passed": true
+    },
+    {
+      "name": "Large charts reject oversize data explicitly rather than label one page as total",
+      "passed": true
+    },
+    {
+      "name": "50,000-row explorer renders bounded ten-row page",
+      "passed": true
+    },
+    {
+      "name": "Next page makes offset=10 HTTP request",
+      "passed": true
+    },
+    {
+      "name": "Candidate filtering resets pagination and returns 25,000 matching rows",
+      "passed": true
+    },
+    {
+      "name": "Animation frame responds within 500 ms after large page load",
+      "passed": true
+    },
+    {
+      "name": "No page overflow at 1440 px",
+      "passed": true
+    },
+    {
+      "name": "All large result requests bounded to <=100 rows",
+      "passed": true
+    },
+    {
+      "name": "Large snapshot request count bounded",
+      "passed": true
+    },
+    {
+      "name": "No post-selection JavaScript exceptions/console errors",
+      "passed": true
+    }
+  ],
+  "requests": [
+    "/api/v1/datasets/authored_v1",
+    "/api/v1/datasets/authored_v1/cases?limit=100&offset=0",
+    "/api/v1/models",
+    "/api/v1/experiments?limit=100",
+    "/api/v1/benchmarks/task06",
+    "/api/v1/health",
+    "/api/v1/experiments/task05/results?limit=100&offset=0",
+    "/api/v1/experiments/task05/metrics",
+    "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "/api/v1/experiments/api_synthetic_200/metrics",
+    "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "/api/v1/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "/api/v1/experiments/api_synthetic_50000/metrics",
+    "/api/v1/experiments/api_synthetic_50000/results?disagreement_min=0&disagreement_max=1&offset=0&limit=10",
+    "/api/v1/experiments/api_synthetic_50000/results?disagreement_min=0&disagreement_max=1&offset=10&limit=10",
+    "/api/v1/experiments/api_synthetic_50000/results?candidate=SIM_CANDIDATE_0&disagreement_min=0&disagreement_max=1&offset=0&limit=10"
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "hosted_calls": 0,
+  "responsiveness_ms": 6.800000011920929
+}

@@ -1,0 +1,176 @@
+{
+  "retrieved_at_utc": "2026-11-28T06:56:53.700841+00:00",
+  "sources": {
+    "hub_metadata": {
+      "url": "https://huggingface.co/api/datasets/sentence-transformers/reddit-title-body",
+      "status": 200,
+      "bytes": 1910,
+      "sha256": "c5356e2b1773bb2ea4b08644ec8f83c9cd6ca4829cfe43135dcb90046ae5ac4b",
+      "metadata": {
+        "id": "sentence-transformers/reddit-title-body",
+        "author": "sentence-transformers",
+        "sha": "60f9fef73b56b73dfaefeab3729410f3cf9f846d",
+        "private": false,
+        "gated": false,
+        "disabled": false,
+        "cardData": null,
+        "tags": [
+          "size_categories:1M<n<10M",
+          "format:json",
+          "modality:text",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars",
+          "region:us"
+        ],
+        "siblings": [
+          {
+            "rfilename": ".gitattributes"
+          },
+          {
+            "rfilename": "README.md"
+          },
+          {
+            "rfilename": "extraction_script/extract_title_selftext.py"
+          },
+          {
+            "rfilename": "extraction_script/parse_files.py"
+          },
+          {
+            "rfilename": "reddit_title_text_2010.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2011.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2012.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2013.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2014.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2015.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2016.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2017.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2018.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2019.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2020.jsonl.gz"
+          },
+          {
+            "rfilename": "reddit_title_text_2021.jsonl.gz"
+          }
+        ],
+        "lastModified": "2021-10-19T09:20:35.000Z"
+      }
+    },
+    "viewer_info": {
+      "url": "https://datasets-server.huggingface.co/info?dataset=sentence-transformers%2Freddit-title-body",
+      "status": 200,
+      "bytes": 636,
+      "sha256": "a13ef0d757920db0d23da028b379decff0ab6708b6ec21068f81a71b360de83b",
+      "metadata": {
+        "dataset_info": {
+          "default": {
+            "description": "",
+            "citation": "",
+            "homepage": "",
+            "license": "",
+            "features": {
+              "title": {
+                "dtype": "string",
+                "_type": "Value"
+              },
+              "body": {
+                "dtype": "string",
+                "_type": "Value"
+              },
+              "subreddit": {
+                "dtype": "string",
+                "_type": "Value"
+              }
+            },
+            "builder_name": "json",
+            "dataset_name": "reddit-title-body",
+            "config_name": "default",
+            "version": {
+              "version_str": "0.0.0",
+              "major": 0,
+              "minor": 0,
+              "patch": 0
+            },
+            "splits": {
+              "train": {
+                "name": "train",
+                "num_bytes": 5009210755,
+                "num_examples": 7011989,
+                "shard_lengths": [
+                  718632,
+                  727655,
+                  714154,
+                  705817,
+                  700432,
+                  698811,
+                  699459,
+                  702114,
+                  725618,
+                  619297
+                ],
+                "dataset_name": "json"
+              }
+            },
+            "dataset_size": 5009210755
+          }
+        },
+        "pending": [],
+        "failed": [],
+        "partial": true
+      }
+    },
+    "viewer_splits": {
+      "url": "https://datasets-server.huggingface.co/splits?dataset=sentence-transformers%2Freddit-title-body",
+      "status": 200,
+      "bytes": 126,
+      "sha256": "2a5aa0fafd9b2f7a82d43bd279121d8c61bf8571dc5de6457eeef130d1211021",
+      "metadata": {
+        "splits": [
+          {
+            "dataset": "sentence-transformers/reddit-title-body",
+            "config": "default",
+            "split": "train"
+          }
+        ],
+        "pending": [],
+        "failed": []
+      }
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/sentence-transformers/reddit-title-body/resolve/60f9fef73b56b73dfaefeab3729410f3cf9f846d/README.md",
+      "status": 200,
+      "bytes": 1572,
+      "sha256": "f06ab771a7dfa255c4c5150e46be69efd6108bbdfc396340b3bf9fe06275680f",
+      "license_declared": false,
+      "upstream_terms_notice_present": true,
+      "card_description_field_names": [
+        "title",
+        "body",
+        "subreddit"
+      ]
+    }
+  },
+  "acquisition_status": "BLOCKED",
+  "acquisition_blocker": "No explicit dataset license or verified Reddit/Pushshift permission basis for the intended processing."
+}

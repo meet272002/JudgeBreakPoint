@@ -1,0 +1,24 @@
+
+> judgebreakpoint-dashboard@1.0.0 test
+> node --test src/math.test.ts src/api.test.ts
+
+✔ API client retains sanitized unauthorized errors (215.1195ms)
+✔ invalid collection is rejected (6.0076ms)
+✔ non-object response is rejected (2.0657ms)
+✔ analysis rows use bounded 100-record pages (7.8319ms)
+✔ oversized analysis collections are rejected rather than downloaded (3.7797ms)
+✔ runtime bearer token stays in the request header (2.2196ms)
+✔ strict exploratory threshold and distinct candidate counts (10.1214ms)
+✔ histograms include upper edge exactly once (2.3354ms)
+✔ signed bins retain negative values (3.619ms)
+✔ empty samples have no fabricated mean (0.7112ms)
+✔ strict shortcut excludes exact threshold with inclusive API bounds (1.4604ms)
+✔ CSV escapes quotes and spreadsheet formulas (2.6821ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1372.3021

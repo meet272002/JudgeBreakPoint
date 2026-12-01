@@ -1,0 +1,14 @@
+import type {Evaluation} from './api.ts';
+export const mean=(values:number[])=>values.length?values.reduce((a,b)=>a+b,0)/values.length:null;
+export const unique=<T,>(values:T[])=>[...new Set(values)];
+export const short=(name:string)=>name.split('/').at(-1)??name;
+export const fmt=(v:number|null|undefined,digits=3)=>v==null||!Number.isFinite(v)?'Unavailable':v.toLocaleString(undefined,{maximumFractionDigits:digits,minimumFractionDigits:digits});
+export const pct=(v:number|null|undefined)=>v==null?'Unavailable':`${(v*100).toFixed(1)}%`;
+// API ranges are inclusive. Advance one representable number for the strict
+// exploratory D > delta shortcut without rounding or changing saved scores.
+export function nextAbove(value:number){if(!Number.isFinite(value)||value<0)throw new Error('Nonnegative finite threshold required');if(value===0)return Number.MIN_VALUE;const bytes=new DataView(new ArrayBuffer(8));bytes.setFloat64(0,value);bytes.setBigUint64(0,bytes.getBigUint64(0)+1n);return bytes.getFloat64(0)}
+export function summary(rows:Evaluation[],threshold=.2){return {n:rows.length,cases:unique(rows.map(r=>r.case_id)).length,candidates:unique(rows.map(r=>r.candidate_request_fingerprint)).length,models:unique(rows.map(r=>r.candidate_model)).length,judges:unique(rows.map(r=>r.judge_model)).length,J:mean(rows.map(r=>r.judge_score)),S:mean(rows.map(r=>r.normalized_similarity)),D:mean(rows.map(r=>r.absolute_disagreement)),high:rows.filter(r=>r.absolute_disagreement>threshold).length,perfect:rows.filter(r=>r.judge_score===1).length}}
+export function groups(rows:Evaluation[],field:'candidate_model'|'judge_model'|'domain'|'reasoning_type',threshold=.2){return unique(rows.map(r=>r[field])).map(name=>({name:short(name),fullName:name,...summary(rows.filter(r=>r[field]===name),threshold)}))}
+export function histogram(rows:Evaluation[],field:'judge_score'|'raw_cosine_similarity'|'absolute_disagreement'|'signed_disagreement',min=0,max=1,bins=10){return Array.from({length:bins},(_,i)=>{const low=min+i*(max-min)/bins,high=min+(i+1)*(max-min)/bins;return {name:`${low.toFixed(1)}–${high.toFixed(1)}`,count:rows.filter(r=>r[field]>=low&&(i===bins-1?r[field]<=high:r[field]<high)).length}})}
+export function csv(rows:Record<string,unknown>[]){const fields=unique(rows.flatMap(r=>Object.keys(r)));const cell=(v:unknown)=>{const s=typeof v==='object'?JSON.stringify(v):String(v??'');return '"'+(/^[=+\-@\t\r]/.test(s)?"'":'')+s.replaceAll('"','""')+'"'};return [fields.map(cell).join(','),...rows.map(r=>fields.map(f=>cell(r[f])).join(','))].join('\r\n')}
+export function download(name:string,value:unknown,asCSV=false){const text=asCSV?csv(value as Record<string,unknown>[]):JSON.stringify(value,null,2);const url=URL.createObjectURL(new Blob([text],{type:asCSV?'text/csv':'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}

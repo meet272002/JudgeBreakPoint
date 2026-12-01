@@ -1,0 +1,13 @@
+[
+  {
+    "target": 9999,
+    "status": "PASS",
+    "loaded_successful_jobs": 13332,
+    "preserved_provider_attempts": 9999,
+    "new_provider_dispatches": 0,
+    "ledger_loading_seconds": 1.7539193999837153,
+    "checkpoint_result_validation_loading_seconds": 13.957040500012226,
+    "resume_boundary_seconds": 0.15607189998263493,
+    "scope": "Completed run reuses every success; bounded partial run loads exact successes then stops before new preparation"
+  }
+]

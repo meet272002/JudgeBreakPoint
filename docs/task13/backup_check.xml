@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="6.654" timestamp="2026-11-30T22:43:24.924188+05:30" hostname="Keyur-Pandya"><testcase classname="tests.test_database_task08" name="test_backup_restore_and_rebuild" time="6.245"><failure message="assert 4 == 2">repo = &lt;backend.repository.Repository object at 0x0000022ECD511460&gt;
+
+    def test_backup_restore_and_rebuild(repo):
+        before=repo.db.counts();backup=repo.state/'committed.backup.sqlite3'
+        repo.db.backup(backup)
+        with repo.db.transaction() as con:con.execute("DELETE FROM metrics WHERE experiment_id='task05'")
+&gt;       assert repo.db.counts()['metrics']==2
+E       assert 4 == 2
+
+tests\test_database_task08.py:54: AssertionError</failure></testcase></testsuite></testsuites>

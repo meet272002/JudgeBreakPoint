@@ -1,0 +1,34 @@
+{
+  "method": "Installed Chrome headless, isolated private profile, native CDP; no desktop keyboard",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "Actual loading state shown while API is pending",
+      "passed": true
+    },
+    {
+      "name": "Backend-unavailable state is visible and recoverable",
+      "passed": true
+    },
+    {
+      "name": "Refresh recovers after API connectivity returns",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true
+    },
+    {
+      "name": "No browser console errors",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "12_backend_unavailable.png"
+  ],
+  "console_errors": [],
+  "console_warnings": [],
+  "page_exceptions": [],
+  "LLM_calls": 0,
+  "expected_network_failures": 8
+}

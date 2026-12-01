@@ -1,0 +1,2 @@
+SYNTHETIC TEST DATA — NOT EXPERIMENTAL RESULTS
+All scores and timings are controlled fixture values. No models were called.

@@ -1,0 +1,40 @@
+issue_id,severity,status,task03_evidence_and_remaining_work
+R01,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R02,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R03,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R04,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R05,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R06,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R07,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R08,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R09,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R10,HIGH,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R11,HIGH,DEFERRED WITH JUSTIFICATION,Prior status retained. OPEN RESEARCH LIMITATION: analysis never equates disagreement/crossing with independent correctness; TASK04 remains required.
+R12,HIGH,BLOCKED,Prior status retained. BLOCKED: no real inputs; actual missing-input CLI run produced UNAVAILABLE manifest and no fake charts.
+R13,HIGH,OPEN,Prior status retained. OPEN: no live provider validation authorized or executed.
+R14,MEDIUM,DEFERRED WITH JUSTIFICATION,Prior status retained. Placeholder detection and breakpoint gates tested; scientific taxonomy remains TASK03.
+R15,MEDIUM,DEFERRED WITH JUSTIFICATION,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R16,MEDIUM,PARTIALLY RESOLVED,Prior status retained. Operational aggregation/denominators added and tested; source telemetry/error classification and live cost/quotas remain incomplete.
+R17,MEDIUM,DEFERRED WITH JUSTIFICATION,"Prior status retained. Embedding optimization remains TASK06. Separate synthetic analysis scalability measured through 50,000 records."
+R18,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R19,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R20,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R21,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R22,LOW,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R23,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R24,MEDIUM,RESOLVED,Prior status retained. Prior resolution preserved; original foundation source/tests remain unchanged.
+R25,MEDIUM,OPEN,"Prior status retained. Current merged format lacks full request payloads and some metadata; optional upstream binding mitigates, unknown revisions remain explicit."
+R26,HIGH,DEFERRED WITH JUSTIFICATION,Prior status retained. Thresholds/labels/independent correctness and bootstrap precision require an approved research protocol; exploratory outputs cannot establish reliability failure.
+R27,LOW,PARTIALLY RESOLVED,Prior status retained. Recoverable single-writer directory replacement tested; concurrent writers and multi-file reader transactions remain unsupported.
+R28,HIGH,BLOCKED,Source license/usage basis insufficient; no real pilot. Human governance decision needed before collecting rows.
+R29,HIGH,OPEN,"Privacy regex covers obvious patterns only; actual privacy review, access controls and retention decision pending."
+R30,HIGH,PARTIALLY MITIGATED,Placeholder labels replaced by versioned proposals/unknown and evidence gates; actual independent labels and difficulty ordering unvalidated.
+R31,MEDIUM,OPEN,Domain mapping heuristic; no real domain coverage/accuracy observed; prefix sampling is biased.
+R32,HIGH,OPEN,Syntax is not grounding; human QA evidence/unsupported claims/uncertainty review pending; zero accepted real references.
+R33,MEDIUM,PARTIALLY MITIGATED,Metadata projection/digests/cache refresh/stale merge tested; legacy records lack versioned digests and require explicit review.
+R34,HIGH,PARTIALLY MITIGATED,Source/normalized duplicates grouped; unknown source IDs and paraphrases can leak without semantic/manual group review.
+R35,HIGH,OPEN,Receipt hashes bind records but do not authenticate reviewer identity or certify independence; team governance required.
+R36,HIGH,PARTIALLY MITIGATED,"Real breakpoint gate rejects Boolean-only/synthetic evidence; scientific ordering, calibration and independent correctness remain pending."
+R37,MEDIUM,OPEN,"Single-writer dataset publication is multi-file, not transactional; evidence bundles repeat manifests and can grow substantially."
+R38,MEDIUM,OPEN,Bounded transport uses cooperative deadline/socket timeout; live streaming untested and body accounting excludes TLS/headers.
+R39,MEDIUM,OPEN,"Synthetic benchmark is in-memory linear growth, single trial with host contention; no corpus-scale constant-memory guarantee."

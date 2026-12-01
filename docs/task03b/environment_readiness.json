@@ -1,0 +1,42 @@
+{
+  "timestamp_utc": "2026-11-28T07:46:39.426932+00:00",
+  "groq_credential_present": false,
+  "authenticated_model_list_requested": false,
+  "live_completion_calls": 0,
+  "packages": {
+    "groq": "1.7.0",
+    "torch": "2.10.0+cpu",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.24.1",
+    "huggingface-hub": "1.33.0"
+  },
+  "free_workspace_bytes": 27257802752,
+  "sentence_transformers_import": "PASS",
+  "torch_cuda_available": false,
+  "selected_device": "cpu",
+  "cached_snapshots": [
+    {
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "files": [
+        "config.json",
+        "config_sentence_transformers.json",
+        "model.safetensors",
+        "modules.json",
+        "README.md",
+        "sentence_bert_config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.txt",
+        "1_Pooling/config.json"
+      ]
+    }
+  ],
+  "cache_root": "B:\\MLSE\\JudgeBreakPoint\\.cache\\huggingface\\hub\\models--sentence-transformers--all-mpnet-base-v2",
+  "model_loading_seconds": 1.3349468000233173,
+  "status": "READY_OFFLINE",
+  "encoding_seconds": 0.19292750000022352,
+  "embedding_dimensions": 768,
+  "cosine_similarity": 0.8993803858757019,
+  "peak_process_memory_bytes": 915988480
+}

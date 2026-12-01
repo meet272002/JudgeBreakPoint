@@ -1,0 +1,69 @@
+[
+  {
+    "target": 99,
+    "states": {
+      "SUCCEEDED": 132
+    },
+    "quick_check": "ok",
+    "manifest_bytes": 16472,
+    "manifest_sha256": "d7e1544fe192f25506b62a829cf0db3a4dd7ac3f7f71fa2a5c564a065dd38572",
+    "retained_privately": ".local-tmp\\task11b\\optimized_99_r6",
+    "role_counts": {
+      "completed_candidates": 33,
+      "completed_judges": 66,
+      "completed_semantics": 33
+    },
+    "provider_attempts": 99
+  },
+  {
+    "target": 999,
+    "states": {
+      "SUCCEEDED": 1332
+    },
+    "quick_check": "ok",
+    "manifest_bytes": 164321,
+    "manifest_sha256": "d3af371987bcefd06c826217d9d61c03f3d19d58c18b02e6d0ee309fcaaab350",
+    "retained_privately": ".local-tmp\\task11b\\optimized_999_r1",
+    "role_counts": {
+      "completed_candidates": 333,
+      "completed_judges": 666,
+      "completed_semantics": 333
+    },
+    "provider_attempts": 999
+  },
+  {
+    "target": 9999,
+    "states": {
+      "SUCCEEDED": 13332
+    },
+    "quick_check": "ok",
+    "manifest_bytes": 3711090,
+    "manifest_sha256": "49bb8fbc2db92f8aa9d7eee4a909fdde0a3a62c637fcea5695176a52a7887fe4",
+    "retained_privately": ".local-tmp\\task11b\\optimized_9999_r1",
+    "role_counts": {
+      "completed_candidates": 3333,
+      "completed_judges": 6666,
+      "completed_semantics": 3333
+    },
+    "provider_attempts": 9999
+  },
+  {
+    "target": 49998,
+    "states": {
+      "BLOCKED_DEPENDENCY": 39906,
+      "PENDING": 16665,
+      "READY": 1,
+      "SUCCEEDED": 10092
+    },
+    "quick_check": "ok",
+    "manifest_bytes": 8322234,
+    "manifest_sha256": "e0335b61ce72518f3d742040d7318f20ffc6dc536000e3da5fda1b44990e652a",
+    "retained_privately": ".local-tmp\\task11b\\optimized_49998_r1",
+    "role_counts": {
+      "completed_candidates": 3364,
+      "completed_judges": 3364,
+      "completed_semantics": 3364
+    },
+    "provider_attempts": 6728
+  }
+]

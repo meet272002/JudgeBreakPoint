@@ -1,0 +1,22 @@
+{
+  "records": 100,
+  "synthetic": true,
+  "bootstrap_repetitions": 20,
+  "timings_seconds": {
+    "input_parsing": 0.01767719999770634,
+    "validation": 0.03718990000197664,
+    "statistical_calculation": 7.433156199986115,
+    "plot_generation": 13.08741320000263,
+    "total_analysis_before_publication": 21.248627099994337,
+    "total_wall_clock_analysis": 21.298467799992068
+  },
+  "peak_process_memory_bytes": 356392960,
+  "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+  "output_bytes": 2311264,
+  "input_bytes": 215504,
+  "figure_counts": {
+    "GENERATED": 17,
+    "SKIPPED": 1
+  },
+  "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+}

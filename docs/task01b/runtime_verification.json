@@ -1,0 +1,91 @@
+{
+  "timestamp_utc": "2026-11-28T05:56:59.096109+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "B:\\MLSE\\JudgeBreakPoint\\.venv\\Scripts\\python.exe",
+  "prefix": "B:\\MLSE\\JudgeBreakPoint\\.venv",
+  "base_prefix": "C:\\Users\\Keyur\\AppData\\Local\\Programs\\Python\\Python312",
+  "imports": {
+    "datasets": {
+      "exit_code": 0,
+      "stdout": "{\"module\": \"datasets\", \"seconds\": 44.01330419999431, \"version\": \"4.8.5\"}\n",
+      "stderr": ""
+    },
+    "groq": {
+      "exit_code": 0,
+      "stdout": "{\"module\": \"groq\", \"seconds\": 4.463968299998669, \"version\": \"1.7.0\"}\n",
+      "stderr": ""
+    },
+    "dotenv": {
+      "exit_code": 0,
+      "stdout": "{\"module\": \"dotenv\", \"seconds\": 0.16664169999421574, \"version\": null}\n",
+      "stderr": ""
+    },
+    "torch": {
+      "exit_code": 0,
+      "stdout": "{\"module\": \"torch\", \"seconds\": 6.135220600001048, \"version\": \"2.10.0+cpu\"}\n",
+      "stderr": ""
+    },
+    "sentence_transformers": {
+      "exit_code": 0,
+      "stdout": "{\"module\": \"sentence_transformers\", \"seconds\": 90.0718293999962, \"version\": \"5.7.0\"}\n",
+      "stderr": "W1128 11:29:15.386000 6008 Lib\\site-packages\\torch\\distributed\\elastic\\multiprocessing\\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.\n"
+    }
+  },
+  "cli": {
+    "get_data": {
+      "exit_code": 0,
+      "stdout": "usage: get_data.py [-h] [--output OUTPUT] [--samples SAMPLES]\n                   [--allow-network] [--overwrite] [--allow-replace]\n                   [--limit LIMIT]\n\nExplicitly authorized streaming acquisition; never downloads on import/help.\n\noptions:\n  -h, --help         show this help message and exit\n  --output OUTPUT\n  --samples SAMPLES\n  --allow-network    Explicitly authorize upstream dataset access.\n  --overwrite        Request replacement/regeneration; also requires --allow-\n                     replace.\n  --allow-replace    Explicitly authorize replacement after successful\n                     validation.\n  --limit LIMIT\n",
+      "stderr": ""
+    },
+    "preprocess_data": {
+      "exit_code": 0,
+      "stdout": "usage: preprocess_data.py [-h] [--input INPUT] [--output OUTPUT] [--overwrite]\n                          [--allow-replace] [--limit LIMIT]\n\nClean Reddit text with explicit filter/reject accounting.\n\noptions:\n  -h, --help       show this help message and exit\n  --input INPUT\n  --output OUTPUT\n  --overwrite      Request replacement/regeneration; also requires --allow-\n                   replace.\n  --allow-replace  Explicitly authorize replacement after successful\n                   validation.\n  --limit LIMIT\n",
+      "stderr": ""
+    },
+    "generate_cases": {
+      "exit_code": 0,
+      "stdout": "usage: generate_cases.py [-h] [--input INPUT] [--output OUTPUT] [--overwrite]\n                         [--allow-replace] [--limit LIMIT]\n\nPreserve legacy case IDs and add stable content/source identity.\n\noptions:\n  -h, --help       show this help message and exit\n  --input INPUT\n  --output OUTPUT\n  --overwrite      Request replacement/regeneration; also requires --allow-\n                   replace.\n  --allow-replace  Explicitly authorize replacement after successful\n                   validation.\n  --limit LIMIT\n",
+      "stderr": ""
+    },
+    "generate_qa": {
+      "exit_code": 0,
+      "stdout": "usage: generate_qa.py [-h] [--input INPUT] [--output OUTPUT] [--overwrite]\n                      [--allow-replace] [--limit LIMIT] [--timeout TIMEOUT]\n                      [--max-attempts MAX_ATTEMPTS]\n\nIncremental Q&A generation; limited runs preserve unrelated output.\n\noptions:\n  -h, --help            show this help message and exit\n  --input INPUT\n  --output OUTPUT\n  --overwrite           Request replacement/regeneration; also requires\n                        --allow-replace.\n  --allow-replace       Explicitly authorize replacement after successful\n                        validation.\n  --limit LIMIT\n  --timeout TIMEOUT\n  --max-attempts MAX_ATTEMPTS\n",
+      "stderr": ""
+    },
+    "run_models": {
+      "exit_code": 0,
+      "stdout": "usage: run_models.py [-h] [--input INPUT] [--output OUTPUT]\n                     [--models {gpt_oss_20b,qwen_3_8_27b} [{gpt_oss_20b,qwen_3_8_27b} ...]]\n                     [--overwrite] [--allow-replace] [--limit LIMIT]\n                     [--timeout TIMEOUT] [--max-attempts MAX_ATTEMPTS]\n\nCandidate inference with content/config identities and atomic publication.\n\noptions:\n  -h, --help            show this help message and exit\n  --input INPUT\n  --output OUTPUT\n  --models {gpt_oss_20b,qwen_3_8_27b} [{gpt_oss_20b,qwen_3_8_27b} ...]\n  --overwrite           Request replacement/regeneration; also requires\n                        --allow-replace.\n  --allow-replace       Explicitly authorize replacement after successful\n                        validation.\n  --limit LIMIT\n  --timeout TIMEOUT\n  --max-attempts MAX_ATTEMPTS\n",
+      "stderr": ""
+    },
+    "run_judge": {
+      "exit_code": 0,
+      "stdout": "usage: run_judge.py [-h] [--cases CASES] [--model-outputs MODEL_OUTPUTS]\n                    [--output OUTPUT] [--judge-model JUDGE_MODEL]\n                    [--overwrite] [--allow-replace] [--limit LIMIT]\n                    [--timeout TIMEOUT] [--max-attempts MAX_ATTEMPTS]\n\nStructured narrative-grounded judge with explicit evaluation identity.\n\noptions:\n  -h, --help            show this help message and exit\n  --cases CASES\n  --model-outputs MODEL_OUTPUTS\n  --output OUTPUT\n  --judge-model JUDGE_MODEL\n  --overwrite           Request replacement/regeneration; also requires\n                        --allow-replace.\n  --allow-replace       Explicitly authorize replacement after successful\n                        validation.\n  --limit LIMIT\n  --timeout TIMEOUT\n  --max-attempts MAX_ATTEMPTS\n",
+      "stderr": ""
+    },
+    "compute_similarity": {
+      "exit_code": 0,
+      "stdout": "usage: compute_similarity.py [-h] [--cases CASES]\n                             [--model-outputs MODEL_OUTPUTS] [--output OUTPUT]\n                             [--embedding-model EMBEDDING_MODEL]\n                             [--revision REVISION] [--batch-size BATCH_SIZE]\n                             [--device {auto,cpu,cuda,mps}] [--overwrite]\n                             [--allow-replace] [--limit LIMIT]\n\nIndependent cosine scoring; lazy model loading and explicit batch failures.\n\noptions:\n  -h, --help            show this help message and exit\n  --cases CASES\n  --model-outputs MODEL_OUTPUTS\n  --output OUTPUT\n  --embedding-model EMBEDDING_MODEL\n  --revision REVISION   Known immutable model revision; omitted is explicitly\n                        unknown.\n  --batch-size BATCH_SIZE\n  --device {auto,cpu,cuda,mps}\n  --overwrite           Request replacement/regeneration; also requires\n                        --allow-replace.\n  --allow-replace       Explicitly authorize replacement after successful\n                        validation.\n  --limit LIMIT\n",
+      "stderr": ""
+    },
+    "merge_results": {
+      "exit_code": 0,
+      "stdout": "usage: merge_results.py [-h] [--judge-outputs JUDGE_OUTPUTS]\n                        [--similarity-outputs SIMILARITY_OUTPUTS]\n                        [--output OUTPUT] [--judge-model JUDGE_MODEL]\n                        [--embedding-model EMBEDDING_MODEL]\n                        [--judge-evaluator JUDGE_EVALUATOR]\n                        [--similarity-evaluator SIMILARITY_EVALUATOR]\n                        [--all-evaluators] [--allow-partial] [--overwrite]\n                        [--allow-replace] [--limit LIMIT]\n\nStrict evaluator-aware merge. Disagreement is not independently verified bias.\n\noptions:\n  -h, --help            show this help message and exit\n  --judge-outputs JUDGE_OUTPUTS\n  --similarity-outputs SIMILARITY_OUTPUTS\n  --output OUTPUT\n  --judge-model JUDGE_MODEL\n  --embedding-model EMBEDDING_MODEL\n  --judge-evaluator JUDGE_EVALUATOR\n                        Exact judge request fingerprint\n  --similarity-evaluator SIMILARITY_EVALUATOR\n                        Exact similarity request fingerprint\n  --all-evaluators      Explicit Cartesian pairing within each exact\n                        context/answer identity.\n  --allow-partial       Publish nonempty valid matches with explicit coverage\n                        report.\n  --overwrite           Request replacement/regeneration; also requires\n                        --allow-replace.\n  --allow-replace       Explicitly authorize replacement after successful\n                        validation.\n  --limit LIMIT\n",
+      "stderr": ""
+    },
+    "runner": {
+      "exit_code": 0,
+      "stdout": "usage: run_pipeline.py [-h] --stages\n                       {get_data,preprocess_data,generate_cases,generate_qa,run_models,run_judge,compute_similarity,merge_results}\n                       [{get_data,preprocess_data,generate_cases,generate_qa,run_models,run_judge,compute_similarity,merge_results} ...]\n                       [--allow-external] [--dry-run]\n\nForeground fail-fast runner. Select stages explicitly; inspect --dry-run\nfirst.\n\noptions:\n  -h, --help            show this help message and exit\n  --stages {get_data,preprocess_data,generate_cases,generate_qa,run_models,run_judge,compute_similarity,merge_results} [{get_data,preprocess_data,generate_cases,generate_qa,run_models,run_judge,compute_similarity,merge_results} ...]\n  --allow-external\n  --dry-run\n",
+      "stderr": ""
+    }
+  },
+  "tensor_probe": {
+    "exit_code": 0,
+    "stdout": "{\"torch_version\": \"2.10.0+cpu\", \"cuda_build\": null, \"cuda_available\": false, \"cpu_tensor_result\": [[7.0, 10.0], [15.0, 22.0]], \"cuda_tensor_status\": \"NOT TESTED \\u2014 CUDA unavailable\"}\n",
+    "stderr": ""
+  },
+  "pip_check": {
+    "exit_code": 0,
+    "stdout": "No broken requirements found.\n",
+    "stderr": ""
+  }
+}

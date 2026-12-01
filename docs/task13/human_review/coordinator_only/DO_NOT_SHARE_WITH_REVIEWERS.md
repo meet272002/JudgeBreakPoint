@@ -1,0 +1,1 @@
+This identity/category/model key is for reconciliation after independent submissions. Do not send it, scientific findings or score-bearing casebooks to reviewers. Review-score fields in the reviewer packet are all blank.

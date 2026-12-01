@@ -1,0 +1,62 @@
+{
+  "checked_at_utc": "2026-11-28T17:45:36.083159+00:00",
+  "status": "VERIFIED_FREE_ACCOUNT",
+  "authentication": {
+    "http_status": 200,
+    "active_model_ids": [
+      "qwen/qwen3.8-27b",
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b"
+    ],
+    "metadata_elapsed_seconds": 2.5153510000091046,
+    "completion_calls": 0
+  },
+  "observations": [
+    {
+      "url": "https://console.groq.com/settings/billing/plans",
+      "method": "Read-only native Chrome accessibility observation of signed-in Personal / Default Project",
+      "observed_text": [
+        "Free",
+        "$0",
+        "Current Plan"
+      ]
+    },
+    {
+      "url": "https://console.groq.com/settings/limits",
+      "observed_text": [
+        "openai/gpt-oss-120b: 30 RPM, 1K RPD, 8K TPM, 200K TPD",
+        "openai/gpt-oss-20b: 30 RPM, 1K RPD, 8K TPM, 200K TPD",
+        "qwen/qwen3.8-27b: 30 RPM, 1K RPD, 8K TPM, 200K TPD"
+      ]
+    },
+    {
+      "url": "https://console.groq.com/settings/project/limits",
+      "observed_text": [
+        "Project Limits: Default Project",
+        "No custom rate limits set for this project."
+      ]
+    },
+    {
+      "url": "https://console.groq.com/home",
+      "observed_text": [
+        "Token Usage",
+        "Last 30 days",
+        "0"
+      ]
+    }
+  ],
+  "costs": {
+    "current_plan": "Free",
+    "current_plan_displayed_price": "$0",
+    "paid_upgrade_performed": false,
+    "paid_charges_authorized": false
+  },
+  "published_rechecks": [
+    "https://console.groq.com/docs/models",
+    "https://console.groq.com/docs/rate-limits",
+    "https://console.groq.com/docs/reasoning",
+    "https://console.groq.com/docs/structured-outputs",
+    "https://console.groq.com/docs/billing-faqs"
+  ],
+  "note": "Genuine agent observations under owner-delegated account verification; not fabricated owner testimony. No credential values, cookies or account identifiers retained."
+}

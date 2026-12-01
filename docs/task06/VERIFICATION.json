@@ -1,0 +1,91 @@
+{
+  "status": "COMPLETED_WITH_BOUNDED_CPU_MEASUREMENTS",
+  "LLM_completion_calls": 0,
+  "CPU_regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "1",
+    "tests": "295",
+    "time": "229.155",
+    "timestamp": "2026-11-29T12:31:59.146174+05:30",
+    "hostname": "Keyur-Pandya"
+  },
+  "GPU_targeted_tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "30",
+    "time": "80.048",
+    "timestamp": "2026-11-29T12:29:06.701458+05:30",
+    "hostname": "Keyur-Pandya"
+  },
+  "baseline_tests_preserved": 265,
+  "new_tests": 30,
+  "actual_100_pair_runs": 46,
+  "FP32_tolerance": 2e-06,
+  "maximum_FP32_cosine_deviation": 1.043081283569336e-06,
+  "maximum_reduced_precision_cosine_deviation": 0.00038880109786987305,
+  "FP32_classification_changes": 0,
+  "missing_pairs": 0,
+  "historical_files_unchanged_per_device": [
+    {
+      "device": "cpu",
+      "precision": "fp32",
+      "files": 1056
+    },
+    {
+      "device": "cuda",
+      "precision": "fp16",
+      "files": 1056
+    },
+    {
+      "device": "cuda",
+      "precision": "fp32",
+      "files": 1056
+    }
+  ],
+  "CPU_encoding_process_lifetime_peak_RSS_bytes": 1786523648,
+  "GPU_FP32_peak_allocated_bytes": 2879451136,
+  "GPU_FP32_peak_reserved_bytes": 4697620480,
+  "GPU_telemetry": [
+    {
+      "file": "docs\\task06\\cuda_fp16\\gpu_telemetry.csv",
+      "samples": 16,
+      "global_GPU_utilization_percent_mean": 12.4375,
+      "global_GPU_utilization_percent_max": 46.0,
+      "power_draw_W_max": 24.51,
+      "temperature_C_max": 49.0,
+      "global_memory_used_MiB_max": 909.0,
+      "scope": "NVML global device samples every1000ms, not per-kernel occupancy; other display processes may contribute"
+    },
+    {
+      "file": "docs\\task06\\cuda_fp32\\gpu_telemetry.csv",
+      "samples": 391,
+      "global_GPU_utilization_percent_mean": 25.695652173913043,
+      "global_GPU_utilization_percent_max": 100.0,
+      "power_draw_W_max": 35.61,
+      "temperature_C_max": 59.0,
+      "global_memory_used_MiB_max": 4583.0,
+      "scope": "NVML global device samples every1000ms, not per-kernel occupancy; other display processes may contribute"
+    }
+  ],
+  "Amdahl_historical_example": {
+    "source": "docs/task04b/RUNTIME_AND_VERIFICATION.json",
+    "active_seconds": 1244.7050635999767,
+    "pacing_seconds": 907.4379999998014,
+    "all_similarity_stages_seconds": 88.4928443999961,
+    "similarity_fraction": 0.07109543215326385,
+    "infinite_semantic_speedup_ceiling_with_other_stages_fixed": 1.0765368527771026,
+    "interpretation": "Illustrative decomposition of that earlier sequential run; not a TASK06 measured end-to-end speedup or forecast."
+  },
+  "remaining_blockers": [],
+  "limitations": [
+    "CPU release batches limited to32; original2 repetitions, paired/cache1 each under soft runtime budget.",
+    "CPU4-thread pilots retained separately; observed faster than10-thread release, uncontrolled host differences prevent a causal thread-optimum claim.",
+    "GPU configured128 has at most100 pairs/texts per role in this workload.",
+    "Large50k rows are precomputed tensors or repeated-text warm-cache lookups; no50k independent encoding/LLM workload.",
+    "References unreviewed; no confirmed judge failure."
+  ]
+}

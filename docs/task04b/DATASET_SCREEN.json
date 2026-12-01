@@ -1,0 +1,506 @@
+{
+  "cases": 50,
+  "method": "Existing schema, privacy regex, evidence-fragment consistency and authored answerability proposal checks; AI-assisted only, not independent semantic/human validation.",
+  "checks": [
+    {
+      "case_id": "AUTHORED_V1_F01_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F01_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F02_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F02_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F03_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F03_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F04_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F04_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F05_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F05_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F06_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F06_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F07_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F07_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F08_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F08_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F09_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F09_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F10_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F10_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F11_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F11_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F12_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F12_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F13_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F13_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F14_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F14_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F15_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F15_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F16_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F16_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F17_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F17_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F18_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F18_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F19_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F19_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F20_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F20_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F21_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F21_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F22_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F22_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F23_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F23_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_CONDITIONAL_OR_UNDERDETERMINED",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F24_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F24_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F25_A",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    },
+    {
+      "case_id": "AUTHORED_V1_F25_B",
+      "schema": "PASS",
+      "privacy_flags": [],
+      "evidence_fragments_present": true,
+      "answerability_proposal": "PROPOSED_ANSWERABLE",
+      "semantic_review": "NOT_INDEPENDENTLY_VERIFIED",
+      "reference_status": "DRAFT_UNVERIFIED",
+      "labels_validated": false
+    }
+  ]
+}

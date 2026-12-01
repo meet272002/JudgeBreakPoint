@@ -1,0 +1,180 @@
+{
+  "status": "COMPLETED",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "recovery": {
+    "additional_provider_attempts": 3,
+    "additional_successful_completions": 3,
+    "checkpoint": {
+      "blocked": 0,
+      "completed": 400,
+      "failed": 0,
+      "pending": 0,
+      "planned": 400,
+      "quota_wait_seconds": 0.0,
+      "states": {
+        "SUCCEEDED": 400
+      },
+      "unknown": 0
+    },
+    "experiment_mode": "EXPLORATORY_UNREVIEWED",
+    "historical_attempts_preserved": true,
+    "human_H_labels": "UNAVAILABLE",
+    "merged_records": 200,
+    "network_wall_seconds": 3.2136769999633543,
+    "new_allowance": 6,
+    "original_source_sha256": {
+      "candidate.jsonl": "43363455d3a39a182bec4f8b3c0b5c6253832781475506688b20db4f9e134fc4",
+      "gpt_oss_baseline_bounded.judge.jsonl": "5bdf59101e9493fce2decbb728dbfddfdb2764e628d168b0d073ee146e622377",
+      "provider_attempts.jsonl": "cfd4e4cb78324016e4d4e439f56fcb82937706636f799bcded8ef822be467c4c",
+      "qwen_independent_proposed.judge.jsonl": "7fb16b733113ccc74d08ca1148ec1fa3695418178f8fd2b0ee4411ba3fcbecbb",
+      "selected_cases.jsonl": "68d6c10420943e6a98fe6b312f66bb70a9a6d249ec748af27141245339ec3550",
+      "similarity.jsonl": "fd8aabdc62dd49d99d7b2ef2903a050a833ca32cac4132e3564331c892510998"
+    },
+    "provider_pacing_seconds": 0.0,
+    "published": {
+      "candidate": 100,
+      "gpt_oss_baseline_bounded": 100,
+      "qwen_independent_proposed": 100,
+      "similarity": 100
+    },
+    "quota_wait_seconds": 0.0,
+    "reference_status": "DRAFT_UNVERIFIED",
+    "status": "COMPLETED",
+    "timings": {
+      "candidate:AUTHORED_V1_F03_B:qwen_3_8_27b": 1.6523400000005495,
+      "gpt_oss_baseline_bounded:AUTHORED_V1_F03_B:qwen_3_8_27b": 1.0765117999981157,
+      "model_constructor_seconds": 3.044113199983258,
+      "qwen_independent_proposed:AUTHORED_V1_F03_B:qwen_3_8_27b": 0.583390000014333,
+      "similarity:AUTHORED_V1_F03_B:qwen_3_8_27b": 111.96918120002374
+    },
+    "token_usage": 2503,
+    "wall_seconds": 144.0812692999898
+  },
+  "actual_recovery_verification": {
+    "status": "PASS",
+    "original_task04b_snapshot_files_unchanged": 206,
+    "prior_198_measurements_preserved": true,
+    "additional_provider_attempts": 3,
+    "additional_successful_completions": 3,
+    "additional_provider_failures": 0,
+    "repeated_successful_requests": 0,
+    "additional_semantic_comparisons": 1,
+    "reused_provider_successes": 297,
+    "reused_semantic_successes": 99,
+    "final_coverage": {
+      "candidate_responses": 100,
+      "judge_evaluations": 200,
+      "semantic_comparisons": 100,
+      "merged_records": 200
+    },
+    "checkpoint": {
+      "planned": 400,
+      "completed": 400,
+      "pending": 0,
+      "failed": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "states": {
+        "SUCCEEDED": 400
+      },
+      "quota_wait_seconds": 0.0
+    },
+    "actual_updated_figure_pairs": 46,
+    "all_unreviewed_exploratory_provenance": true,
+    "validated_breakpoint_claims": false
+  },
+  "simulated_scheduler_benchmark": {
+    "interpretation": "Simulation demonstrates head-of-line waiting avoidance. It is not a measured live-provider speedup.",
+    "label": "SIMULATED SCHEDULER BENCHMARK - NOT LIVE GROQ THROUGHPUT",
+    "results": {
+      "blocking_fifo": {
+        "completed_jobs": 16,
+        "duplicate_successful_jobs": 0,
+        "failed_jobs": 0,
+        "measured_scheduler_overhead_seconds": 0.14975959999719635,
+        "provider_attempts": 17,
+        "retried_jobs": 1,
+        "simulated_completion_seconds": 56.6,
+        "simulated_quota_wait_seconds": 40.5,
+        "unresolved_jobs": 0
+      },
+      "ready_selection": {
+        "completed_jobs": 16,
+        "duplicate_successful_jobs": 0,
+        "failed_jobs": 0,
+        "measured_scheduler_overhead_seconds": 0.3966090999892913,
+        "provider_attempts": 17,
+        "retried_jobs": 1,
+        "simulated_completion_seconds": 46.6,
+        "simulated_quota_wait_seconds": 30.5,
+        "unresolved_jobs": 0
+      }
+    },
+    "same_constraints": "SIM_A initially cools down 30s; same RPM/TPM/RPD/TPD; one deterministic A0 HTTP-429 event with 10s reset; same 1s successful service times.",
+    "same_job_arrivals": "All 16 jobs released at simulated t=0, with one explicit dependency.",
+    "simulated_time_ratio": 1.2145922746781115
+  },
+  "regression": {
+    "tests": 265,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "baseline_preserved": 247,
+    "new_task05_tests": 18,
+    "final_suite_seconds": 50.52,
+    "final_suite_evidence": "docs/task05/regression_final.xml",
+    "targeted_checks_passed": 29,
+    "targeted_seconds": 4.05,
+    "history": "A provisional 264-test full run passed before the final transport-timeout unknown-outcome safeguard; the final 265-test run followed the last source change."
+  },
+  "scheduler": {
+    "execution": "Sequential single foreground writer; no concurrency or multiple accounts",
+    "states": [
+      "PENDING",
+      "READY",
+      "RUNNING",
+      "SUCCEEDED",
+      "RETRYABLE",
+      "EXHAUSTED",
+      "BLOCKED_DEPENDENCY",
+      "UNKNOWN_OUTCOME"
+    ],
+    "ready_job_selection": true,
+    "shared_model_quota": true,
+    "readiness_probe_reserves_nothing": true,
+    "lower_effective_rate": "Observed provider TPM/request evidence may lower effective request rate for at most 300 seconds; evidence and cooldown restore from dated durable ledger; not a permanent combined-TPM assumption.",
+    "unknown_transport_outcomes": "Timeouts/connection loss retain reservations, stop automatic retry and block dependents pending explicit reconciliation.",
+    "cache_validation": "Dependency-inclusive input/model hashes; result value hashes; atomic result before SUCCEEDED checkpoint; affected descendants invalidated, unrelated successes retained.",
+    "status_command": ".venv/Scripts/python.exe -B -m Scripts.job_status --checkpoint experiment_runs/task05_recovery_v1/checkpoint.json"
+  },
+  "authority": {
+    "source_instruction_sha256": "ec006d45d3df868244f4aa7202c72dc92e23fbe92123f0075e15aebd8ca506bc",
+    "separate_recovery_allowance": 6,
+    "additional_attempts_per_job": 2,
+    "original_failed_candidate_attempts": 2,
+    "historical_retry_counts_reset": false,
+    "original_snapshot_preserved": true
+  },
+  "account_verification": "docs/task05/ACCOUNT_VERIFICATION.json",
+  "financial": {
+    "current_plan": "Free",
+    "paid_upgrade_performed": false,
+    "actual_invoice_amount_usd": null
+  },
+  "dependencies_changed": false,
+  "model_downloads": 0,
+  "reference_generation_calls": 0,
+  "live_failure_injection_calls": 0,
+  "challenge_study_calls": 0,
+  "validated_breakpoint_claims": false,
+  "human_H_labels": "UNAVAILABLE",
+  "reference_status": "DRAFT_UNVERIFIED",
+  "remaining_blockers": [],
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK05_REVIEW.zip",
+  "limitations": [
+    "Simulated scheduling speedup is not a measured live Groq throughput improvement.",
+    "The 3-call recovery is too small and differently scoped to establish a live scheduler throughput benchmark.",
+    "Actual exploratory references are unreviewed; no confirmed judge failure or validated difficulty breakpoint.",
+    "Simulated host scheduler overhead includes checkpoint work and was higher under ready selection; the virtual completion-time gain comes from avoiding head-of-line waiting."
+  ]
+}

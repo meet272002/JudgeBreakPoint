@@ -1,0 +1,1588 @@
+{
+  "status": "COMPLETED",
+  "task": "TASK07",
+  "REST_endpoint_count": 22,
+  "OpenAPI_path_count": 21,
+  "startup_command": ".venv/Scripts/python.exe -B -m backend --port 8000",
+  "server_url": "http://127.0.0.1:8000",
+  "Swagger_url": "http://127.0.0.1:8000/docs",
+  "server_running_foreground": true,
+  "server_process_id": 33916,
+  "live_disabled": true,
+  "operator_token_privately_configured": true,
+  "actual_HTTP": {
+    "checks": [
+      {
+        "check": "GET /api/v1/health -> 200",
+        "passed": true
+      },
+      {
+        "check": "startup does not import transformer library",
+        "passed": true
+      },
+      {
+        "check": "server live disabled",
+        "passed": true
+      },
+      {
+        "check": "GET /docs -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /openapi.json -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/system -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/models -> 200",
+        "passed": true
+      },
+      {
+        "check": "configured models not account-verified",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets/authored_v1 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets/authored_v1/cases?limit=1 -> 200",
+        "passed": true
+      },
+      {
+        "check": "actual narrative retrieval",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments -> 200",
+        "passed": true
+      },
+      {
+        "check": "canonical snapshot not pooled",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task04a -> 200",
+        "passed": true
+      },
+      {
+        "check": "task04a historical counts",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task04b -> 200",
+        "passed": true
+      },
+      {
+        "check": "task04b historical counts",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05 -> 200",
+        "passed": true
+      },
+      {
+        "check": "task05 historical counts",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=100 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=100&offset=100 -> 200",
+        "passed": true
+      },
+      {
+        "check": "200 exact actual scientific records",
+        "passed": true
+      },
+      {
+        "check": "all returned C/J/S/D/d match source",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0&disagreement_max=0.5&limit=5 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics -> 200",
+        "passed": true
+      },
+      {
+        "check": "saved research/cross-judge metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/artifacts?limit=1 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/artifacts/02a5d241709eac0f36de86d2 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GPU benchmark matches accepted source",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06/artifacts?limit=1 -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06/artifacts/119214c91df52a26e1a4175c -> 200",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/plan -> 200",
+        "passed": true
+      },
+      {
+        "check": "planning has no execution",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 401",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_success/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "mock foreground completed",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_success/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "completed execution is idempotent",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_success/logs -> 200",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_retry/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "durable mock retry accounting",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_unknown/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "unknown outcome blocks dependencies",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_unknown/resume -> 409",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_unknown/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "unknown not retried",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_exhausted/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "exhausted mock budget",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_deadline/run -> 408",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_deadline/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "deadline preserves known dispatched result",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_deadline/resume -> 200",
+        "passed": true
+      },
+      {
+        "check": "resume avoids duplicate success",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "status accessible during foreground execution",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_conflict/run -> 409",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_concurrent/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_concurrent/run -> 200",
+        "passed": true
+      },
+      {
+        "check": "tracked foreground worker finishes",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_disconnect/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_disconnect/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_disconnect/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_disconnect/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/api_http_aaceb46d38_disconnect/status -> 200",
+        "passed": true
+      },
+      {
+        "check": "client disconnect tracked until bounded in-flight completion",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_disconnect/resume -> 200",
+        "passed": true
+      },
+      {
+        "check": "disconnected run explicitly resumes",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments -> 201",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/api_http_aaceb46d38_live_blocked/run -> 403",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/task05/run -> 409",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/plan -> 409",
+        "passed": true
+      },
+      {
+        "check": "POST /api/v1/experiments/plan -> 422",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=101 -> 422",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?disagreement_min=.9&disagreement_max=.1 -> 422",
+        "passed": true
+      },
+      {
+        "check": "Encoded dataset traversal rejected at routing (404 or422)",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/artifacts/%2e%2e%2f.env",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/models",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets/authored_v1/cases?limit=1",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=100",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/system",
+        "passed": true
+      },
+      {
+        "check": "Sampled actual HTTP response credentials/operator exclusion",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=10",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=10",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=10",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=10",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/health",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/datasets",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/results?limit=10",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/experiments/task05/metrics",
+        "passed": true
+      },
+      {
+        "check": "GET /api/v1/benchmarks/task06",
+        "passed": true
+      }
+    ],
+    "HTTP_requests": [
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 9.94289998197928,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/docs",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.4698000052012503,
+        "response_bytes": 1028
+      },
+      {
+        "method": "GET",
+        "path": "/openapi.json",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 33.933900005649775,
+        "response_bytes": 40155
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/system",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2600.4296999890357,
+        "response_bytes": 568
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/models",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 47.83099994529039,
+        "response_bytes": 960
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 41.50099999969825,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets/authored_v1",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 16.88010001089424,
+        "response_bytes": 1219
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets/authored_v1/cases?limit=1",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 3.874999994877726,
+        "response_bytes": 1348
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 104.57429999951273,
+        "response_bytes": 2155
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task04a",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.665499981958419,
+        "response_bytes": 682
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task04b",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 15.663800004404038,
+        "response_bytes": 682
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.405600040219724,
+        "response_bytes": 684
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=100",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 8.95779998973012,
+        "response_bytes": 111919
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=100&offset=100",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 25.030900025740266,
+        "response_bytes": 112363
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?candidate=gpt_oss_20b&judge=gpt_oss_baseline_bounded&limit=5",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 4.202500043902546,
+        "response_bytes": 6146
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?domain=technology&reasoning=direct_comprehension&disagreement_min=0&disagreement_max=0.5&limit=5",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 25.164699996821582,
+        "response_bytes": 5018
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.758900020737201,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/artifacts?limit=1",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 198.97309999214485,
+        "response_bytes": 808
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/artifacts/02a5d241709eac0f36de86d2",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 222.51900000264868,
+        "response_bytes": 102614
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.105900028254837,
+        "response_bytes": 131
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 38.2314000162296,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06/artifacts?limit=1",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 35.49419995397329,
+        "response_bytes": 764
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06/artifacts/119214c91df52a26e1a4175c",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 25.405800028238446,
+        "response_bytes": 91861
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/plan",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 61.82330002775416,
+        "response_bytes": 3501
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 401,
+        "expected_status": 401,
+        "latency_ms": 19.063199986703694,
+        "response_bytes": 90
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 66.91039999714121,
+        "response_bytes": 866
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_success/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 1314.9449999909848,
+        "response_bytes": 708
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_success/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 56.796699995175004,
+        "response_bytes": 733
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_success/logs",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 22.91719999630004,
+        "response_bytes": 413
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 74.78740002261475,
+        "response_bytes": 867
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_retry/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 161.2895000143908,
+        "response_bytes": 706
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 55.72030000621453,
+        "response_bytes": 871
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_unknown/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 156.06409998144954,
+        "response_bytes": 743
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_unknown/resume",
+        "status": 409,
+        "expected_status": 409,
+        "latency_ms": 62.825500033795834,
+        "response_bytes": 123
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_unknown/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 8.646299946121871,
+        "response_bytes": 743
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 63.06179997045547,
+        "response_bytes": 870
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_exhausted/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 147.33279997017235,
+        "response_bytes": 733
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 70.56989998091012,
+        "response_bytes": 868
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_deadline/run",
+        "status": 408,
+        "expected_status": 408,
+        "latency_ms": 421.17449996294454,
+        "response_bytes": 118
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_deadline/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 6.614000012632459,
+        "response_bytes": 734
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_deadline/resume",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 496.2834999896586,
+        "response_bytes": 709
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 92.34949998790398,
+        "response_bytes": 870
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 79.86070000333712,
+        "response_bytes": 867
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 37.93230000883341,
+        "response_bytes": 589
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 73.70630005607381,
+        "response_bytes": 729
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_conflict/run",
+        "status": 409,
+        "expected_status": 409,
+        "latency_ms": 23.07009999640286,
+        "response_bytes": 86
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 6.475600006524473,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.676999979186803,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 20.980700035579503,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 31.23520000372082,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 29.961699969135225,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 31.02490003220737,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.804500018712133,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 26.288600056432188,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 48.63060003845021,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 68.00699996529147,
+        "response_bytes": 720
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_concurrent/run",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 741.0359000205062,
+        "response_bytes": 711
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 84.65289999730885,
+        "response_bytes": 870
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 107.21800004830584,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 27.214600006118417,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 28.682800009846687,
+        "response_bytes": 729
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 65.47109998064116,
+        "response_bytes": 731
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/status",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 15.971200016792864,
+        "response_bytes": 736
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_disconnect/resume",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 441.7529000202194,
+        "response_bytes": 711
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments",
+        "status": 201,
+        "expected_status": 201,
+        "latency_ms": 79.84820002457127,
+        "response_bytes": 1081
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/api_http_aaceb46d38_live_blocked/run",
+        "status": 403,
+        "expected_status": 403,
+        "latency_ms": 61.407299945130944,
+        "response_bytes": 97
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/task05/run",
+        "status": 409,
+        "expected_status": 409,
+        "latency_ms": 27.876999985892326,
+        "response_bytes": 88
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/plan",
+        "status": 409,
+        "expected_status": 409,
+        "latency_ms": 50.070199999026954,
+        "response_bytes": 113
+      },
+      {
+        "method": "POST",
+        "path": "/api/v1/experiments/plan",
+        "status": 422,
+        "expected_status": 422,
+        "latency_ms": 12.666800001170486,
+        "response_bytes": 75
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=101",
+        "status": 422,
+        "expected_status": 422,
+        "latency_ms": 16.121499997098,
+        "response_bytes": 75
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?disagreement_min=.9&disagreement_max=.1",
+        "status": 422,
+        "expected_status": 422,
+        "latency_ms": 3.8644999731332064,
+        "response_bytes": 83
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets/%2e%2e%2f.env",
+        "status": 404,
+        "expected_status": [
+          404,
+          422
+        ],
+        "latency_ms": 2.52320000436157,
+        "response_bytes": 72
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/artifacts/%2e%2e%2f.env",
+        "status": 404,
+        "expected_status": [
+          404,
+          422
+        ],
+        "latency_ms": 61.57160003203899,
+        "response_bytes": 72
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 17.256699968129396,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/models",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 40.75300000840798,
+        "response_bytes": 960
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets/authored_v1/cases?limit=1",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 22.08919997792691,
+        "response_bytes": 1348
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=100",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 88.96059996914119,
+        "response_bytes": 111919
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 64.27849997999147,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 43.83219999726862,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/system",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 21.621700027026236,
+        "response_bytes": 568
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 20.14379994943738,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.593000011984259,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=10",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 4.427699954248965,
+        "response_bytes": 11720
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.652199997100979,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.503599997609854,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 16.492099966853857,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.3438999778591096,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=10",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 4.439800046384335,
+        "response_bytes": 11720
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 23.642499989364296,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 22.840900055598468,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 21.74719999311492,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 3.5500999656505883,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=10",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 15.19990002270788,
+        "response_bytes": 11720
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.841799985617399,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 31.4545999863185,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 1.8283000099472702,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 1.8222000217065215,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=10",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 4.278599983081222,
+        "response_bytes": 11720
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 18.525200022850186,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.544999963603914,
+        "response_bytes": 76767
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/health",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.1445000311359763,
+        "response_bytes": 212
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/datasets",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 22.623599972575903,
+        "response_bytes": 1263
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/results?limit=10",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 19.245299976319075,
+        "response_bytes": 11720
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/experiments/task05/metrics",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 2.8757999534718692,
+        "response_bytes": 9243
+      },
+      {
+        "method": "GET",
+        "path": "/api/v1/benchmarks/task06",
+        "status": 200,
+        "expected_status": 200,
+        "latency_ms": 5.876000039279461,
+        "response_bytes": 76767
+      }
+    ],
+    "checks_passed": 131,
+    "checks_failed": 0,
+    "verification_note": "Completed existing successful execution checks were reused. Traversal404 is a valid rejection; only remaining read/security/performance checks were added.",
+    "status": "PASS",
+    "actual_local_HTTP": true,
+    "in_process_TestClient": false,
+    "base_url": "http://127.0.0.1:8000",
+    "endpoint_count": 22,
+    "actual_records": {
+      "task04a": 10,
+      "task04b": 198,
+      "task05": 200,
+      "canonical": "task05",
+      "overlap_not_summed": true
+    },
+    "performance": {
+      "kind": "BOUNDED_WARM_READ_ONLY_HTTP",
+      "request_count": 25,
+      "successful_requests": 25,
+      "failed_requests": 0,
+      "median_latency_ms": 5.503599997609854,
+      "p95_latency_ms": 23.642499989364296,
+      "total_response_bytes": 496025,
+      "minimum_response_bytes": 212,
+      "maximum_response_bytes": 76767
+    },
+    "server_memory": {
+      "rss_bytes": 297447424,
+      "process_lifetime_peak_rss_bytes": 299393024
+    },
+    "system_metadata": {
+      "python_version": "3.12.10",
+      "torch_version": "2.10.0+cpu",
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+      "logical_processors": 16,
+      "torch_threads": 10,
+      "cuda_build": null,
+      "cuda_available": false,
+      "gpu_name": null,
+      "configured_embedding_device": "cpu",
+      "transformer_library_imported": false,
+      "model_initialization": "lazy inside explicit authorized execution only",
+      "supported_execution_modes": [
+        "EXPLORATORY_UNREVIEWED",
+        "SCIENTIFIC_VALIDATION"
+      ],
+      "execution_kinds": [
+        "MOCK",
+        "LIVE"
+      ],
+      "live_execution_enabled": false,
+      "memory": {
+        "rss_bytes": 297447424,
+        "process_lifetime_peak_rss_bytes": 299393024
+      }
+    },
+    "additional_LLM_completions": 0,
+    "live_enabled": false,
+    "foreground_disconnect_verified": true,
+    "concurrent_execution_rejected": true,
+    "unknown_outcome_retry_rejected": true,
+    "limitation": "Inference mocked over real localhost HTTP; live dispatch not exercised. Startup RSS overhead not inferred from current working set.",
+    "final_runtime": {
+      "binding": "127.0.0.1:8000",
+      "state": "normal default state; verification experiments remain isolated",
+      "live_disabled": true,
+      "operator_configured": true,
+      "transformer_imported_at_startup": false,
+      "checks": [
+        {
+          "path": "/api/v1/health",
+          "status": 200,
+          "expected_status": 200,
+          "latency_ms": 374.7567000100389,
+          "response_bytes": 212
+        },
+        {
+          "path": "/openapi.json",
+          "status": 200,
+          "expected_status": 200,
+          "latency_ms": 73.8990000099875,
+          "response_bytes": 40155
+        },
+        {
+          "path": "/api/v1/models",
+          "status": 200,
+          "expected_status": 200,
+          "latency_ms": 24.660700000822544,
+          "response_bytes": 960
+        },
+        {
+          "path": "/api/v1/experiments",
+          "status": 200,
+          "expected_status": 200,
+          "latency_ms": 93.79660000558943,
+          "response_bytes": 2155
+        },
+        {
+          "path": "/api/v1/experiments",
+          "status": 422,
+          "expected_status": 422,
+          "latency_ms": 20.179999992251396,
+          "response_bytes": 75
+        },
+        {
+          "path": "/api/v1/experiments",
+          "status": 401,
+          "expected_status": 401,
+          "latency_ms": 14.219400007277727,
+          "response_bytes": 90
+        }
+      ],
+      "all_passed": true
+    }
+  },
+  "in_process_targeted_tests": {
+    "backend_targeted_passed": 43,
+    "additional_credential_targeted_passed": 1,
+    "new_backend_cases_total": 44,
+    "final_XML": "docs/task07/regression_final.xml"
+  },
+  "final_CPU_regression": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "1",
+    "tests": "339",
+    "time": "49.353",
+    "timestamp": "2026-11-29T16:41:35.729815+05:30",
+    "hostname": "Keyur-Pandya"
+  },
+  "preserved_CPU_baseline_cases": 295,
+  "passed": 338,
+  "skipped": 1,
+  "GPU_tests_rerun": false,
+  "GPU_tests_note": "No GPU-specific numerical, device kernel or precision implementation changed; accepted TASK06 GPU evidence preserved.",
+  "additional_LLM_completion_calls": 0,
+  "Torch_or_model_downloads": 0,
+  "Torch_Pydantic_replaced": false,
+  "preservation": {
+    "historical_run_files_unchanged": 1056,
+    "Scripts_api_py_sha256": "a2fa2468fde72f74f3d0528b8f19a2dfe75adc9bb2774da75e1b31ad494e9158",
+    "provider_integration_matches_accepted_TASK06": true,
+    "TASK06_figures_benchmark_and_embedding_math_unchanged": true
+  },
+  "memory": {
+    "backend_import": {
+      "scope": "Fresh-process backend import only; not total Uvicorn server overhead",
+      "import_seconds": 3.0904487000079826,
+      "before": {
+        "rss_bytes": 22847488,
+        "process_lifetime_peak_rss_bytes": 22847488
+      },
+      "after": {
+        "rss_bytes": 47136768,
+        "process_lifetime_peak_rss_bytes": 48431104
+      },
+      "torch_imported": false,
+      "transformer_library_imported": false,
+      "RSS_delta_bytes": 24289280
+    },
+    "warm_verification_server_RSS": {
+      "rss_bytes": 297447424,
+      "process_lifetime_peak_rss_bytes": 299393024
+    },
+    "scope": "Fresh-process import delta is measured separately; no unmeasured whole-server memory-overhead claim."
+  },
+  "foreground_contract": {
+    "request_owned_worker": true,
+    "background_tasks_or_detached_inference": false,
+    "single_writer_thread_and_OS_byte_lock": true,
+    "stop_before_next_dispatch": true,
+    "inflight_outcome_waited_and_preserved": true,
+    "unknown_outcomes_no_automatic_retry": true,
+    "idempotent_completed_run": true,
+    "incompatible_resume_rejected": true
+  },
+  "security": {
+    "localhost_only": true,
+    "CORS_allowlist_no_wildcard_credentials": true,
+    "private_bearer_operator_required_for_writes": true,
+    "body_limit_bytes": 65536,
+    "page_limit": 100,
+    "max_cases": 50,
+    "attempt_cap": 600,
+    "no_request_selected_paths_or_commands": true,
+    "safe_artifact_allowlist_and_traversal_checks": true,
+    "historical_mutations_rejected": true,
+    "sanitized_errors_and_logs": true,
+    "credential_values_not_exposed": true
+  },
+  "limitations": [
+    "Live dispatch deliberately not exercised; exact approved server-side profile and all existing preflight gates required even after server live switch.",
+    "Local operator bearer token and file storage are development controls; database, production auth and public deployment deferred.",
+    "Timeout/disconnect is cooperative: a current dispatched call or CPU stage may finish while its tracked request and writer lock remain owned.",
+    "Scientific references remain unreviewed; semantic cosine is not measured correctness; descriptive disagreement is not confirmed judge failure.",
+    "The local HTTP measurements are bounded warm reads, not inference throughput or a stress test."
+  ],
+  "remaining_blockers": [],
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK07_REVIEW.zip"
+}

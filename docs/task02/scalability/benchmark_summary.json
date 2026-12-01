@@ -1,0 +1,101 @@
+{
+  "timestamp_utc": "2026-11-28T06:35:39.400323+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 16,
+  "physical_cpus": 10,
+  "ram_bytes": 16790884352,
+  "results": [
+    {
+      "records": 100,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.01767719999770634,
+        "validation": 0.03718990000197664,
+        "statistical_calculation": 7.433156199986115,
+        "plot_generation": 13.08741320000263,
+        "total_analysis_before_publication": 21.248627099994337,
+        "total_wall_clock_analysis": 21.298467799992068
+      },
+      "peak_process_memory_bytes": 356392960,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2311264,
+      "input_bytes": 215504,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 1000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.06805319999693893,
+        "validation": 0.12884049999411218,
+        "statistical_calculation": 2.8858520000067074,
+        "plot_generation": 5.457791900000302,
+        "total_analysis_before_publication": 8.729056500014849,
+        "total_wall_clock_analysis": 8.74953679999453
+      },
+      "peak_process_memory_bytes": 348381184,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2711653,
+      "input_bytes": 2157700,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 10000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.3845046999922488,
+        "validation": 0.9015235000115354,
+        "statistical_calculation": 3.8311120999860577,
+        "plot_generation": 6.478362599998945,
+        "total_analysis_before_publication": 11.789511100010714,
+        "total_wall_clock_analysis": 11.845186800026568
+      },
+      "peak_process_memory_bytes": 424030208,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2382478,
+      "input_bytes": 21577000,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 50000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 2.1412630999984685,
+        "validation": 4.435944600001676,
+        "statistical_calculation": 15.995170600013807,
+        "plot_generation": 8.440473499998916,
+        "total_analysis_before_publication": 31.343125799990958,
+        "total_wall_clock_analysis": 31.574624000000767
+      },
+      "peak_process_memory_bytes": 825143296,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2386474,
+      "input_bytes": 107885000,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    }
+  ],
+  "fixture_location": "B:\\MLSE\\JudgeBreakPoint\\.local-tmp\\task02-synthetic-benchmark-063cbe40f5d146e2982a26829baee93c",
+  "fixture_generation_excluded_from_analysis_timings": true
+}

@@ -1,0 +1,17 @@
+{
+  "version": "difficulty-v1",
+  "status": "PROPOSED_UNCALIBRATED_ORDERING",
+  "unit": "narrative_question_pair",
+  "levels": {
+    "1": "Direct comprehension",
+    "2": "Single-step inference",
+    "3": "Multi-step reasoning",
+    "4": "Complex trade-off reasoning",
+    "5": "Ambiguity and uncertainty"
+  },
+  "limitations": [
+    "Length is not difficulty.",
+    "Ambiguity is not necessarily harder than complex inference.",
+    "Validate ordering and question-level labels through independent review before ordinal breakpoint analysis."
+  ]
+}

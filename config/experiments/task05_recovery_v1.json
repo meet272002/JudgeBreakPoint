@@ -1,0 +1,32 @@
+{
+  "candidate_aliases": [
+    "gpt_oss_20b",
+    "qwen_3_8_27b"
+  ],
+  "judge_profiles": [
+    "gpt_oss_baseline_bounded",
+    "qwen_independent_proposed"
+  ],
+  "embedding_model": "sentence-transformers/all-mpnet-base-v2",
+  "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "embedding_cache": ".cache/huggingface/hub",
+  "timeout_seconds": 60,
+  "protocol": "TASK05_MISSING_F03_B_RECOVERY_V1",
+  "source_run": "experiment_runs/task04b_expanded_v1",
+  "output_dir": "experiment_runs/task05_recovery_v1",
+  "authorization": "docs/task05/RECOVERY_AUTHORIZATION.json",
+  "account_evidence": ".local-tmp/task05/account.json",
+  "case_id": "AUTHORED_V1_F03_B",
+  "new_attempt_limit": 6,
+  "additional_per_job_limit": 2,
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "source_sha256": {
+    "selected_cases.jsonl": "68d6c10420943e6a98fe6b312f66bb70a9a6d249ec748af27141245339ec3550",
+    "candidate.jsonl": "43363455d3a39a182bec4f8b3c0b5c6253832781475506688b20db4f9e134fc4",
+    "gpt_oss_baseline_bounded.judge.jsonl": "5bdf59101e9493fce2decbb728dbfddfdb2764e628d168b0d073ee146e622377",
+    "qwen_independent_proposed.judge.jsonl": "7fb16b733113ccc74d08ca1148ec1fa3695418178f8fd2b0ee4411ba3fcbecbb",
+    "similarity.jsonl": "fd8aabdc62dd49d99d7b2ef2903a050a833ca32cac4132e3564331c892510998",
+    "provider_attempts.jsonl": "cfd4e4cb78324016e4d4e439f56fcb82937706636f799bcded8ef822be467c4c"
+  },
+  "runtime_contract_sha256": "ad0049230b3612e3fa3d4944dc27d3a26ed8d3f91fbd30838d6e6362bdb9802d"
+}

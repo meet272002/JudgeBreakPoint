@@ -1,0 +1,29 @@
+{
+  "typecheck": "PASS",
+  "tests": {
+    "passed": 15,
+    "failed": 0,
+    "prior_14_preserved": true
+  },
+  "production_build": "PASS",
+  "build_tool": "Vite 7.3.8",
+  "build_seconds": 11.84,
+  "warning": "Existing large JavaScript chunk warning; build succeeded. Sandbox process-spawn restrictions required normal-access retry; not application test failures.",
+  "build_files": [
+    {
+      "path": "assets/index-Dxm5eRxF.css",
+      "bytes": 19360,
+      "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+    },
+    {
+      "path": "assets/index-DzmEMjn6.js",
+      "bytes": 773179,
+      "sha256": "162eaba94ce7e04b86d6c6787563d0beab6076c5bfdcb01278d07a69d647dddd"
+    },
+    {
+      "path": "index.html",
+      "bytes": 575,
+      "sha256": "76e8e56e01751022fb6dbeab104f0fd91b21392132f4c47ed15d1fd684bf135a"
+    }
+  ]
+}

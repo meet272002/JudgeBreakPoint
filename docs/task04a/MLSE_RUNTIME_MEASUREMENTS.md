@@ -1,0 +1,7 @@
+# Runtime measurements
+
+No TASK04A live experiment ran. Experiment/stage wall-clock times, provider latency/tokens/finish reasons, provider retry/rate-limit/timeout counts, API failure rate, completed-request throughput, live embedding loading/encoding time, merge/analysis duration, run memory and actual experiment cost are **unavailable**, not zero-valued measurements. Provider attempts actually made: 0. No throughput was derived from summed request latencies and no cost was calculated from assumed tokens or free-tier pricing.
+
+Local readiness only: existing pinned weight hash checked successfully for revision e8c3b32edf5434bc2275fc9bab85f82640a19130; no repeat download or encoding test. Saved prior owner-approved CPU evidence remains in docs/task03b/environment_readiness.json: 768 dimensions, load 1.335s, encode 0.193s, cosine 0.899380386, peak 873.55 MiB. These are historical two-text readiness measurements, not TASK04A candidate comparison results.
+
+Offline regression: 224 passing tests in pytest's 224 passed in 45.26s; JUnit duration 45.259s. Isolated pip check: No broken requirements found.. No environment/dependency changes or CUDA operations. Actual future run measurements must come from measured foreground stage windows, per-request telemetry and the durable dispatch ledger; approximate amortized embedding times cannot be presented as exact per-item inference latency. CPU is accepted; GPU/Linux/Sheshnag remain unverified and were not deployed.

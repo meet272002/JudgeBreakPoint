@@ -1,0 +1,10 @@
+# Export these values in the authorized allocation. No credentials belong here.
+JBP_ENABLE_LIVE=0
+JBP_EMBEDDING_DEVICE=cpu
+JBP_PORT=8000
+# JBP_PYTHON=/absolute/path/to/the/chosen/venv/bin/python
+# JBP_STATE_DIR=<persistent-checkout>/.local-tmp/backend
+# HF_HUB_CACHE=<persistent-checkout>/.cache/huggingface/hub
+# JBP_OPERATOR_TOKEN_FILE=<private-operator-token-file>
+HF_HUB_OFFLINE=1
+TRANSFORMERS_OFFLINE=1

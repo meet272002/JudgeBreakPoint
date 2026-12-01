@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "method": "Reused successful final targeted integration fixture; deterministic MockTransport and synthetic CPU encoder",
+  "experiment_id": "sheshnag_31528c2730950cf0",
+  "counts": {
+    "candidates": 3,
+    "judges": 3,
+    "merged_records": 3,
+    "provider_completions": 6,
+    "reference_generations": 0,
+    "semantic_comparisons": 3
+  },
+  "batches": 2,
+  "each_request_successfully_reconciled": true,
+  "completed_resume_additional_mock_POSTs": 0,
+  "actual_institution_calls": 0,
+  "groq_completions": 0,
+  "actual_transformer_inference": 0,
+  "synthetic": true,
+  "source_fixture": "targeted-final/test_registered_run_appears_in0",
+  "backend_state": ".local-tmp/task10b/browser",
+  "current_backend_database_copied_read_only": true,
+  "production_database_modified": false,
+  "remote_verification": "DEFERRED_CAMPUS_ACCESS_REQUIRED"
+}

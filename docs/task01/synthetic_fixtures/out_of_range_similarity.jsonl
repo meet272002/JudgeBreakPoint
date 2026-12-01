@@ -1,0 +1,1 @@
+{"case_id": "SYNTHETIC_CASE", "candidate_model": "SYNTHETIC_MODEL", "candidate_response_sha256": "3255481a015aca7cedb48e5644109881eb0d2d2cbd7c9bb92c65da1f709ca480", "reference_answer_sha256": "6acfdee1fe237de070900cbf9c650f610e66f0cbae64594a0580fcea798ccf93", "status": "success", "cosine_similarity": 2}

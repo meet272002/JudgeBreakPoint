@@ -1,0 +1,23 @@
+{
+  "GPU_environment": {
+    "torch": "2.10.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "compute_capability": [
+      8,
+      9
+    ],
+    "free_total_bytes_at_probe": [
+      5312086016,
+      6438780928
+    ],
+    "actual_cuda_tensor_sum": 8.0
+  },
+  "CPU_environment": {
+    "torch": "2.10.0+cpu",
+    "cuda_available": false
+  },
+  "GPU_pip_check": "No broken requirements found.",
+  "verification": "Observed command output; no model/provider inference; no CPU packages removed by isolated installer"
+}

@@ -1,0 +1,9 @@
+# Findings and limitations
+
+No actual LLM evaluation findings are available. There are no TASK04A candidate answers, judge scores, real comparison cosines, disagreement statistics, high-gap cases, error correlations or real research plots. Existing software mocks and the historical two-text encoder readiness check are not substitutes.
+
+The selected five AI-assisted authored drafts support a focused reviewable smoke instrument with diverse stated reasoning requirements. This is a preparation judgment; reference grounding, difficulty and external-processing safety still require genuine human review. No reviewer decision or H score has been assigned by the agent. The other 45 drafts remain unreviewed. Candidate-answer correctness review is a later independent stage and cannot be inferred from reference review.
+
+After actual execution, preserve raw C/J and derived S=(C+1)/2, D=|J-S| and d=J-S. Disagreement alone cannot identify judge failure. H-linked judge/semantic absolute errors and false acceptance/rejection remain unavailable without independently supplied candidate-answer reviews and documented thresholds. Five cases cannot establish a universal reliability breakpoint or broad domain conclusions. Nominal reasoning categories must not become an artificial ordered difficulty curve. Family dependence, purposeful case selection and exposure of previously held-out cases must be recorded in later study design.
+
+No real threshold/difficulty-breakpoint figure is eligible now. No actual TASK04A plots were generated. Future real scatter/disagreement/rubric/latency/coverage/sensitivity figures must label the authored provenance and exact sample size and remain separate from synthetic demos. Reddit governance is unchanged. No full pilot, controlled-response study, large-scale inference, CUDA installation or Sheshnag deployment occurred.

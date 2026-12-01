@@ -1,0 +1,50 @@
+{
+  "typecheck": {
+    "exit_code": 0,
+    "seconds": 14.408429500006605,
+    "log": "frontend_typecheck.txt"
+  },
+  "tests": {
+    "exit_code": 0,
+    "seconds": 5.259098900016397,
+    "log": "frontend_tests.txt"
+  },
+  "production_build": {
+    "exit_code": 0,
+    "seconds": 66.50317540002288,
+    "log": "frontend_production_build.txt"
+  },
+  "test_cases": 12,
+  "frontend_source_sha256": {
+    "frontend/src/api.test.ts": "192c48923a94f454f0388c13046f17de1b9cbaed09d299b0885f27d1b5f26745",
+    "frontend/src/api.ts": "5366b9734431175b0670f2ca12e0de0216afd06b02cdd859523b6be058c32c80",
+    "frontend/src/App.tsx": "1fa517d26d10be1c146a091c0a717d38bff67200b9aad3a7e697a91bc8b16a10",
+    "frontend/src/hooks.ts": "bc8003201b820b5b183c6c69573a80d01bd8ea617b051ff02d69115d0b078fca",
+    "frontend/src/main.tsx": "58c6c2ad2b723eac471ee2c7c9bf3ee752b0ef90068b5abf4054d5c991eeda9e",
+    "frontend/src/math.test.ts": "81edda73adba3f18c472d0befe91b7e8687894fbdadb71f18bfe1ab7ea8acd5c",
+    "frontend/src/math.ts": "90f2cec14130970ca9188a9bcef97eb4438b4c9640678d7e871b8e516368f577",
+    "frontend/src/research.tsx": "e51ec27428ee7ed99fd5fd47b288474060a7b958da9da1f936cdf76b9ceae5d0",
+    "frontend/src/style.css": "9faedc65f4f5d2ecef83f0b8e6f6a09164a286b43c0ef8bfed7a594c568ed2ff",
+    "frontend/src/ui.tsx": "e16537577a4d81b37eaec91cb86139685bfe90157f5c82d50cf0f5aeafaec90d",
+    "frontend/src/workspace.tsx": "9f033f7d9335ac1c7819e40966b494963d128a5bac94b3f8ada1ecf1e163e975"
+  },
+  "lockfile_sha256": "4174f38226055f4939883440e479afc029d98cfe65e46356ae4775e5f9a83792",
+  "build_files": [
+    {
+      "path": "index.html",
+      "bytes": 575,
+      "sha256": "44e29f5b76cbd4c477073cc0f9a52f7f4109acf2a9edbdc508b2be3b33075735"
+    },
+    {
+      "path": "assets/index-Dxm5eRxF.css",
+      "bytes": 19360,
+      "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+    },
+    {
+      "path": "assets/index-Ow4tQ4Fh.js",
+      "bytes": 772005,
+      "sha256": "1d33b5350911486e805360d7a1326931c28c7f5e541de0605f5ca5aeace5e62c"
+    }
+  ],
+  "status": "PASS"
+}

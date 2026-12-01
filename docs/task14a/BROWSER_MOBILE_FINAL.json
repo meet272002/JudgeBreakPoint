@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "synthetic": false,
+  "actual_institution_calls": 0,
+  "hosted_completions": 0,
+  "pages": [],
+  "checks": [
+    {
+      "name": "Scientific status cards stack at 390px",
+      "passed": true
+    },
+    {
+      "name": "Scientific value labels fit without word fragmentation",
+      "passed": true
+    },
+    {
+      "name": "No viewport overflow at 390px",
+      "passed": true
+    },
+    {
+      "name": "No browser exceptions or console errors",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "exceptions": []
+}

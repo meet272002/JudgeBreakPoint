@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "scope": "Actual local Windows portable HTTP process; not WSL web runtime or Sheshnag",
+  "port": 8010,
+  "checks": [
+    {
+      "name": "HTTP /api/v1/health",
+      "passed": true
+    },
+    {
+      "name": "Live disabled and no model initialization",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/status",
+      "passed": true
+    },
+    {
+      "name": "Durable successful MOCK jobs",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/resume",
+      "passed": true
+    },
+    {
+      "name": "Resume reuses successes and budgets",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/logs?limit=20",
+      "passed": true
+    },
+    {
+      "name": "Sanitized foreground logs",
+      "passed": true
+    }
+  ],
+  "passed": 9,
+  "HTTP_requests": [
+    {
+      "path": "/api/v1/health",
+      "status": 200,
+      "bytes": 212,
+      "ms": 232.766899978742
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10",
+      "status": 200,
+      "bytes": 860,
+      "ms": 41.524100000970066
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/status",
+      "status": 200,
+      "bytes": 700,
+      "ms": 43.413400009740144
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/resume",
+      "status": 200,
+      "bytes": 725,
+      "ms": 246.72489997465163
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/logs?limit=20",
+      "status": 200,
+      "bytes": 397,
+      "ms": 14.403700013644993
+    }
+  ],
+  "mock": {
+    "experiment_id": "api_portable_task10",
+    "lifecycle": "COMPLETED",
+    "attempts": 2,
+    "completed_jobs": 3,
+    "already_completed_resume": true
+  },
+  "resume_after_restart": true,
+  "hosted_calls": 0
+}

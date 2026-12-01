@@ -1,0 +1,7 @@
+{"line": 3, "reason": "REMOVED_CONTENT"}
+{"line": 4, "reason": "BELOW_MIN_LENGTH"}
+{"line": 5, "reason": "EMPTY_CONTENT"}
+{"flags": ["credential"], "line": 7, "reason": "PRIVACY_EXCLUSION"}
+{"line": 8, "reason": "EXACT_DUPLICATE"}
+{"line": 9, "reason": "NORMALIZED_DUPLICATE"}
+{"line": 100, "reason": "REMOVED_CONTENT"}

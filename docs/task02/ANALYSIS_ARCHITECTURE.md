@@ -1,0 +1,16 @@
+# Analysis architecture
+
+Completed evidence snapshot: 2026-11-28T12:17:54.901787+05:30 (Asia/Calcutta). Baseline commit `21b3a3b316eff34da4c7daf96bd0ab46b8013c92`; working tree contains uncommitted prior remediation.
+
+TASK02 only. All shown model-score distributions, crossings and fixture token/latency values are synthetic controls, not experimental LLM findings. Local analysis timings/memory are actual measurements. No API completions, dataset/model-weight downloads, CUDA retries, deployment, push or TASK03 work occurred.
+
+
+`Scripts/analyze_results.py` is the explicit foreground CLI. It does not join the automatic external-inference pipeline; running analysis never fetches missing inputs. `analysis/validation.py` validates actual v2 merge fields and identities; `statistics.py` implements numeric summaries and clustered uncertainty; `grouping.py` partitions configurations and matches candidate cases; `agreement.py` ranks anomalies and evaluates thresholds; `breakpoint.py` gates ordered-condition crossings; `performance.py` verifies optional upstream evidence and measured operations; `visualization.py` renders eligible Agg figures; `reporting.py` publishes recoverable per-analysis directories and privacy-safe reports.
+
+Flow: resolve/preflight paths → hash inputs/code → parse strict JSONL → validate arithmetic/identity/duplicates/provenance → check reconciliation → bind optional upstream payloads → select configurations → stratified statistics/matched comparisons/sensitivity/eligibility → operational summaries → tables/anomalies/plots/report → safe publication. Existing common validators, identity hashing and v2 result contracts are reused. Original pipeline stages, research prompts and formulas were not changed.
+
+The current merge contract removes evaluator request payloads. Per-request hashes differ across cases and therefore are not configuration IDs. Analysis derives configuration hashes from recorded model/prompt/generation/revision settings, strengthening them from optional validated upstream payloads. Without upstream artifacts it explicitly labels incomplete provenance and cannot independently authenticate complete request payloads or unknown provider revisions. Unknown experiment IDs remain UNKNOWN and cannot establish experiment-level completeness.
+
+Run-specific outputs contain manifest, validation/coverage/summary/correlation/breakpoint/performance JSON, threshold CSV, group/matched CSVs, anomaly/review files, PNG/SVG and Markdown. Unavailable metadata groups/figures are enumerated. Input SHA-256, actual uncommitted source hashes, parameters, seed, versions and code commit are retained. Reproducing source solely from the unchanged Git commit is insufficient; review the working-tree archive and manifest source hashes.
+
+Publication uses sibling staging. Existing runs require --overwrite --allow-replace and a recognized analysis manifest. Prior snapshots are retained; failure during replacement restores the original. This is a recoverable single-writer policy with a brief rename gap, not a multi-writer transaction. Protected source/audit directories and destinations containing input files are rejected. Diagnostic staging may remain after failure; no user directory is recursively deleted.

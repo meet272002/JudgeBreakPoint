@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "actual_abrupt_exit_code": 23,
+  "resume_exit_code": 0,
+  "successful_jobs_preserved": 1,
+  "unknown_jobs_not_retried": 1,
+  "dependent_jobs_blocked": 1,
+  "total_attempts": 2,
+  "duplicate_successes": 0,
+  "synthetic_projection_rebuild_exact_records": 200,
+  "scope": "Abrupt subprocess interruption with unknown dispatch; successful result reused, unknown retained without fabricated success.",
+  "hosted_calls": 0
+}

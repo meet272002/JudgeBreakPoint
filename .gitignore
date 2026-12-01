@@ -15,6 +15,7 @@ __pycache__/
 
 # Virtual environments
 .venv/
+.venv-*/
 venv/
 env/
 ENV/
@@ -87,3 +88,25 @@ htmlcov/
 *.tmp
 *.temp
 *.bak
+
+# Local installer/test scratch and package cache (never submission artifacts)
+.local-tmp/
+.pip-cache/
+.venv-gpu/
+
+# Per-run real analysis may contain research evidence; selected synthetic demos
+# remain explicitly stored under docs/task02/ for review.
+analysis_output/
+
+# TASK03 local source, redacted narratives and private reviews
+data/pilots/
+.task03-tests*/
+.task03-benchmark*/
+.task03b-tests*/
+.task04a-tests*/
+experiment_runs/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+frontend/node_modules/
+frontend/dist/

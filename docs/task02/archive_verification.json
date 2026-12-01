@@ -1,0 +1,1519 @@
+{
+  "timestamp_utc": "2026-11-28T06:48:12.320057+00:00",
+  "archive_path": "B:\\MLSE\\JudgeBreakPoint_TASK02_REVIEW.zip",
+  "archive_bytes": 4088501,
+  "archive_mib": 3.8990983963012695,
+  "included_file_count": 301,
+  "sha256": "c5b25ab87b2bed89af8893bd7bb85ff959ace16a73a3c7de68b25321b6f086b2",
+  "opens_successfully": true,
+  "zip_crc_test": "PASS",
+  "credential_pattern_scan": "PASS \u2014 no matches in selected text files",
+  "private_data_policy": "No data/production results selected; fixture data and demos are explicitly synthetic; prior logs were redacted.",
+  "included_names": [
+    ".env.example",
+    ".gitignore",
+    "docs/task01/audit_checks.py",
+    "docs/task01/audit_evidence.json",
+    "docs/task01/build_reports.py",
+    "docs/task01/COMMAND_EXECUTION_LOG.md",
+    "docs/task01/DATA_SCHEMA_AUDIT.md",
+    "docs/task01/ENVIRONMENT_REPORT.md",
+    "docs/task01/final_verification.json",
+    "docs/task01/installed_packages.json",
+    "docs/task01/MLSE_ALIGNMENT.md",
+    "docs/task01/PIPELINE_VERIFICATION.md",
+    "docs/task01/PROJECT_STATUS.json",
+    "docs/task01/REPOSITORY_AUDIT.md",
+    "docs/task01/RESEARCH_METHODOLOGY_AUDIT.md",
+    "docs/task01/RISK_REGISTER.csv",
+    "docs/task01/synthetic_fixtures/candidate_cache.jsonl",
+    "docs/task01/synthetic_fixtures/candidate_failure_output.jsonl",
+    "docs/task01/synthetic_fixtures/changed_hash_judge.jsonl",
+    "docs/task01/synthetic_fixtures/changed_hash_merged.jsonl",
+    "docs/task01/synthetic_fixtures/changed_hash_similarity.jsonl",
+    "docs/task01/synthetic_fixtures/duplicate_cases.jsonl",
+    "docs/task01/synthetic_fixtures/duplicate_judge.jsonl",
+    "docs/task01/synthetic_fixtures/duplicate_merged.jsonl",
+    "docs/task01/synthetic_fixtures/duplicate_similarity.jsonl",
+    "docs/task01/synthetic_fixtures/nonfinite_judge.jsonl",
+    "docs/task01/synthetic_fixtures/nonfinite_merged.jsonl",
+    "docs/task01/synthetic_fixtures/nonfinite_similarity.jsonl",
+    "docs/task01/synthetic_fixtures/out_of_range_judge.jsonl",
+    "docs/task01/synthetic_fixtures/out_of_range_merged.jsonl",
+    "docs/task01/synthetic_fixtures/out_of_range_similarity.jsonl",
+    "docs/task01/synthetic_fixtures/qa_existing_output.jsonl",
+    "docs/task01/synthetic_fixtures/qa_input.jsonl",
+    "docs/task01/synthetic_fixtures/valid_judge.jsonl",
+    "docs/task01/synthetic_fixtures/valid_merged.jsonl",
+    "docs/task01/synthetic_fixtures/valid_similarity.jsonl",
+    "docs/task01/TASK01_COMPLETION_REPORT.md",
+    "docs/task01b/build_reports.py",
+    "docs/task01b/COMMAND_EXECUTION_LOG.md",
+    "docs/task01b/commands.jsonl",
+    "docs/task01b/DATA_VALIDATION_CONTRACT.md",
+    "docs/task01b/dependency_installation.json",
+    "docs/task01b/DEPENDENCY_VERIFICATION.md",
+    "docs/task01b/ENVIRONMENT_SETUP_REPORT.md",
+    "docs/task01b/EXPERIMENT_IDENTITY_SPECIFICATION.md",
+    "docs/task01b/final_verification.json",
+    "docs/task01b/final_verification.py",
+    "docs/task01b/HANDOVER_RECONCILIATION.md",
+    "docs/task01b/initial_state.json",
+    "docs/task01b/interim_tests.xml",
+    "docs/task01b/MERGE_VALIDATION_REPORT.md",
+    "docs/task01b/original_prompt_configuration.json",
+    "docs/task01b/OUTPUT_AND_RECOVERY_POLICY.md",
+    "docs/task01b/PROJECT_STATUS.json",
+    "docs/task01b/record_command.py",
+    "docs/task01b/REGRESSION_TEST_REPORT.md",
+    "docs/task01b/regression_tests.xml",
+    "docs/task01b/RISK_REGISTER_UPDATE.csv",
+    "docs/task01b/runtime_verification.json",
+    "docs/task01b/TASK01B_COMPLETION_REPORT.md",
+    "docs/task01b/verify_runtime.py",
+    "docs/task02/ANALYSIS_ARCHITECTURE.md",
+    "docs/task02/ANALYSIS_DATA_CONTRACT.md",
+    "docs/task02/analysis_dependency_installation.json",
+    "docs/task02/ANALYSIS_SCALABILITY_BENCHMARK.md",
+    "docs/task02/benchmark_analysis.py",
+    "docs/task02/BREAKPOINT_METHODOLOGY.md",
+    "docs/task02/build_reports.py",
+    "docs/task02/COMMAND_EXECUTION_LOG.md",
+    "docs/task02/commands.jsonl",
+    "docs/task02/final_verification.json",
+    "docs/task02/initial_state.json",
+    "docs/task02/interim_tests.xml",
+    "docs/task02/ordered_synthetic_demo/ANALYSIS_REPORT.md",
+    "docs/task02/ordered_synthetic_demo/anomalies/high_disagreement.jsonl",
+    "docs/task02/ordered_synthetic_demo/anomalies/human_review_template.csv",
+    "docs/task02/ordered_synthetic_demo/breakpoint_summary.json",
+    "docs/task02/ordered_synthetic_demo/correlation_summary.json",
+    "docs/task02/ordered_synthetic_demo/coverage_summary.json",
+    "docs/task02/ordered_synthetic_demo/figures/figure_manifest.json",
+    "docs/task02/ordered_synthetic_demo/figures/png/01_judge_raw.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/02_judge_normalized.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/03_absolute_histogram.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/04_disagreement_ecdf.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/05_signed_distribution.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/06_candidate_comparison.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/08_domain.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/09_subreddit.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/10_threshold_sensitivity.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/11_candidate_high_gap.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/12_rubric.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/13_correlation_matrix.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/14_latency.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/15_latency_disagreement.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/16_failure_coverage.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/17_ordered_condition.png",
+    "docs/task02/ordered_synthetic_demo/figures/png/18_matched_candidates.png",
+    "docs/task02/ordered_synthetic_demo/figures/svg/01_judge_raw.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/02_judge_normalized.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/03_absolute_histogram.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/04_disagreement_ecdf.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/05_signed_distribution.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/06_candidate_comparison.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/08_domain.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/09_subreddit.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/10_threshold_sensitivity.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/11_candidate_high_gap.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/12_rubric.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/13_correlation_matrix.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/14_latency.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/15_latency_disagreement.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/16_failure_coverage.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/17_ordered_condition.svg",
+    "docs/task02/ordered_synthetic_demo/figures/svg/18_matched_candidates.svg",
+    "docs/task02/ordered_synthetic_demo/manifest.json",
+    "docs/task02/ordered_synthetic_demo/performance_summary.json",
+    "docs/task02/ordered_synthetic_demo/summary.json",
+    "docs/task02/ordered_synthetic_demo/tables/candidate_configuration_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/candidate_model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/difficulty_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/domain_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/embedding_model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/evaluator_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/judge_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/judge_configuration_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/judge_model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/matched_model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/performance_summary.csv",
+    "docs/task02/ordered_synthetic_demo/tables/reasoning_type_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/reference_model_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/response_length_category_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/same_family_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/same_model_as_candidate_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/same_model_as_reference_generator_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/tables/subreddit_comparison.csv",
+    "docs/task02/ordered_synthetic_demo/threshold_sensitivity.csv",
+    "docs/task02/ordered_synthetic_demo/validation_summary.json",
+    "docs/task02/PERFORMANCE_ANALYSIS_CONTRACT.md",
+    "docs/task02/prepare_review_archive.py",
+    "docs/task02/PROJECT_STATUS.json",
+    "docs/task02/real_input_unavailable/ANALYSIS_REPORT.md",
+    "docs/task02/real_input_unavailable/manifest.json",
+    "docs/task02/real_input_unavailable/validation_summary.json",
+    "docs/task02/record_command.py",
+    "docs/task02/REGRESSION_TEST_REPORT.md",
+    "docs/task02/regression_tests.xml",
+    "docs/task02/REVIEW_ARCHIVE_MANIFEST.md",
+    "docs/task02/RISK_REGISTER_UPDATE.csv",
+    "docs/task02/scalability/benchmark_100.json",
+    "docs/task02/scalability/benchmark_1000.json",
+    "docs/task02/scalability/benchmark_10000.json",
+    "docs/task02/scalability/benchmark_50000.json",
+    "docs/task02/scalability/benchmark_summary.json",
+    "docs/task02/scalability/final/benchmark_100.json",
+    "docs/task02/scalability/final/benchmark_1000.json",
+    "docs/task02/scalability/final/benchmark_10000.json",
+    "docs/task02/scalability/final/benchmark_50000.json",
+    "docs/task02/scalability/final/benchmark_summary.json",
+    "docs/task02/scalability/verified/benchmark_100.json",
+    "docs/task02/scalability/verified/benchmark_1000.json",
+    "docs/task02/scalability/verified/benchmark_10000.json",
+    "docs/task02/scalability/verified/benchmark_50000.json",
+    "docs/task02/scalability/verified/benchmark_summary.json",
+    "docs/task02/STATISTICAL_METHODOLOGY.md",
+    "docs/task02/synthetic_demo/ANALYSIS_REPORT.md",
+    "docs/task02/synthetic_demo/anomalies/high_disagreement.jsonl",
+    "docs/task02/synthetic_demo/anomalies/human_review_template.csv",
+    "docs/task02/synthetic_demo/breakpoint_summary.json",
+    "docs/task02/synthetic_demo/correlation_summary.json",
+    "docs/task02/synthetic_demo/coverage_summary.json",
+    "docs/task02/synthetic_demo/figures/figure_manifest.json",
+    "docs/task02/synthetic_demo/figures/png/01_judge_raw.png",
+    "docs/task02/synthetic_demo/figures/png/02_judge_normalized.png",
+    "docs/task02/synthetic_demo/figures/png/03_absolute_histogram.png",
+    "docs/task02/synthetic_demo/figures/png/04_disagreement_ecdf.png",
+    "docs/task02/synthetic_demo/figures/png/05_signed_distribution.png",
+    "docs/task02/synthetic_demo/figures/png/06_candidate_comparison.png",
+    "docs/task02/synthetic_demo/figures/png/07_judge_configuration.png",
+    "docs/task02/synthetic_demo/figures/png/08_domain.png",
+    "docs/task02/synthetic_demo/figures/png/09_subreddit.png",
+    "docs/task02/synthetic_demo/figures/png/10_threshold_sensitivity.png",
+    "docs/task02/synthetic_demo/figures/png/11_candidate_high_gap.png",
+    "docs/task02/synthetic_demo/figures/png/12_rubric.png",
+    "docs/task02/synthetic_demo/figures/png/13_correlation_matrix.png",
+    "docs/task02/synthetic_demo/figures/png/14_latency.png",
+    "docs/task02/synthetic_demo/figures/png/15_latency_disagreement.png",
+    "docs/task02/synthetic_demo/figures/png/16_failure_coverage.png",
+    "docs/task02/synthetic_demo/figures/png/18_matched_candidates.png",
+    "docs/task02/synthetic_demo/figures/svg/01_judge_raw.svg",
+    "docs/task02/synthetic_demo/figures/svg/02_judge_normalized.svg",
+    "docs/task02/synthetic_demo/figures/svg/03_absolute_histogram.svg",
+    "docs/task02/synthetic_demo/figures/svg/04_disagreement_ecdf.svg",
+    "docs/task02/synthetic_demo/figures/svg/05_signed_distribution.svg",
+    "docs/task02/synthetic_demo/figures/svg/06_candidate_comparison.svg",
+    "docs/task02/synthetic_demo/figures/svg/07_judge_configuration.svg",
+    "docs/task02/synthetic_demo/figures/svg/08_domain.svg",
+    "docs/task02/synthetic_demo/figures/svg/09_subreddit.svg",
+    "docs/task02/synthetic_demo/figures/svg/10_threshold_sensitivity.svg",
+    "docs/task02/synthetic_demo/figures/svg/11_candidate_high_gap.svg",
+    "docs/task02/synthetic_demo/figures/svg/12_rubric.svg",
+    "docs/task02/synthetic_demo/figures/svg/13_correlation_matrix.svg",
+    "docs/task02/synthetic_demo/figures/svg/14_latency.svg",
+    "docs/task02/synthetic_demo/figures/svg/15_latency_disagreement.svg",
+    "docs/task02/synthetic_demo/figures/svg/16_failure_coverage.svg",
+    "docs/task02/synthetic_demo/figures/svg/18_matched_candidates.svg",
+    "docs/task02/synthetic_demo/manifest.json",
+    "docs/task02/synthetic_demo/performance_summary.json",
+    "docs/task02/synthetic_demo/summary.json",
+    "docs/task02/synthetic_demo/tables/candidate_configuration_comparison.csv",
+    "docs/task02/synthetic_demo/tables/candidate_model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/difficulty_comparison.csv",
+    "docs/task02/synthetic_demo/tables/domain_comparison.csv",
+    "docs/task02/synthetic_demo/tables/embedding_model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/evaluator_comparison.csv",
+    "docs/task02/synthetic_demo/tables/judge_comparison.csv",
+    "docs/task02/synthetic_demo/tables/judge_configuration_comparison.csv",
+    "docs/task02/synthetic_demo/tables/judge_model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/matched_model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/performance_summary.csv",
+    "docs/task02/synthetic_demo/tables/reasoning_type_comparison.csv",
+    "docs/task02/synthetic_demo/tables/reference_model_comparison.csv",
+    "docs/task02/synthetic_demo/tables/response_length_category_comparison.csv",
+    "docs/task02/synthetic_demo/tables/same_family_comparison.csv",
+    "docs/task02/synthetic_demo/tables/same_model_as_candidate_comparison.csv",
+    "docs/task02/synthetic_demo/tables/same_model_as_reference_generator_comparison.csv",
+    "docs/task02/synthetic_demo/tables/subreddit_comparison.csv",
+    "docs/task02/synthetic_demo/threshold_sensitivity.csv",
+    "docs/task02/synthetic_demo/validation_summary.json",
+    "docs/task02/SYNTHETIC_VALIDATION_REPORT.md",
+    "docs/task02/TASK02_COMPLETION_REPORT.md",
+    "docs/task02/VISUALIZATION_CATALOG.md",
+    "PROJECT_HANDOVER.md",
+    "pytest.ini",
+    "README.md",
+    "requirements-dev.txt",
+    "requirements-lock-windows-cpu.txt",
+    "requirements.txt",
+    "requirenment.txt",
+    "run_pipeline.py",
+    "Scripts/__init__.py",
+    "Scripts/analysis/__init__.py",
+    "Scripts/analysis/agreement.py",
+    "Scripts/analysis/breakpoint.py",
+    "Scripts/analysis/grouping.py",
+    "Scripts/analysis/performance.py",
+    "Scripts/analysis/reporting.py",
+    "Scripts/analysis/statistics.py",
+    "Scripts/analysis/validation.py",
+    "Scripts/analysis/visualization.py",
+    "Scripts/analyze_results.py",
+    "Scripts/api.py",
+    "Scripts/common.py",
+    "Scripts/compute_similarity.py",
+    "Scripts/evaluation.py",
+    "Scripts/generate_cases.py",
+    "Scripts/generate_qa.py",
+    "Scripts/get_data.py",
+    "Scripts/identity.py",
+    "Scripts/merge_results.py",
+    "Scripts/preprocess_data.py",
+    "Scripts/prompts.py",
+    "Scripts/run_judge.py",
+    "Scripts/run_models.py",
+    "Scripts/runtime.py",
+    "tests/__init__.py",
+    "tests/conftest.py",
+    "tests/fixtures/__init__.py",
+    "tests/fixtures/synthetic/__init__.py",
+    "tests/fixtures/synthetic/demo_inputs/candidate.jsonl",
+    "tests/fixtures/synthetic/demo_inputs/condition.json",
+    "tests/fixtures/synthetic/demo_inputs/judge.jsonl",
+    "tests/fixtures/synthetic/demo_inputs/merged.jsonl",
+    "tests/fixtures/synthetic/demo_inputs/PROVENANCE.txt",
+    "tests/fixtures/synthetic/demo_inputs/reconciliation.json",
+    "tests/fixtures/synthetic/demo_inputs/similarity.jsonl",
+    "tests/fixtures/synthetic/edge_cases.jsonl",
+    "tests/fixtures/synthetic/EDGE_CASES_README.txt",
+    "tests/fixtures/synthetic/generate.py",
+    "tests/fixtures/synthetic/no_crossing_inputs/condition.json",
+    "tests/fixtures/synthetic/no_crossing_inputs/merged.jsonl",
+    "tests/fixtures/synthetic/no_crossing_inputs/PROVENANCE.txt",
+    "tests/fixtures/synthetic/no_crossing_inputs/reconciliation.json",
+    "tests/fixtures/synthetic/ordered_inputs/candidate.jsonl",
+    "tests/fixtures/synthetic/ordered_inputs/condition.json",
+    "tests/fixtures/synthetic/ordered_inputs/judge.jsonl",
+    "tests/fixtures/synthetic/ordered_inputs/merged.jsonl",
+    "tests/fixtures/synthetic/ordered_inputs/PROVENANCE.txt",
+    "tests/fixtures/synthetic/ordered_inputs/reconciliation.json",
+    "tests/fixtures/synthetic/ordered_inputs/similarity.jsonl",
+    "tests/test_analysis_breakpoint.py",
+    "tests/test_analysis_reporting.py",
+    "tests/test_analysis_statistics.py",
+    "tests/test_analysis_validation.py",
+    "tests/test_embedding_runner.py",
+    "tests/test_identity.py",
+    "tests/test_merge.py",
+    "tests/test_stages.py",
+    "tests/test_validation.py",
+    "REVIEW_FILE_INDEX.json"
+  ],
+  "excluded_paths": [
+    {
+      "path": "docs/task01.zip",
+      "reason": "unnecessary binary/archive/installation file"
+    },
+    {
+      "path": "docs/task01b.zip",
+      "reason": "unnecessary binary/archive/installation file"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/ANALYSIS_REPORT.md",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/anomalies/high_disagreement.jsonl",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/anomalies/human_review_template.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/breakpoint_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/correlation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/coverage_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/figure_manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/01_judge_raw.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/02_judge_normalized.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/03_absolute_histogram.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/04_disagreement_ecdf.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/05_signed_distribution.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/06_candidate_comparison.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/08_domain.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/09_subreddit.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/10_threshold_sensitivity.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/11_candidate_high_gap.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/12_rubric.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/13_correlation_matrix.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/14_latency.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/15_latency_disagreement.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/16_failure_coverage.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/17_ordered_condition.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/png/18_matched_candidates.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/01_judge_raw.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/02_judge_normalized.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/03_absolute_histogram.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/04_disagreement_ecdf.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/05_signed_distribution.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/06_candidate_comparison.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/08_domain.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/09_subreddit.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/10_threshold_sensitivity.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/11_candidate_high_gap.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/12_rubric.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/13_correlation_matrix.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/14_latency.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/15_latency_disagreement.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/16_failure_coverage.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/17_ordered_condition.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/figures/svg/18_matched_candidates.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/performance_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/candidate_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/candidate_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/difficulty_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/domain_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/embedding_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/evaluator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/judge_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/judge_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/judge_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/matched_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/performance_summary.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/reasoning_type_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/reference_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/response_length_category_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/same_family_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/same_model_as_candidate_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/same_model_as_reference_generator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/tables/subreddit_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/threshold_sensitivity.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-25046f89444040a884efa81a319ce46f/validation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/ANALYSIS_REPORT.md",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/anomalies/high_disagreement.jsonl",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/anomalies/human_review_template.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/breakpoint_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/correlation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/coverage_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/figure_manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/01_judge_raw.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/02_judge_normalized.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/03_absolute_histogram.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/04_disagreement_ecdf.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/05_signed_distribution.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/06_candidate_comparison.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/08_domain.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/09_subreddit.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/10_threshold_sensitivity.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/11_candidate_high_gap.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/12_rubric.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/13_correlation_matrix.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/14_latency.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/15_latency_disagreement.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/16_failure_coverage.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/17_ordered_condition.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/png/18_matched_candidates.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/01_judge_raw.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/02_judge_normalized.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/03_absolute_histogram.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/04_disagreement_ecdf.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/05_signed_distribution.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/06_candidate_comparison.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/08_domain.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/09_subreddit.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/10_threshold_sensitivity.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/11_candidate_high_gap.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/12_rubric.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/13_correlation_matrix.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/14_latency.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/15_latency_disagreement.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/16_failure_coverage.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/17_ordered_condition.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/figures/svg/18_matched_candidates.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/performance_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/candidate_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/candidate_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/difficulty_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/domain_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/embedding_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/evaluator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/judge_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/judge_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/judge_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/matched_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/performance_summary.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/reasoning_type_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/reference_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/response_length_category_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/same_family_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/same_model_as_candidate_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/same_model_as_reference_generator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/tables/subreddit_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/threshold_sensitivity.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/ordered_synthetic_demo.previous-d8e52996af844b5380dfc017881d1f50/validation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/ANALYSIS_REPORT.md",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/anomalies/high_disagreement.jsonl",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/anomalies/human_review_template.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/breakpoint_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/correlation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/coverage_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/figure_manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/01_judge_raw.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/02_judge_normalized.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/03_absolute_histogram.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/04_disagreement_ecdf.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/05_signed_distribution.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/06_candidate_comparison.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/07_judge_configuration.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/08_domain.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/09_subreddit.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/10_threshold_sensitivity.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/11_candidate_high_gap.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/12_rubric.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/13_correlation_matrix.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/14_latency.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/15_latency_disagreement.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/16_failure_coverage.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/png/18_matched_candidates.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/01_judge_raw.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/02_judge_normalized.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/03_absolute_histogram.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/04_disagreement_ecdf.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/05_signed_distribution.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/06_candidate_comparison.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/07_judge_configuration.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/08_domain.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/09_subreddit.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/10_threshold_sensitivity.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/11_candidate_high_gap.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/12_rubric.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/13_correlation_matrix.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/14_latency.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/15_latency_disagreement.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/16_failure_coverage.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/figures/svg/18_matched_candidates.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/performance_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/candidate_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/candidate_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/difficulty_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/domain_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/embedding_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/evaluator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/judge_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/judge_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/judge_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/matched_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/performance_summary.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/reasoning_type_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/reference_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/response_length_category_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/same_family_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/same_model_as_candidate_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/same_model_as_reference_generator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/tables/subreddit_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/threshold_sensitivity.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-103ec605ec4543b488a567e93538edca/validation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/ANALYSIS_REPORT.md",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/anomalies/high_disagreement.jsonl",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/anomalies/human_review_template.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/breakpoint_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/correlation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/coverage_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/figure_manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/01_judge_raw.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/02_judge_normalized.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/03_absolute_histogram.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/04_disagreement_ecdf.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/05_signed_distribution.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/06_candidate_comparison.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/07_judge_configuration.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/08_domain.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/09_subreddit.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/10_threshold_sensitivity.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/11_candidate_high_gap.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/12_rubric.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/13_correlation_matrix.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/14_latency.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/15_latency_disagreement.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/16_failure_coverage.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/png/18_matched_candidates.png",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/01_judge_raw.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/02_judge_normalized.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/03_absolute_histogram.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/04_disagreement_ecdf.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/05_signed_distribution.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/06_candidate_comparison.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/07_judge_configuration.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/08_domain.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/09_subreddit.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/10_threshold_sensitivity.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/11_candidate_high_gap.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/12_rubric.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/13_correlation_matrix.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/14_latency.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/15_latency_disagreement.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/16_failure_coverage.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/figures/svg/18_matched_candidates.svg",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/manifest.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/performance_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/candidate_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/candidate_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/difficulty_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/domain_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/embedding_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/evaluator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/judge_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/judge_configuration_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/judge_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/matched_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/performance_summary.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/reasoning_type_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/reference_model_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/response_length_category_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/same_family_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/same_model_as_candidate_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/same_model_as_reference_generator_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/tables/subreddit_comparison.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/threshold_sensitivity.csv",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "docs/task02/synthetic_demo.previous-6e6600e31e5f4509a37e03ab407437b2/validation_summary.json",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/__init__.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/analyze_results.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/api.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/common.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/compute_similarity.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/evaluation.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/generate_cases.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/generate_qa.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/identity.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/merge_results.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/preprocess_data.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/prompts.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/run_judge.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/run_models.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/__pycache__/runtime.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/__init__.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/agreement.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/breakpoint.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/grouping.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/performance.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/reporting.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/statistics.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/validation.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "Scripts/analysis/__pycache__/visualization.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/__init__.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/conftest.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_analysis_breakpoint.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_analysis_reporting.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_analysis_statistics.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_analysis_validation.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_embedding_runner.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_identity.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_merge.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_stages.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/__pycache__/test_validation.cpython-312-pytest-9.0.2.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/fixtures/__pycache__/__init__.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/fixtures/synthetic/__pycache__/__init__.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    },
+    {
+      "path": "tests/fixtures/synthetic/__pycache__/generate.cpython-312.pyc",
+      "reason": "environment/cache/previous/staging"
+    }
+  ],
+  "exclusion_policy": "No environments/.git/secrets/caches/weights/installed packages/raw data/previous ZIPs/previous run snapshots/large benchmark scratch.",
+  "manifest_note": "Packaged review manifest is pre-packaging; final digest lives outside ZIP to avoid self-reference."
+}

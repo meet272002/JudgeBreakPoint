@@ -1,0 +1,237 @@
+{
+  "status": "PLANNING_ONLY_NOT_EXECUTED",
+  "source_snapshot": "TASK05 canonical; overlapping earlier snapshots not added",
+  "historical_successful_completions": 300,
+  "historical_roles": {
+    "candidate": 100,
+    "judge": 200,
+    "reference": 0,
+    "semantic_comparisons_not_hosted": 100
+  },
+  "observed": {
+    "openai/gpt-oss-20b": {
+      "successful_requests": 50,
+      "token_observations": 50,
+      "total_tokens": 21595,
+      "mean_tokens": 431.9,
+      "latency_observations": 50,
+      "mean_latency_ms": 680.1750199991511,
+      "roles": {
+        "candidate": 50,
+        "judge_baseline": 0,
+        "judge_independent": 0
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "successful_requests": 150,
+      "token_observations": 150,
+      "total_tokens": 98524,
+      "mean_tokens": 656.8266666666667,
+      "latency_observations": 150,
+      "mean_latency_ms": 5781.202885333914,
+      "roles": {
+        "candidate": 50,
+        "judge_baseline": 0,
+        "judge_independent": 100
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "successful_requests": 100,
+      "token_observations": 100,
+      "total_tokens": 101722,
+      "mean_tokens": 1017.22,
+      "latency_observations": 100,
+      "mean_latency_ms": 4489.057518001064,
+      "roles": {
+        "candidate": 0,
+        "judge_baseline": 100,
+        "judge_independent": 0
+      }
+    }
+  },
+  "historical_structured_bytes": 5458654,
+  "historical_checkpoint_bytes": 68401,
+  "historical_job_result_files": 400,
+  "historical_sqlite_bytes": 7692288,
+  "historical_sqlite_scope": "Local Linux projection of 408 overlapping historical evaluations, role/job/metric/artifact metadata; density extrapolation only",
+  "public_limits_assumed": {
+    "RPM": 30,
+    "RPD": 1000,
+    "TPM": 8000,
+    "TPD": 200000
+  },
+  "limits_source": "https://console.groq.com/docs/rate-limits",
+  "checked_date": "2026-11-30",
+  "current_account_verified": false,
+  "scenarios": [
+    {
+      "name": "50000_total_completion_cap",
+      "counts": {
+        "cases": 8333,
+        "candidate_generations": 16666,
+        "judge_evaluations": 33332,
+        "reference_generations": 0,
+        "semantic_comparisons": 16666,
+        "provider_dispatches_no_retry": 49998,
+        "merged_records": 33332,
+        "pipeline_jobs": 66664,
+        "extra_reference_generations_if_required": 8333,
+        "dispatches_with_new_reference_per_case": 58331,
+        "max_attempts_if_cap_two": 99996,
+        "hypothetical_10pct_additional_attempts": 5000
+      },
+      "per_model": {
+        "openai/gpt-oss-20b": {
+          "calls": 8333,
+          "estimated_success_tokens": 3599022.7,
+          "service_seconds": 5667.8984416529265
+        },
+        "qwen/qwen3.8-27b": {
+          "calls": 24999,
+          "estimated_success_tokens": 16420009.84,
+          "service_seconds": 144524.2909304625
+        },
+        "openai/gpt-oss-120b": {
+          "calls": 16666,
+          "estimated_success_tokens": 16952988.52,
+          "service_seconds": 74814.63259500572
+        }
+      },
+      "request_only_daily_windows": 25,
+      "mean_token_daily_windows": 85,
+      "request_only_minute_lower_bound": 833.3,
+      "mean_token_minute_lower_bound": 2119.123565,
+      "historical_latency_serial_service_hours": 62.50189499086699,
+      "bounded_50_case_runs": 167,
+      "notes": [
+        "Daily windows are quota allocations, not an elapsed-time guarantee; resets and other organization usage are unknown.",
+        "Future token and latency estimates assume the historical model/role mixture and prompt lengths; not a forecast or approval."
+      ],
+      "conditional_laptop_embedding_seconds": {
+        "cpu_paired": 32923.88044209984,
+        "gpu_fp32": 439.15484976682933
+      },
+      "conditional_storage_bytes": {
+        "structured_artifacts": 909739276,
+        "checkpoint": 11399711,
+        "sqlite_at_observed_snapshot_density": 628429764
+      }
+    },
+    {
+      "name": "50000_candidate_completions",
+      "counts": {
+        "cases": 25000,
+        "candidate_generations": 50000,
+        "judge_evaluations": 100000,
+        "reference_generations": 0,
+        "semantic_comparisons": 50000,
+        "provider_dispatches_no_retry": 150000,
+        "merged_records": 100000,
+        "pipeline_jobs": 200000,
+        "extra_reference_generations_if_required": 25000,
+        "dispatches_with_new_reference_per_case": 175000,
+        "max_attempts_if_cap_two": 300000,
+        "hypothetical_10pct_additional_attempts": 15000
+      },
+      "per_model": {
+        "openai/gpt-oss-20b": {
+          "calls": 25000,
+          "estimated_success_tokens": 10797500.0,
+          "service_seconds": 17004.375499978778
+        },
+        "qwen/qwen3.8-27b": {
+          "calls": 75000,
+          "estimated_success_tokens": 49262000.0,
+          "service_seconds": 433590.2164000436
+        },
+        "openai/gpt-oss-120b": {
+          "calls": 50000,
+          "estimated_success_tokens": 50861000.0,
+          "service_seconds": 224452.8759000532
+        }
+      },
+      "request_only_daily_windows": 75,
+      "mean_token_daily_windows": 255,
+      "request_only_minute_lower_bound": 2500.0,
+      "mean_token_minute_lower_bound": 6357.625,
+      "historical_latency_serial_service_hours": 187.513185500021,
+      "bounded_50_case_runs": 500,
+      "notes": [
+        "Daily windows are quota allocations, not an elapsed-time guarantee; resets and other organization usage are unknown.",
+        "Future token and latency estimates assume the historical model/role mixture and prompt lengths; not a forecast or approval."
+      ],
+      "conditional_laptop_embedding_seconds": {
+        "cpu_paired": 98775.59234999353,
+        "gpu_fp32": 1317.5172499904875
+      },
+      "conditional_storage_bytes": {
+        "structured_artifacts": 2729327000,
+        "checkpoint": 34200500,
+        "sqlite_at_observed_snapshot_density": 1885364706
+      }
+    },
+    {
+      "name": "50000_merged_evaluations",
+      "counts": {
+        "cases": 12500,
+        "candidate_generations": 25000,
+        "judge_evaluations": 50000,
+        "reference_generations": 0,
+        "semantic_comparisons": 25000,
+        "provider_dispatches_no_retry": 75000,
+        "merged_records": 50000,
+        "pipeline_jobs": 100000,
+        "extra_reference_generations_if_required": 12500,
+        "dispatches_with_new_reference_per_case": 87500,
+        "max_attempts_if_cap_two": 150000,
+        "hypothetical_10pct_additional_attempts": 7500
+      },
+      "per_model": {
+        "openai/gpt-oss-20b": {
+          "calls": 12500,
+          "estimated_success_tokens": 5398750.0,
+          "service_seconds": 8502.187749989389
+        },
+        "qwen/qwen3.8-27b": {
+          "calls": 37500,
+          "estimated_success_tokens": 24631000.0,
+          "service_seconds": 216795.1082000218
+        },
+        "openai/gpt-oss-120b": {
+          "calls": 25000,
+          "estimated_success_tokens": 25430500.0,
+          "service_seconds": 112226.4379500266
+        }
+      },
+      "request_only_daily_windows": 38,
+      "mean_token_daily_windows": 128,
+      "request_only_minute_lower_bound": 1250.0,
+      "mean_token_minute_lower_bound": 3178.8125,
+      "historical_latency_serial_service_hours": 93.7565927500105,
+      "bounded_50_case_runs": 250,
+      "notes": [
+        "Daily windows are quota allocations, not an elapsed-time guarantee; resets and other organization usage are unknown.",
+        "Future token and latency estimates assume the historical model/role mixture and prompt lengths; not a forecast or approval."
+      ],
+      "conditional_laptop_embedding_seconds": {
+        "cpu_paired": 49387.796174996765,
+        "gpu_fp32": 658.7586249952437
+      },
+      "conditional_storage_bytes": {
+        "structured_artifacts": 1364663500,
+        "checkpoint": 17100250,
+        "sqlite_at_observed_snapshot_density": 942682353
+      }
+    }
+  ],
+  "independent_observations_available": 50,
+  "limitations": [
+    "No 50000-completion workload, hosted call, paid upgrade or local LLM inference executed.",
+    "Existing 50 cases cannot become thousands of independent observations by repetition. New data/review/repetition protocol is required.",
+    "Organization/model bucket sharing, available quota, reset times, failures and billed/reasoning token behavior require actual account evidence.",
+    "Historical success tokens exclude failed-attempt usage; 10 percent retry overhead and cap-two are planning scenarios only.",
+    "Storage extrapolation excludes figures, SQLite indexes/WAL/backup headroom, new prompts, weights and caches.",
+    "Embedding projection uses the laptop actual 100-pair transformer measurements, not cached/tensor 50000-pair tests, and is not remote performance.",
+    "Current API caps 50 cases/600 attempts; charts cap 5000 rows; file adapter reads cap 8 MiB. Use authorized bounded runs; no unbounded launch exists."
+  ]
+}

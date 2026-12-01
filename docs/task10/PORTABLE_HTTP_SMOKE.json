@@ -1,0 +1,247 @@
+{
+  "status": "PASS",
+  "scope": "Actual local Windows portable HTTP process; not WSL web runtime or Sheshnag",
+  "port": 8010,
+  "checks": [
+    {
+      "name": "HTTP /api/v1/health",
+      "passed": true
+    },
+    {
+      "name": "Live disabled and no model initialization",
+      "passed": true
+    },
+    {
+      "name": "HTTP /",
+      "passed": true
+    },
+    {
+      "name": "Production dashboard served",
+      "passed": true
+    },
+    {
+      "name": "HTTP /index.html",
+      "passed": true
+    },
+    {
+      "name": "Verified static build index.html",
+      "passed": true
+    },
+    {
+      "name": "HTTP /assets/index-Dxm5eRxF.css",
+      "passed": true
+    },
+    {
+      "name": "Verified static build assets/index-Dxm5eRxF.css",
+      "passed": true
+    },
+    {
+      "name": "HTTP /assets/index-Ow4tQ4Fh.js",
+      "passed": true
+    },
+    {
+      "name": "Verified static build assets/index-Ow4tQ4Fh.js",
+      "passed": true
+    },
+    {
+      "name": "HTTP /.env",
+      "passed": true
+    },
+    {
+      "name": "HTTP /.local-tmp/backend/operator.token",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments?limit=100",
+      "passed": true
+    },
+    {
+      "name": "Separate canonical snapshot",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/task05/results?limit=100",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/task05/results?limit=100&offset=100",
+      "passed": true
+    },
+    {
+      "name": "Canonical 200 API rows exact",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/database",
+      "passed": true
+    },
+    {
+      "name": "SQLite integrity/WAL",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/plan",
+      "passed": true
+    },
+    {
+      "name": "Offline plan nominal two completions",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/run",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/status",
+      "passed": true
+    },
+    {
+      "name": "Durable successful MOCK jobs",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/resume",
+      "passed": true
+    },
+    {
+      "name": "Resume reuses successes and budgets",
+      "passed": true
+    },
+    {
+      "name": "HTTP /api/v1/experiments/api_portable_task10/logs?limit=20",
+      "passed": true
+    },
+    {
+      "name": "Sanitized foreground logs",
+      "passed": true
+    }
+  ],
+  "passed": 30,
+  "HTTP_requests": [
+    {
+      "path": "/api/v1/health",
+      "status": 200,
+      "bytes": 212,
+      "ms": 275.05749999545515
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 575,
+      "ms": 260.273199994117
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "bytes": 575,
+      "ms": 12.805199949070811
+    },
+    {
+      "path": "/assets/index-Dxm5eRxF.css",
+      "status": 200,
+      "bytes": 19360,
+      "ms": 60.08800002746284
+    },
+    {
+      "path": "/assets/index-Ow4tQ4Fh.js",
+      "status": 200,
+      "bytes": 772005,
+      "ms": 35.40889994474128
+    },
+    {
+      "path": "/.env",
+      "status": 404,
+      "bytes": 72,
+      "ms": 12.9995999741368
+    },
+    {
+      "path": "/.local-tmp/backend/operator.token",
+      "status": 404,
+      "bytes": 72,
+      "ms": 13.78929999191314
+    },
+    {
+      "path": "/api/v1/experiments",
+      "status": 401,
+      "bytes": 90,
+      "ms": 18.939900037366897
+    },
+    {
+      "path": "/api/v1/experiments?limit=100",
+      "status": 200,
+      "bytes": 2156,
+      "ms": 5554.113999998663
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=100",
+      "status": 200,
+      "bytes": 111919,
+      "ms": 167.89059998700395
+    },
+    {
+      "path": "/api/v1/experiments/task05/results?limit=100&offset=100",
+      "status": 200,
+      "bytes": 112363,
+      "ms": 99.72479997668415
+    },
+    {
+      "path": "/api/v1/database",
+      "status": 200,
+      "bytes": 382,
+      "ms": 95.6055000424385
+    },
+    {
+      "path": "/api/v1/experiments/plan",
+      "status": 200,
+      "bytes": 3501,
+      "ms": 251.82850001147017
+    },
+    {
+      "path": "/api/v1/experiments",
+      "status": 201,
+      "bytes": 858,
+      "ms": 345.6093000131659
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/run",
+      "status": 200,
+      "bytes": 700,
+      "ms": 7224.612200050615
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/status",
+      "status": 200,
+      "bytes": 700,
+      "ms": 50.01720000291243
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/resume",
+      "status": 200,
+      "bytes": 725,
+      "ms": 147.63800002401695
+    },
+    {
+      "path": "/api/v1/experiments/api_portable_task10/logs?limit=20",
+      "status": 200,
+      "bytes": 397,
+      "ms": 15.820299973711371
+    }
+  ],
+  "mock": {
+    "experiment_id": "api_portable_task10",
+    "lifecycle": "COMPLETED",
+    "attempts": 2,
+    "completed_jobs": 3,
+    "already_completed_resume": true
+  },
+  "resume_after_restart": false,
+  "hosted_calls": 0
+}

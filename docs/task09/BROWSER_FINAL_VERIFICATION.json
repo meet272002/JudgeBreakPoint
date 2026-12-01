@@ -1,0 +1,145 @@
+{
+  "method": "Installed Chrome headless, isolated private profile, native CDP; no desktop keyboard",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "LIVE is disabled in real backend",
+      "passed": true
+    },
+    {
+      "name": "Historical partial snapshot remains read-only",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Plan preview does not auto-execute",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "Unauthenticated creation is rejected",
+      "passed": true,
+      "reused": true
+    },
+    {
+      "name": "MOCK completed with three jobs and two attempts",
+      "passed": true
+    },
+    {
+      "name": "Completed resume preserves successful attempts",
+      "passed": true
+    },
+    {
+      "name": "Runtime token cleared from input",
+      "passed": true
+    },
+    {
+      "name": "Token absent from browser persistent storage",
+      "passed": true
+    },
+    {
+      "name": "Sanitized job logs visible",
+      "passed": true
+    },
+    {
+      "name": "Experiment layout has no page overflow at 390px",
+      "passed": true
+    },
+    {
+      "name": "Experiment layout has no page overflow at 768px",
+      "passed": true
+    },
+    {
+      "name": "Experiment layout has no page overflow at 1440px",
+      "passed": true
+    },
+    {
+      "name": "Modal receives focus and locks background scroll",
+      "passed": true
+    },
+    {
+      "name": "Tab enters modal close control",
+      "passed": true
+    },
+    {
+      "name": "Shift-Tab wraps to focusable disclosure",
+      "passed": true
+    },
+    {
+      "name": "Long modal scrolls independently",
+      "passed": true
+    },
+    {
+      "name": "Closing modal restores trigger focus",
+      "passed": true
+    },
+    {
+      "name": "Strict shortcut uses next representable inclusive bound",
+      "passed": true
+    },
+    {
+      "name": "No uncaught browser exceptions",
+      "passed": true
+    },
+    {
+      "name": "No browser console errors",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "02_experiments.png",
+    "11_responsive_experiments.png"
+  ],
+  "console_errors": [],
+  "console_warnings": [],
+  "page_exceptions": [],
+  "LLM_calls": 0,
+  "mock_experiment_id": "api_ui_0ba0170b763a42a886",
+  "mock_final_status": {
+    "experiment_id": "api_ui_0ba0170b763a42a886",
+    "config_fingerprint": "915c1f9fd7e0007d865a7ff5d03a9852da82461edf7215335069c598500c7c87",
+    "lifecycle": "COMPLETED",
+    "foreground_active": false,
+    "jobs": {
+      "planned": 3,
+      "completed": 3,
+      "pending": 0,
+      "failed": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "states": {
+        "SUCCEEDED": 3
+      },
+      "quota_wait_seconds": 0
+    },
+    "attempts": 2,
+    "unknown_outcomes": 0,
+    "quota_wait_scope": "SIMULATED_FOR_MOCK",
+    "recovery_required": false,
+    "provenance": {
+      "execution_kind": "MOCK",
+      "experiment_mode": "EXPLORATORY_UNREVIEWED",
+      "synthetic": true,
+      "reference_status": "MOCK_ONLY",
+      "human_correctness_labels": "UNAVAILABLE",
+      "validated_judge_failure": false,
+      "limitations": [
+        "Deterministic mocked provider/encoder outputs; not research evidence."
+      ]
+    }
+  },
+  "responsive": [
+    {
+      "viewport": 390,
+      "document": 375
+    },
+    {
+      "viewport": 768,
+      "document": 753
+    },
+    {
+      "viewport": 1440,
+      "document": 1425
+    }
+  ]
+}

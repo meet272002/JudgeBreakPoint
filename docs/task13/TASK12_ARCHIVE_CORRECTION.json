@@ -1,0 +1,25 @@
+{
+  "corrected_archive": {
+    "path": "B:\\MLSE\\JudgeBreakPoint_TASK12_REVIEW.zip",
+    "status": "PARTIAL",
+    "bytes": 29832560,
+    "members": 2259,
+    "sha256": "49a167a47772e95063b72c40c29f8f993861a250ceccd0389b056eeeb214f996",
+    "CRC": "PASS",
+    "all_member_SHA256": "PASS",
+    "scientific_members_unchanged": 1253,
+    "self_receipts_external": true,
+    "required_files": "PASS",
+    "credential_exclusion": "PASS",
+    "all_scientific_measurements_preserved": true
+  },
+  "observed_submitted_archive": {
+    "CRC": "PASS",
+    "bytes": 29833116,
+    "members": 2261,
+    "path": "B:\\MLSE\\JudgeBreakPoint_TASK12_REVIEW.zip",
+    "sha256": "3e590d3def799f941343fa2a3b0a238493fb3285ff0fc1f4f1383dc300336d47"
+  },
+  "original_bytes_preserved_privately": true,
+  "reason": "External receipt described the pre-addition ZIP. Two embedded checksum files changed size/count/hash after indexed packaging; no actor attribution is inferred. Original indexed scientific members were unchanged. Incorrect completion heading corrected."
+}

@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-11-29T05:41:17.009031+00:00",
+  "completion_calls": 0,
+  "status": "PASS",
+  "http_status": 200,
+  "available_model_ids": [
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
+  ],
+  "wall_seconds": 6.004717999981949
+}

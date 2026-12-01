@@ -1,0 +1,1 @@
+Suggested coordination role, not an assignment. Preserve raw independent reviews, keep the author key from reviewers, reconcile disagreements through a third person, and freeze a new reviewed snapshot only after checking every binding. Blank checkboxes are pending, not failures or approvals. Do not edit the frozen authored cases in place.

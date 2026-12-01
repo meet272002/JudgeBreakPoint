@@ -1,0 +1,46 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "system": "Windows",
+  "python": "3.12.10",
+  "python_312": true,
+  "logical_cpus": 16,
+  "memory": null,
+  "disk_total_bytes": 104856547328,
+  "disk_free_bytes": 18764496896,
+  "sqlite": "3.49.1",
+  "installed_packages": {
+    "fastapi": "0.165.0",
+    "uvicorn": "0.55.0",
+    "torch": "2.10.0+cpu",
+    "sentence-transformers": "5.7.0",
+    "groq": "1.7.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "datasets": "4.8.5",
+    "python-dotenv": "1.2.4"
+  },
+  "missing_packages": [],
+  "missing_pinned_packages": [],
+  "pin_mismatches": [],
+  "node_available": true,
+  "npm_available": true,
+  "frontend_build_present": true,
+  "project_writable": true,
+  "live_enabled": false,
+  "operator_configured": true,
+  "embedding": {
+    "model": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "offline_only": true,
+    "pinned_files_present": true,
+    "missing_files": []
+  },
+  "remote_hardware_verified": false,
+  "provider_access_verified": false,
+  "notes": [
+    "Read-only local discovery, not a remote allocation or provider preflight.",
+    "CUDA driver/device compatibility requires platform evidence; torch wheel version alone is insufficient.",
+    "Place the checkout and .local-tmp on approved persistent storage. Confirm local filesystem locking/WAL support."
+  ]
+}

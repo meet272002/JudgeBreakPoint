@@ -1,0 +1,101 @@
+{
+  "timestamp_utc": "2026-11-28T06:47:30.595273+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "logical_cpus": 16,
+  "physical_cpus": 10,
+  "ram_bytes": 16790884352,
+  "results": [
+    {
+      "records": 100,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.007122800016077235,
+        "validation": 0.014344199997140095,
+        "statistical_calculation": 1.3823961000016425,
+        "plot_generation": 5.3624534999835305,
+        "total_analysis_before_publication": 6.877972899994347,
+        "total_wall_clock_analysis": 6.887490500026615
+      },
+      "peak_process_memory_bytes": 338202624,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2288885,
+      "input_bytes": 215504,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 1000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.03616609997698106,
+        "validation": 0.07319369999459013,
+        "statistical_calculation": 1.4412157000042498,
+        "plot_generation": 5.216652299975976,
+        "total_analysis_before_publication": 6.902264799980912,
+        "total_wall_clock_analysis": 6.918825599976117
+      },
+      "peak_process_memory_bytes": 348303360,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2689771,
+      "input_bytes": 2157700,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 10000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 0.396328300004825,
+        "validation": 0.8526123000192456,
+        "statistical_calculation": 3.5901832999952603,
+        "plot_generation": 5.803693299996667,
+        "total_analysis_before_publication": 10.800161499995738,
+        "total_wall_clock_analysis": 10.841625100001693
+      },
+      "peak_process_memory_bytes": 424861696,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2360046,
+      "input_bytes": 21577000,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    },
+    {
+      "records": 50000,
+      "synthetic": true,
+      "bootstrap_repetitions": 20,
+      "timings_seconds": {
+        "input_parsing": 2.067504700011341,
+        "validation": 4.479347600019537,
+        "statistical_calculation": 16.661819900007686,
+        "plot_generation": 8.317431100003887,
+        "total_analysis_before_publication": 31.841886800015345,
+        "total_wall_clock_analysis": 32.0637410999916
+      },
+      "peak_process_memory_bytes": 829685760,
+      "memory_measurement": "Windows process lifetime peak working set (includes imports); excludes fixture-generation parent",
+      "output_bytes": 2363858,
+      "input_bytes": 107885000,
+      "figure_counts": {
+        "GENERATED": 17,
+        "SKIPPED": 1
+      },
+      "interpretation": "Synthetic local analysis workload only; not Groq/Sheshnag/completion throughput."
+    }
+  ],
+  "fixture_location": "B:\\MLSE\\JudgeBreakPoint\\.local-tmp\\task02-synthetic-benchmark-aff6347b79bf4f61a0d9f3c36bdbe4e8",
+  "fixture_generation_excluded_from_analysis_timings": true
+}

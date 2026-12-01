@@ -1,0 +1,2206 @@
+[
+  {
+    "variant": "optimized",
+    "requested_completions": 49998,
+    "repeat": 1,
+    "input_sha256": "610a8f3dd080d172b233d8b8ddee3400fbdea60c1d7e07b36a12cfa1b1a07f81",
+    "planned_candidates": 16666,
+    "planned_judges": 33332,
+    "planned_semantics": 16666,
+    "planned_jobs": 66664,
+    "completed_candidates": 3364,
+    "completed_judges": 3364,
+    "completed_semantics": 3364,
+    "completed_completions": 6728,
+    "completed_jobs": 10092,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 16666,
+    "blocked_jobs": 39906,
+    "duplicate_successes": 0,
+    "provider_attempts": 6728,
+    "scheduling_wall_seconds": 180.03124829998706,
+    "initialization_seconds": 13.542287899996154,
+    "callback_seconds": 44.3753407013719,
+    "prepare_calls": 26758,
+    "prepare_seconds": 0.09859959897585213,
+    "components_seconds": {
+      "other_serialization": 3.0963955992483534,
+      "other_python_fsync": 20.366682494292036,
+      "other_replace": 0.0014393999590538442,
+      "output_serialization": 0.9315288011566736,
+      "output_python_fsync": 18.346396398439538,
+      "output_replace": 11.310183099005371,
+      "output_publication": 45.4499081975664
+    },
+    "atomic_publications": {
+      "output_publication": 10092
+    },
+    "serialized_publication_bytes": {
+      "output": 21262308
+    },
+    "simulated_service_seconds": 1682.0,
+    "simulated_quota_wait_seconds": 1682.0,
+    "simulated_elapsed_seconds": 3364.0,
+    "software_completions_per_second": 37.37129005954065,
+    "stopped": true,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+    "incremental_checkpoint": {
+      "serialization_seconds": 5.56795159925241,
+      "rows_written": 163604,
+      "serialized_bytes": 23827818,
+      "commit_including_sync_seconds": 45.189954500237945,
+      "commits": 23552,
+      "publication_seconds": 59.335012903786264
+    },
+    "attempt_journal": {
+      "serialization_seconds": 1.3101126958499663,
+      "fsync_seconds": 20.465391297941096,
+      "events": 13456,
+      "bytes": 9317508,
+      "publication_seconds": 34.47807850287063
+    },
+    "merge_seconds": 1.7028400999843143,
+    "analysis_seconds": 3.351987400033977,
+    "database_seconds": 0.5719874000060372,
+    "merged_records": 3364,
+    "database_records": 3364,
+    "end_to_end_wall_seconds": 186.15536869998323,
+    "peak_rss_bytes": 226590720,
+    "storage_bytes": 116248216,
+    "status": "BOUNDED_STOP"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 9999,
+    "repeat": 1,
+    "input_sha256": "0b6b22f57c58ab112af52b272bbda62710117314f264d3ffdc00dd396e3004e9",
+    "planned_candidates": 3333,
+    "planned_judges": 6666,
+    "planned_semantics": 3333,
+    "planned_jobs": 13332,
+    "completed_candidates": 3333,
+    "completed_judges": 6666,
+    "completed_semantics": 3333,
+    "completed_completions": 9999,
+    "completed_jobs": 13332,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 9999,
+    "scheduling_wall_seconds": 226.61337610002374,
+    "initialization_seconds": 2.6122145000263117,
+    "callback_seconds": 64.42944660171634,
+    "prepare_calls": 13332,
+    "prepare_seconds": 0.05174810206517577,
+    "components_seconds": {
+      "other_serialization": 1.9775374105665833,
+      "other_python_fsync": 31.683333794178907,
+      "other_replace": 0.0021141000324860215,
+      "output_serialization": 1.1815141018014401,
+      "output_python_fsync": 31.906401599000674,
+      "output_replace": 16.788323196175043,
+      "output_publication": 68.42079839878716
+    },
+    "atomic_publications": {
+      "output_publication": 13332
+    },
+    "serialized_publication_bytes": {
+      "output": 28768890
+    },
+    "simulated_service_seconds": 2499.75,
+    "simulated_quota_wait_seconds": 4165.75,
+    "simulated_elapsed_seconds": 6665.5,
+    "software_completions_per_second": 44.12360899467202,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+    "incremental_checkpoint": {
+      "serialization_seconds": 2.915147300634999,
+      "rows_written": 63325,
+      "serialized_bytes": 11554149,
+      "commit_including_sync_seconds": 66.65482838923344,
+      "commits": 33331,
+      "publication_seconds": 74.09239579376299
+    },
+    "attempt_journal": {
+      "serialization_seconds": 1.824979507829994,
+      "fsync_seconds": 31.835215707018506,
+      "events": 19998,
+      "bytes": 13847140,
+      "publication_seconds": 51.51761800277745
+    },
+    "merge_seconds": 3.3137177000171505,
+    "analysis_seconds": 3.4655324000050314,
+    "database_seconds": 1.1980770000373013,
+    "merged_records": 6666,
+    "database_records": 6666,
+    "end_to_end_wall_seconds": 235.29103570000734,
+    "peak_rss_bytes": 212815872,
+    "storage_bytes": 122663365,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 999,
+    "repeat": 1,
+    "input_sha256": "fc37c1625dc41b3740f6d90f82dbfcab0ab482d8d23c6bb5dd747392bed5287d",
+    "planned_candidates": 333,
+    "planned_judges": 666,
+    "planned_semantics": 333,
+    "planned_jobs": 1332,
+    "completed_candidates": 333,
+    "completed_judges": 666,
+    "completed_semantics": 333,
+    "completed_completions": 999,
+    "completed_jobs": 1332,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 999,
+    "scheduling_wall_seconds": 21.012945999973454,
+    "initialization_seconds": 0.3159499000175856,
+    "callback_seconds": 6.150886500254273,
+    "prepare_calls": 1332,
+    "prepare_seconds": 0.0036488010664470494,
+    "components_seconds": {
+      "other_serialization": 0.1855292017571628,
+      "other_python_fsync": 2.8764248013030738,
+      "other_replace": 0.0019528999691829085,
+      "output_serialization": 0.11409769899910316,
+      "output_python_fsync": 3.0445352994138375,
+      "output_replace": 1.6329620000324212,
+      "output_publication": 6.606885200715624
+    },
+    "atomic_publications": {
+      "output_publication": 1332
+    },
+    "serialized_publication_bytes": {
+      "output": 2871648
+    },
+    "simulated_service_seconds": 249.75,
+    "simulated_quota_wait_seconds": 415.75,
+    "simulated_elapsed_seconds": 665.5,
+    "software_completions_per_second": 47.54211998647225,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "435709970505e322a0b6621762875544204d32a62d0b7d4a767e07e49da354a4",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.27443100145319477,
+      "rows_written": 6325,
+      "serialized_bytes": 1143826,
+      "commit_including_sync_seconds": 6.010269199963659,
+      "commits": 3331,
+      "publication_seconds": 6.6540701006306335
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.18620840104995295,
+      "fsync_seconds": 2.88803590007592,
+      "events": 1998,
+      "bytes": 1377478,
+      "publication_seconds": 4.872623301751446
+    },
+    "merge_seconds": 0.38842319999821484,
+    "analysis_seconds": 3.4524880000390112,
+    "database_seconds": 0.1252109999768436,
+    "merged_records": 666,
+    "database_records": 666,
+    "end_to_end_wall_seconds": 25.121364899969194,
+    "peak_rss_bytes": 110800896,
+    "storage_bytes": 15817321,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 1,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.516484300023876,
+    "initialization_seconds": 0.07895990001270548,
+    "callback_seconds": 0.6628916998161003,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.0003858000272884965,
+    "components_seconds": {
+      "other_serialization": 0.023789699305780232,
+      "other_python_fsync": 0.3032630001544021,
+      "other_replace": 0.0021532000391744077,
+      "output_serialization": 0.012874199950601906,
+      "output_python_fsync": 0.2613077998976223,
+      "output_replace": 0.1539844002109021,
+      "output_publication": 0.6358521998045035
+    },
+    "atomic_publications": {
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 39.340599104496974,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "435709970505e322a0b6621762875544204d32a62d0b7d4a767e07e49da354a4",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.03886909858556464,
+      "rows_written": 724,
+      "serialized_bytes": 126035,
+      "commit_including_sync_seconds": 0.8967919005081058,
+      "commits": 463,
+      "publication_seconds": 0.9864396999473684
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.02006880013504997,
+      "fsync_seconds": 0.2996620997437276,
+      "events": 198,
+      "bytes": 135915,
+      "publication_seconds": 0.5184159997734241
+    },
+    "merge_seconds": 0.09221680002519861,
+    "analysis_seconds": 3.5794150000438094,
+    "database_seconds": 0.022150999982841313,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 6.284050500020385,
+    "peak_rss_bytes": 100110336,
+    "storage_bytes": 5473012,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 2,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.473348800034728,
+    "initialization_seconds": 0.06998660002136603,
+    "callback_seconds": 0.7206857000710443,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.0005190997617319226,
+    "components_seconds": {
+      "other_serialization": 0.019882099179085344,
+      "other_python_fsync": 0.37780860014026985,
+      "other_replace": 0.0018071999656967819,
+      "output_serialization": 0.01373180071823299,
+      "output_python_fsync": 0.2819820999284275,
+      "output_replace": 0.15501979988766834,
+      "output_publication": 0.6540744001395069
+    },
+    "atomic_publications": {
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 40.02670387557548,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.030577899946365505,
+      "rows_written": 625,
+      "serialized_bytes": 112103,
+      "commit_including_sync_seconds": 0.7781791995512322,
+      "commits": 331,
+      "publication_seconds": 0.8440718001220375
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.019300599640700966,
+      "fsync_seconds": 0.3726951999706216,
+      "events": 198,
+      "bytes": 135921,
+      "publication_seconds": 0.5814958998234943
+    },
+    "merge_seconds": 0.08392449998063967,
+    "analysis_seconds": 3.4496283999760635,
+    "database_seconds": 0.026059199997689575,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 6.101598199980799,
+    "peak_rss_bytes": 100605952,
+    "storage_bytes": 5382810,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 3,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.28802119998727,
+    "initialization_seconds": 0.06235170003492385,
+    "callback_seconds": 0.6361891996930353,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.000505700008943677,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.011439399910159409,
+      "other_serialization": 0.019357900542672724,
+      "other_python_fsync": 0.27977810020092875,
+      "other_replace": 0.002264099952299148,
+      "output_serialization": 0.011551799660082906,
+      "output_python_fsync": 0.2963881997275166,
+      "output_replace": 0.16999450005823746,
+      "output_publication": 0.6843192999949679
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 43.26882985199211,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "c288b7cc0997479ff350b2543102c935651e017e1abd89c0b9ea4c7a53b5262f",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.031071999517735094,
+      "rows_written": 625,
+      "serialized_bytes": 112103,
+      "commit_including_sync_seconds": 0.6435289998771623,
+      "commits": 331,
+      "publication_seconds": 0.7140071999747306
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.019583600223995745,
+      "fsync_seconds": 0.2769750001025386,
+      "events": 198,
+      "bytes": 135925,
+      "publication_seconds": 0.49438549974001944
+    },
+    "merge_seconds": 0.09601370000746101,
+    "analysis_seconds": 4.608060400001705,
+    "database_seconds": 0.02676950005115941,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 7.0916559000033885,
+    "peak_rss_bytes": 99991552,
+    "storage_bytes": 5329337,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 4,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.3014664000365883,
+    "initialization_seconds": 0.0626794999698177,
+    "callback_seconds": 0.7155270002549514,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.0005588001222349703,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.011406000121496618,
+      "other_serialization": 0.019299699750263244,
+      "other_python_fsync": 0.3014931003563106,
+      "other_replace": 0.0017031999886967242,
+      "output_serialization": 0.013097499904688448,
+      "output_python_fsync": 0.25586039992049336,
+      "output_replace": 0.15614599996479228,
+      "output_publication": 0.6352614003117196
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 43.01605272118077,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "c288b7cc0997479ff350b2543102c935651e017e1abd89c0b9ea4c7a53b5262f",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.02964570064796135,
+      "rows_written": 625,
+      "serialized_bytes": 112103,
+      "commit_including_sync_seconds": 0.6291147000156343,
+      "commits": 331,
+      "publication_seconds": 0.6980116999475285
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.01885029923869297,
+      "fsync_seconds": 0.29131559969391674,
+      "events": 198,
+      "bytes": 135926,
+      "publication_seconds": 0.5282273999182507
+    },
+    "merge_seconds": 0.10652189998654649,
+    "analysis_seconds": 4.696224399958737,
+    "database_seconds": 0.02608639997197315,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 7.234136499988381,
+    "peak_rss_bytes": 100118528,
+    "storage_bytes": 5391138,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 5,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.214560699998401,
+    "initialization_seconds": 0.05318780004745349,
+    "callback_seconds": 0.7349612005637027,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.0004948994610458612,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.01103830017382279,
+      "other_serialization": 0.007057900016661733,
+      "other_python_fsync": 0.3924311999580823,
+      "other_replace": 0.0013891999842599034,
+      "output_serialization": 0.013378699717577547,
+      "output_python_fsync": 0.2730658001382835,
+      "output_replace": 0.16162469977280125,
+      "output_publication": 0.6350785995018668
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 44.70412574379717,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "f6075d1e4bc7987f366471f64b4d7886acc53603f1e4e69d71fea03e4f52820f",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.02559060015482828,
+      "rows_written": 625,
+      "serialized_bytes": 112103,
+      "commit_including_sync_seconds": 0.548936800158117,
+      "commits": 331,
+      "publication_seconds": 0.6123829998541623
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.01933260035002604,
+      "fsync_seconds": 0.38962250063195825,
+      "events": 198,
+      "bytes": 135934,
+      "publication_seconds": 0.5955988000496291
+    },
+    "checkpoint_store_initialization_seconds": 0.033571100037079304,
+    "merge_seconds": 0.09430679999059066,
+    "analysis_seconds": 4.475302100006957,
+    "database_seconds": 0.02715619996888563,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 6.878176799975336,
+    "peak_rss_bytes": 100282368,
+    "storage_bytes": 5308746,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "optimized",
+    "requested_completions": 99,
+    "repeat": 6,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 2.266183900006581,
+    "initialization_seconds": 0.06802890001563355,
+    "callback_seconds": 0.6134999000350945,
+    "prepare_calls": 132,
+    "prepare_seconds": 0.0005258996970951557,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.011966299498453736,
+      "other_serialization": 0.0070741004892624915,
+      "other_python_fsync": 0.26172759995097294,
+      "other_replace": 0.0018616999732330441,
+      "output_serialization": 0.012537200062070042,
+      "output_python_fsync": 0.3179695000872016,
+      "output_replace": 0.17546230013249442,
+      "output_publication": 0.7184767000144348
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 43.685775015748945,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "f6075d1e4bc7987f366471f64b4d7886acc53603f1e4e69d71fea03e4f52820f",
+    "incremental_checkpoint": {
+      "serialization_seconds": 0.03288350027287379,
+      "rows_written": 625,
+      "serialized_bytes": 112103,
+      "commit_including_sync_seconds": 0.6005593991139904,
+      "commits": 331,
+      "publication_seconds": 0.6734448993229307
+    },
+    "attempt_journal": {
+      "serialization_seconds": 0.019924499501939863,
+      "fsync_seconds": 0.2568229997414164,
+      "events": 198,
+      "bytes": 135925,
+      "publication_seconds": 0.469073100364767
+    },
+    "checkpoint_store_initialization_seconds": 0.0447400999837555,
+    "merge_seconds": 0.09958979999646544,
+    "analysis_seconds": 4.469184499990661,
+    "database_seconds": 0.02388639998389408,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 6.937861900019925,
+    "peak_rss_bytes": 99815424,
+    "storage_bytes": 5382897,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 1,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 5.341205899952911,
+    "initialization_seconds": 0.031923600006848574,
+    "callback_seconds": 1.478715299628675,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.011139602691400796,
+    "components_seconds": {
+      "checkpoint_serialization": 0.26860639947699383,
+      "checkpoint_python_fsync": 0.7968991001253016,
+      "checkpoint_replace": 0.5491800006129779,
+      "checkpoint_publication": 2.4094691003556363,
+      "attempt_serialization": 0.24562289653113112,
+      "attempt_python_fsync": 0.35146089957561344,
+      "attempt_replace": 0.22312819957733154,
+      "attempt_publication": 1.216935399977956,
+      "output_serialization": 0.011728099954780191,
+      "output_python_fsync": 0.22973090037703514,
+      "output_replace": 0.14261000009719282,
+      "output_publication": 0.6102004004642367
+    },
+    "atomic_publications": {
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633066,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 18.535140163923057,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "merge_seconds": 0.08192520000739023,
+    "analysis_seconds": 3.651055100024678,
+    "database_seconds": 0.026565500011201948,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 9.162541199999396,
+    "peak_rss_bytes": 100540416,
+    "storage_bytes": 1182845,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 2,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 5.588781300000846,
+    "initialization_seconds": 0.02497229998698458,
+    "callback_seconds": 1.3611436003120616,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.019066799781285226,
+    "components_seconds": {
+      "checkpoint_serialization": 0.2533479997655377,
+      "checkpoint_python_fsync": 0.7049049997003749,
+      "checkpoint_replace": 0.4811277002445422,
+      "checkpoint_publication": 2.077814999327529,
+      "attempt_serialization": 0.23346550174755976,
+      "attempt_python_fsync": 0.30868110025767237,
+      "attempt_replace": 0.21106540045002475,
+      "attempt_publication": 1.1211000001057982,
+      "output_serialization": 0.01145180017920211,
+      "output_python_fsync": 0.1924983001081273,
+      "output_replace": 0.13401850021909922,
+      "output_publication": 0.525143000355456
+    },
+    "atomic_publications": {
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633864,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 17.714058698268442,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+    "incremental_checkpoint": null,
+    "attempt_journal": null,
+    "merge_seconds": 0.09686799999326468,
+    "analysis_seconds": 3.083245799993165,
+    "database_seconds": 0.02559919998748228,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 8.860456600028556,
+    "peak_rss_bytes": 100073472,
+    "storage_bytes": 1182849,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 3,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 6.6553372999769635,
+    "initialization_seconds": 0.03189460001885891,
+    "callback_seconds": 1.610813800478354,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.023276396503206342,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.014448400412220508,
+      "checkpoint_serialization": 0.3219925000448711,
+      "checkpoint_python_fsync": 0.809582800255157,
+      "checkpoint_replace": 0.5094541999860667,
+      "checkpoint_publication": 2.461872599145863,
+      "attempt_serialization": 0.2755936997127719,
+      "attempt_python_fsync": 0.3511887002387084,
+      "attempt_replace": 0.22291489987401292,
+      "attempt_publication": 1.3081455998471938,
+      "output_serialization": 0.013280800310894847,
+      "output_python_fsync": 0.21136660053161904,
+      "output_replace": 0.13629149954067543,
+      "output_publication": 0.5907200002111495
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633925,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 14.875279123770733,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "c288b7cc0997479ff350b2543102c935651e017e1abd89c0b9ea4c7a53b5262f",
+    "incremental_checkpoint": null,
+    "attempt_journal": null,
+    "merge_seconds": 0.1641576000256464,
+    "analysis_seconds": 4.308190600015223,
+    "database_seconds": 0.02453819999936968,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 11.2927138999803,
+    "peak_rss_bytes": 100405248,
+    "storage_bytes": 1182846,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 4,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 6.575641400006134,
+    "initialization_seconds": 0.029222499986644834,
+    "callback_seconds": 1.5645659998990595,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.02042099874233827,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.015734100656118244,
+      "checkpoint_serialization": 0.29426540090935305,
+      "checkpoint_python_fsync": 0.9142255003680475,
+      "checkpoint_replace": 0.5266482998267747,
+      "checkpoint_publication": 2.5179924999247305,
+      "attempt_serialization": 0.26858180249109864,
+      "attempt_python_fsync": 0.37410780013306066,
+      "attempt_replace": 0.22231690015178174,
+      "attempt_publication": 1.2832802001503296,
+      "output_serialization": 0.012518399918917567,
+      "output_python_fsync": 0.2541864000377245,
+      "output_replace": 0.14012170006753877,
+      "output_publication": 0.6241139996564016
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633916,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 15.055565530064891,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "c288b7cc0997479ff350b2543102c935651e017e1abd89c0b9ea4c7a53b5262f",
+    "incremental_checkpoint": null,
+    "attempt_journal": null,
+    "merge_seconds": 0.09556659997906536,
+    "analysis_seconds": 4.816610999987461,
+    "database_seconds": 0.027062300010584295,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 11.582171300018672,
+    "peak_rss_bytes": 99885056,
+    "storage_bytes": 1182847,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 5,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 6.391564499994274,
+    "initialization_seconds": 0.03594209998846054,
+    "callback_seconds": 1.5249091994483024,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.02027899684617296,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.013451400271151215,
+      "checkpoint_serialization": 0.27360780054004863,
+      "checkpoint_python_fsync": 0.9348247998277657,
+      "checkpoint_replace": 0.5007174998172559,
+      "checkpoint_publication": 2.4546656999737024,
+      "attempt_serialization": 0.2480198068660684,
+      "attempt_python_fsync": 0.37978030019439757,
+      "attempt_replace": 0.2266335996100679,
+      "attempt_publication": 1.2555748999584466,
+      "output_serialization": 0.012818900111597031,
+      "output_python_fsync": 0.21826419985154644,
+      "output_replace": 0.14661400008480996,
+      "output_publication": 0.5927093004574999
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633850,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 15.489165446126483,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "f6075d1e4bc7987f366471f64b4d7886acc53603f1e4e69d71fea03e4f52820f",
+    "incremental_checkpoint": null,
+    "attempt_journal": null,
+    "checkpoint_store_initialization_seconds": 0.0,
+    "merge_seconds": 0.1110499000060372,
+    "analysis_seconds": 4.266568300023209,
+    "database_seconds": 0.02635919995373115,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 10.863329000014346,
+    "peak_rss_bytes": 100274176,
+    "storage_bytes": 1182849,
+    "status": "COMPLETED"
+  },
+  {
+    "variant": "original",
+    "requested_completions": 99,
+    "repeat": 6,
+    "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+    "planned_candidates": 33,
+    "planned_judges": 66,
+    "planned_semantics": 33,
+    "planned_jobs": 132,
+    "completed_candidates": 33,
+    "completed_judges": 66,
+    "completed_semantics": 33,
+    "completed_completions": 99,
+    "completed_jobs": 132,
+    "failed_jobs": 0,
+    "unknown_jobs": 0,
+    "pending_jobs": 0,
+    "blocked_jobs": 0,
+    "duplicate_successes": 0,
+    "provider_attempts": 99,
+    "scheduling_wall_seconds": 6.0470028999843635,
+    "initialization_seconds": 0.03190790000371635,
+    "callback_seconds": 1.4681778001249768,
+    "prepare_calls": 5544,
+    "prepare_seconds": 0.027102897933218628,
+    "components_seconds": {
+      "scheduler_hash_validation": 0.013929199776612222,
+      "checkpoint_serialization": 0.2635430002701469,
+      "checkpoint_python_fsync": 0.8502476011053659,
+      "checkpoint_replace": 0.5035294006229378,
+      "checkpoint_publication": 2.3103326002019458,
+      "attempt_serialization": 0.24695109948515892,
+      "attempt_python_fsync": 0.3686362002044916,
+      "attempt_replace": 0.22243350028293207,
+      "attempt_publication": 1.2058832006296143,
+      "output_serialization": 0.01814899971941486,
+      "output_python_fsync": 0.2215195006574504,
+      "output_replace": 0.1482799998484552,
+      "output_publication": 0.5904829997452907
+    },
+    "atomic_publications": {
+      "scheduler_hash_validation": 264,
+      "checkpoint_publication": 463,
+      "attempt_publication": 198,
+      "output_publication": 132
+    },
+    "serialized_publication_bytes": {
+      "checkpoint": 12832667,
+      "attempt": 5633542,
+      "output": 284308
+    },
+    "simulated_service_seconds": 24.75,
+    "simulated_quota_wait_seconds": 40.75,
+    "simulated_elapsed_seconds": 65.5,
+    "software_completions_per_second": 16.37174673758731,
+    "stopped": false,
+    "synthetic": true,
+    "hosted_calls": 0,
+    "harness_sha256": "f6075d1e4bc7987f366471f64b4d7886acc53603f1e4e69d71fea03e4f52820f",
+    "incremental_checkpoint": null,
+    "attempt_journal": null,
+    "checkpoint_store_initialization_seconds": 0.0,
+    "merge_seconds": 0.1004827999859117,
+    "analysis_seconds": 5.323085899988655,
+    "database_seconds": 0.028802999993786216,
+    "merged_records": 66,
+    "database_records": 66,
+    "end_to_end_wall_seconds": 11.563722399994731,
+    "peak_rss_bytes": 100265984,
+    "storage_bytes": 1182845,
+    "status": "COMPLETED"
+  },
+  {
+    "status": "PASS",
+    "scope": "Actual process exit/kill, filesystem fsync and SQLite WAL/FULL; no simulated power loss",
+    "compaction_scope": "Killed while TRUNCATE checkpoint was blocked by a reader; no claim about power-loss atomicity",
+    "scenarios": [
+      {
+        "phase": "after_reservation",
+        "status": "PASS",
+        "attempts": 2,
+        "blocked": 1,
+        "completed": 1,
+        "duplicates": 0,
+        "failed": 0,
+        "mock_dispatches": 1,
+        "pending": 0,
+        "planned": 3,
+        "quota_wait_seconds": 0.0,
+        "states": {
+          "BLOCKED_DEPENDENCY": 1,
+          "SUCCEEDED": 1,
+          "UNKNOWN_OUTCOME": 1
+        },
+        "unknown": 1
+      },
+      {
+        "phase": "after_dispatch",
+        "status": "PASS",
+        "attempts": 2,
+        "blocked": 1,
+        "completed": 1,
+        "duplicates": 0,
+        "failed": 0,
+        "mock_dispatches": 2,
+        "pending": 0,
+        "planned": 3,
+        "quota_wait_seconds": 0.0,
+        "states": {
+          "BLOCKED_DEPENDENCY": 1,
+          "SUCCEEDED": 1,
+          "UNKNOWN_OUTCOME": 1
+        },
+        "unknown": 1
+      },
+      {
+        "phase": "after_response",
+        "status": "PASS",
+        "attempts": 3,
+        "blocked": 0,
+        "completed": 3,
+        "duplicates": 0,
+        "failed": 0,
+        "mock_dispatches": 3,
+        "pending": 0,
+        "planned": 3,
+        "quota_wait_seconds": 0.0,
+        "states": {
+          "SUCCEEDED": 3
+        },
+        "unknown": 0
+      },
+      {
+        "phase": "during_transaction",
+        "status": "PASS",
+        "attempts": 3,
+        "blocked": 0,
+        "completed": 3,
+        "duplicates": 0,
+        "failed": 0,
+        "mock_dispatches": 3,
+        "pending": 0,
+        "planned": 3,
+        "quota_wait_seconds": 0.0,
+        "states": {
+          "SUCCEEDED": 3
+        },
+        "unknown": 0
+      },
+      {
+        "phase": "torn_journal",
+        "status": "PASS_FAIL_CLOSED",
+        "completed": 1,
+        "additional_dispatches": 0
+      },
+      {
+        "phase": "compaction",
+        "status": "PASS",
+        "attempts": 3,
+        "blocked": 0,
+        "completed": 3,
+        "duplicates": 0,
+        "failed": 0,
+        "mock_dispatches": 3,
+        "pending": 0,
+        "planned": 3,
+        "quota_wait_seconds": 0.0,
+        "states": {
+          "SUCCEEDED": 3
+        },
+        "unknown": 0
+      }
+    ],
+    "hosted_calls": 0
+  },
+  {
+    "task": "TASK11B",
+    "status": "COMPLETED_PRIMARY_TARGETS_LARGEST_BOUNDED",
+    "primary_targets_completed": true,
+    "largest_fully_completed_completions": 9999,
+    "hosted_LLM_calls": 0,
+    "institution_connections": 0,
+    "controlled_comparison": {
+      "repeats": [
+        5,
+        6
+      ],
+      "method": "Serial separate processes, alternated order, no concurrent benchmark/recovery/regression worker; identical harness/input/dependencies/mock/quota/failure-free pattern and filesystem",
+      "original_scheduler_median_seconds": 6.219283699989319,
+      "optimized_scheduler_median_seconds": 2.240372300002491,
+      "scheduler_speedup": 2.776004550664371,
+      "original_end_to_end_median_seconds": 11.213525700004539,
+      "optimized_end_to_end_median_seconds": 6.90801934999763,
+      "checkpoint_before_median_seconds": 2.382499150087824,
+      "checkpoint_after_median_seconds": 0.6820695495989639,
+      "checkpoint_reduction_fraction": 0.7137167710746837,
+      "original_completions_per_second": 15.918231869719985,
+      "optimized_completions_per_second": 44.189084108873296,
+      "both_sync_each_attempt_reservation_and_outcome": true,
+      "both_atomic_fsynced_result_files": true,
+      "sqlite_sync": "WAL + synchronous=FULL; commit timing includes C-level synchronization, not separately instrumented fsync",
+      "pilot_exclusions": "Repeats 1\u20134 retained as profiling/development data, some with overlapping verification I/O; not included in controlled medians."
+    },
+    "full_progression": [
+      {
+        "variant": "optimized",
+        "requested_completions": 99,
+        "repeat": 6,
+        "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+        "planned_candidates": 33,
+        "planned_judges": 66,
+        "planned_semantics": 33,
+        "planned_jobs": 132,
+        "completed_candidates": 33,
+        "completed_judges": 66,
+        "completed_semantics": 33,
+        "completed_completions": 99,
+        "completed_jobs": 132,
+        "failed_jobs": 0,
+        "unknown_jobs": 0,
+        "pending_jobs": 0,
+        "blocked_jobs": 0,
+        "duplicate_successes": 0,
+        "provider_attempts": 99,
+        "scheduling_wall_seconds": 2.266183900006581,
+        "initialization_seconds": 0.06802890001563355,
+        "callback_seconds": 0.6134999000350945,
+        "prepare_calls": 132,
+        "prepare_seconds": 0.0005258996970951557,
+        "components_seconds": {
+          "scheduler_hash_validation": 0.011966299498453736,
+          "other_serialization": 0.0070741004892624915,
+          "other_python_fsync": 0.26172759995097294,
+          "other_replace": 0.0018616999732330441,
+          "output_serialization": 0.012537200062070042,
+          "output_python_fsync": 0.3179695000872016,
+          "output_replace": 0.17546230013249442,
+          "output_publication": 0.7184767000144348
+        },
+        "atomic_publications": {
+          "scheduler_hash_validation": 264,
+          "output_publication": 132
+        },
+        "serialized_publication_bytes": {
+          "output": 284308
+        },
+        "simulated_service_seconds": 24.75,
+        "simulated_quota_wait_seconds": 40.75,
+        "simulated_elapsed_seconds": 65.5,
+        "software_completions_per_second": 43.685775015748945,
+        "stopped": false,
+        "synthetic": true,
+        "hosted_calls": 0,
+        "harness_sha256": "f6075d1e4bc7987f366471f64b4d7886acc53603f1e4e69d71fea03e4f52820f",
+        "incremental_checkpoint": {
+          "serialization_seconds": 0.03288350027287379,
+          "rows_written": 625,
+          "serialized_bytes": 112103,
+          "commit_including_sync_seconds": 0.6005593991139904,
+          "commits": 331,
+          "publication_seconds": 0.6734448993229307
+        },
+        "attempt_journal": {
+          "serialization_seconds": 0.019924499501939863,
+          "fsync_seconds": 0.2568229997414164,
+          "events": 198,
+          "bytes": 135925,
+          "publication_seconds": 0.469073100364767
+        },
+        "checkpoint_store_initialization_seconds": 0.0447400999837555,
+        "merge_seconds": 0.09958979999646544,
+        "analysis_seconds": 4.469184499990661,
+        "database_seconds": 0.02388639998389408,
+        "merged_records": 66,
+        "database_records": 66,
+        "end_to_end_wall_seconds": 6.937861900019925,
+        "peak_rss_bytes": 99815424,
+        "storage_bytes": 5382897,
+        "status": "COMPLETED"
+      },
+      {
+        "variant": "optimized",
+        "requested_completions": 999,
+        "repeat": 1,
+        "input_sha256": "fc37c1625dc41b3740f6d90f82dbfcab0ab482d8d23c6bb5dd747392bed5287d",
+        "planned_candidates": 333,
+        "planned_judges": 666,
+        "planned_semantics": 333,
+        "planned_jobs": 1332,
+        "completed_candidates": 333,
+        "completed_judges": 666,
+        "completed_semantics": 333,
+        "completed_completions": 999,
+        "completed_jobs": 1332,
+        "failed_jobs": 0,
+        "unknown_jobs": 0,
+        "pending_jobs": 0,
+        "blocked_jobs": 0,
+        "duplicate_successes": 0,
+        "provider_attempts": 999,
+        "scheduling_wall_seconds": 21.012945999973454,
+        "initialization_seconds": 0.3159499000175856,
+        "callback_seconds": 6.150886500254273,
+        "prepare_calls": 1332,
+        "prepare_seconds": 0.0036488010664470494,
+        "components_seconds": {
+          "other_serialization": 0.1855292017571628,
+          "other_python_fsync": 2.8764248013030738,
+          "other_replace": 0.0019528999691829085,
+          "output_serialization": 0.11409769899910316,
+          "output_python_fsync": 3.0445352994138375,
+          "output_replace": 1.6329620000324212,
+          "output_publication": 6.606885200715624
+        },
+        "atomic_publications": {
+          "output_publication": 1332
+        },
+        "serialized_publication_bytes": {
+          "output": 2871648
+        },
+        "simulated_service_seconds": 249.75,
+        "simulated_quota_wait_seconds": 415.75,
+        "simulated_elapsed_seconds": 665.5,
+        "software_completions_per_second": 47.54211998647225,
+        "stopped": false,
+        "synthetic": true,
+        "hosted_calls": 0,
+        "harness_sha256": "435709970505e322a0b6621762875544204d32a62d0b7d4a767e07e49da354a4",
+        "incremental_checkpoint": {
+          "serialization_seconds": 0.27443100145319477,
+          "rows_written": 6325,
+          "serialized_bytes": 1143826,
+          "commit_including_sync_seconds": 6.010269199963659,
+          "commits": 3331,
+          "publication_seconds": 6.6540701006306335
+        },
+        "attempt_journal": {
+          "serialization_seconds": 0.18620840104995295,
+          "fsync_seconds": 2.88803590007592,
+          "events": 1998,
+          "bytes": 1377478,
+          "publication_seconds": 4.872623301751446
+        },
+        "merge_seconds": 0.38842319999821484,
+        "analysis_seconds": 3.4524880000390112,
+        "database_seconds": 0.1252109999768436,
+        "merged_records": 666,
+        "database_records": 666,
+        "end_to_end_wall_seconds": 25.121364899969194,
+        "peak_rss_bytes": 110800896,
+        "storage_bytes": 15817321,
+        "status": "COMPLETED"
+      },
+      {
+        "variant": "optimized",
+        "requested_completions": 9999,
+        "repeat": 1,
+        "input_sha256": "0b6b22f57c58ab112af52b272bbda62710117314f264d3ffdc00dd396e3004e9",
+        "planned_candidates": 3333,
+        "planned_judges": 6666,
+        "planned_semantics": 3333,
+        "planned_jobs": 13332,
+        "completed_candidates": 3333,
+        "completed_judges": 6666,
+        "completed_semantics": 3333,
+        "completed_completions": 9999,
+        "completed_jobs": 13332,
+        "failed_jobs": 0,
+        "unknown_jobs": 0,
+        "pending_jobs": 0,
+        "blocked_jobs": 0,
+        "duplicate_successes": 0,
+        "provider_attempts": 9999,
+        "scheduling_wall_seconds": 226.61337610002374,
+        "initialization_seconds": 2.6122145000263117,
+        "callback_seconds": 64.42944660171634,
+        "prepare_calls": 13332,
+        "prepare_seconds": 0.05174810206517577,
+        "components_seconds": {
+          "other_serialization": 1.9775374105665833,
+          "other_python_fsync": 31.683333794178907,
+          "other_replace": 0.0021141000324860215,
+          "output_serialization": 1.1815141018014401,
+          "output_python_fsync": 31.906401599000674,
+          "output_replace": 16.788323196175043,
+          "output_publication": 68.42079839878716
+        },
+        "atomic_publications": {
+          "output_publication": 13332
+        },
+        "serialized_publication_bytes": {
+          "output": 28768890
+        },
+        "simulated_service_seconds": 2499.75,
+        "simulated_quota_wait_seconds": 4165.75,
+        "simulated_elapsed_seconds": 6665.5,
+        "software_completions_per_second": 44.12360899467202,
+        "stopped": false,
+        "synthetic": true,
+        "hosted_calls": 0,
+        "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+        "incremental_checkpoint": {
+          "serialization_seconds": 2.915147300634999,
+          "rows_written": 63325,
+          "serialized_bytes": 11554149,
+          "commit_including_sync_seconds": 66.65482838923344,
+          "commits": 33331,
+          "publication_seconds": 74.09239579376299
+        },
+        "attempt_journal": {
+          "serialization_seconds": 1.824979507829994,
+          "fsync_seconds": 31.835215707018506,
+          "events": 19998,
+          "bytes": 13847140,
+          "publication_seconds": 51.51761800277745
+        },
+        "merge_seconds": 3.3137177000171505,
+        "analysis_seconds": 3.4655324000050314,
+        "database_seconds": 1.1980770000373013,
+        "merged_records": 6666,
+        "database_records": 6666,
+        "end_to_end_wall_seconds": 235.29103570000734,
+        "peak_rss_bytes": 212815872,
+        "storage_bytes": 122663365,
+        "status": "COMPLETED"
+      },
+      {
+        "variant": "optimized",
+        "requested_completions": 49998,
+        "repeat": 1,
+        "input_sha256": "610a8f3dd080d172b233d8b8ddee3400fbdea60c1d7e07b36a12cfa1b1a07f81",
+        "planned_candidates": 16666,
+        "planned_judges": 33332,
+        "planned_semantics": 16666,
+        "planned_jobs": 66664,
+        "completed_candidates": 3364,
+        "completed_judges": 3364,
+        "completed_semantics": 3364,
+        "completed_completions": 6728,
+        "completed_jobs": 10092,
+        "failed_jobs": 0,
+        "unknown_jobs": 0,
+        "pending_jobs": 16666,
+        "blocked_jobs": 39906,
+        "duplicate_successes": 0,
+        "provider_attempts": 6728,
+        "scheduling_wall_seconds": 180.03124829998706,
+        "initialization_seconds": 13.542287899996154,
+        "callback_seconds": 44.3753407013719,
+        "prepare_calls": 26758,
+        "prepare_seconds": 0.09859959897585213,
+        "components_seconds": {
+          "other_serialization": 3.0963955992483534,
+          "other_python_fsync": 20.366682494292036,
+          "other_replace": 0.0014393999590538442,
+          "output_serialization": 0.9315288011566736,
+          "output_python_fsync": 18.346396398439538,
+          "output_replace": 11.310183099005371,
+          "output_publication": 45.4499081975664
+        },
+        "atomic_publications": {
+          "output_publication": 10092
+        },
+        "serialized_publication_bytes": {
+          "output": 21262308
+        },
+        "simulated_service_seconds": 1682.0,
+        "simulated_quota_wait_seconds": 1682.0,
+        "simulated_elapsed_seconds": 3364.0,
+        "software_completions_per_second": 37.37129005954065,
+        "stopped": true,
+        "synthetic": true,
+        "hosted_calls": 0,
+        "harness_sha256": "94a40d60503df6c637de2056311fd542458c47713dedfadc939a908e1d6da9d8",
+        "incremental_checkpoint": {
+          "serialization_seconds": 5.56795159925241,
+          "rows_written": 163604,
+          "serialized_bytes": 23827818,
+          "commit_including_sync_seconds": 45.189954500237945,
+          "commits": 23552,
+          "publication_seconds": 59.335012903786264
+        },
+        "attempt_journal": {
+          "serialization_seconds": 1.3101126958499663,
+          "fsync_seconds": 20.465391297941096,
+          "events": 13456,
+          "bytes": 9317508,
+          "publication_seconds": 34.47807850287063
+        },
+        "merge_seconds": 1.7028400999843143,
+        "analysis_seconds": 3.351987400033977,
+        "database_seconds": 0.5719874000060372,
+        "merged_records": 3364,
+        "database_records": 3364,
+        "end_to_end_wall_seconds": 186.15536869998323,
+        "peak_rss_bytes": 226590720,
+        "storage_bytes": 116248216,
+        "status": "BOUNDED_STOP"
+      }
+    ],
+    "root_profile": {
+      "variant": "original",
+      "requested_completions": 99,
+      "repeat": 1,
+      "input_sha256": "424fdc5bf0106bc7b0e37a50842583c9a2671e7dfd53c7d22c2df896ec017aca",
+      "planned_candidates": 33,
+      "planned_judges": 66,
+      "planned_semantics": 33,
+      "planned_jobs": 132,
+      "completed_candidates": 33,
+      "completed_judges": 66,
+      "completed_semantics": 33,
+      "completed_completions": 99,
+      "completed_jobs": 132,
+      "failed_jobs": 0,
+      "unknown_jobs": 0,
+      "pending_jobs": 0,
+      "blocked_jobs": 0,
+      "duplicate_successes": 0,
+      "provider_attempts": 99,
+      "scheduling_wall_seconds": 5.341205899952911,
+      "initialization_seconds": 0.031923600006848574,
+      "callback_seconds": 1.478715299628675,
+      "prepare_calls": 5544,
+      "prepare_seconds": 0.011139602691400796,
+      "components_seconds": {
+        "checkpoint_serialization": 0.26860639947699383,
+        "checkpoint_python_fsync": 0.7968991001253016,
+        "checkpoint_replace": 0.5491800006129779,
+        "checkpoint_publication": 2.4094691003556363,
+        "attempt_serialization": 0.24562289653113112,
+        "attempt_python_fsync": 0.35146089957561344,
+        "attempt_replace": 0.22312819957733154,
+        "attempt_publication": 1.216935399977956,
+        "output_serialization": 0.011728099954780191,
+        "output_python_fsync": 0.22973090037703514,
+        "output_replace": 0.14261000009719282,
+        "output_publication": 0.6102004004642367
+      },
+      "atomic_publications": {
+        "checkpoint_publication": 463,
+        "attempt_publication": 198,
+        "output_publication": 132
+      },
+      "serialized_publication_bytes": {
+        "checkpoint": 12832667,
+        "attempt": 5633066,
+        "output": 284308
+      },
+      "simulated_service_seconds": 24.75,
+      "simulated_quota_wait_seconds": 40.75,
+      "simulated_elapsed_seconds": 65.5,
+      "software_completions_per_second": 18.535140163923057,
+      "stopped": false,
+      "synthetic": true,
+      "hosted_calls": 0,
+      "merge_seconds": 0.08192520000739023,
+      "analysis_seconds": 3.651055100024678,
+      "database_seconds": 0.026565500011201948,
+      "merged_records": 66,
+      "database_records": 66,
+      "end_to_end_wall_seconds": 9.162541199999396,
+      "peak_rss_bytes": 100540416,
+      "storage_bytes": 1182845,
+      "status": "COMPLETED"
+    },
+    "process_recovery": {
+      "status": "PASS",
+      "scope": "Actual process exit/kill, filesystem fsync and SQLite WAL/FULL; no simulated power loss",
+      "compaction_scope": "Killed while TRUNCATE checkpoint was blocked by a reader; no claim about power-loss atomicity",
+      "scenarios": [
+        {
+          "phase": "after_reservation",
+          "status": "PASS",
+          "attempts": 2,
+          "blocked": 1,
+          "completed": 1,
+          "duplicates": 0,
+          "failed": 0,
+          "mock_dispatches": 1,
+          "pending": 0,
+          "planned": 3,
+          "quota_wait_seconds": 0.0,
+          "states": {
+            "BLOCKED_DEPENDENCY": 1,
+            "SUCCEEDED": 1,
+            "UNKNOWN_OUTCOME": 1
+          },
+          "unknown": 1
+        },
+        {
+          "phase": "after_dispatch",
+          "status": "PASS",
+          "attempts": 2,
+          "blocked": 1,
+          "completed": 1,
+          "duplicates": 0,
+          "failed": 0,
+          "mock_dispatches": 2,
+          "pending": 0,
+          "planned": 3,
+          "quota_wait_seconds": 0.0,
+          "states": {
+            "BLOCKED_DEPENDENCY": 1,
+            "SUCCEEDED": 1,
+            "UNKNOWN_OUTCOME": 1
+          },
+          "unknown": 1
+        },
+        {
+          "phase": "after_response",
+          "status": "PASS",
+          "attempts": 3,
+          "blocked": 0,
+          "completed": 3,
+          "duplicates": 0,
+          "failed": 0,
+          "mock_dispatches": 3,
+          "pending": 0,
+          "planned": 3,
+          "quota_wait_seconds": 0.0,
+          "states": {
+            "SUCCEEDED": 3
+          },
+          "unknown": 0
+        },
+        {
+          "phase": "during_transaction",
+          "status": "PASS",
+          "attempts": 3,
+          "blocked": 0,
+          "completed": 3,
+          "duplicates": 0,
+          "failed": 0,
+          "mock_dispatches": 3,
+          "pending": 0,
+          "planned": 3,
+          "quota_wait_seconds": 0.0,
+          "states": {
+            "SUCCEEDED": 3
+          },
+          "unknown": 0
+        },
+        {
+          "phase": "torn_journal",
+          "status": "PASS_FAIL_CLOSED",
+          "completed": 1,
+          "additional_dispatches": 0
+        },
+        {
+          "phase": "compaction",
+          "status": "PASS",
+          "attempts": 3,
+          "blocked": 0,
+          "completed": 3,
+          "duplicates": 0,
+          "failed": 0,
+          "mock_dispatches": 3,
+          "pending": 0,
+          "planned": 3,
+          "quota_wait_seconds": 0.0,
+          "states": {
+            "SUCCEEDED": 3
+          },
+          "unknown": 0
+        }
+      ],
+      "hosted_calls": 0
+    },
+    "resume": [
+      {
+        "target": 9999,
+        "status": "PASS",
+        "loaded_successful_jobs": 13332,
+        "preserved_provider_attempts": 9999,
+        "new_provider_dispatches": 0,
+        "ledger_loading_seconds": 1.7539193999837153,
+        "checkpoint_result_validation_loading_seconds": 13.957040500012226,
+        "resume_boundary_seconds": 0.15607189998263493,
+        "scope": "Completed run reuses every success; bounded partial run loads exact successes then stops before new preparation"
+      }
+    ],
+    "http": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "LIVE disabled; no transformer startup",
+          "passed": true
+        },
+        {
+          "name": "Sheshnag information remains local and deferred",
+          "passed": true
+        },
+        {
+          "name": "Canonical 200 actual records preserved",
+          "passed": true
+        },
+        {
+          "name": "New persistence completes three jobs/two attempts",
+          "passed": true
+        },
+        {
+          "name": "Foreground status remains queryable during execution",
+          "passed": true
+        },
+        {
+          "name": "Existing sanitized execution logs retained",
+          "passed": true
+        },
+        {
+          "name": "Result retrieval preserves synthetic provenance",
+          "passed": true
+        },
+        {
+          "name": "Completed resume repeats no successes/attempts",
+          "passed": true
+        },
+        {
+          "name": "Checkpoint v2 and attempt event journal used",
+          "passed": true
+        }
+      ],
+      "requests": [
+        {
+          "path": "/health",
+          "status": 200,
+          "ms": 171.83000000659376
+        },
+        {
+          "path": "/providers/sheshnag",
+          "status": 200,
+          "ms": 5.3094999748282135
+        },
+        {
+          "path": "/experiments/task05/results?limit=100",
+          "status": 200,
+          "ms": 112.75089997798204
+        },
+        {
+          "path": "/experiments",
+          "status": 201,
+          "ms": 212.89439999964088
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 440.57999999495223
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 58.958299981895834
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 29.579099966213107
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 28.099300048779696
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 25.925600028131157
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.11599999666214
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.812700004782528
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 25.913899997249246
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 50.54660001769662
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 28.79650000249967
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 32.19209995586425
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 26.274000003468245
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 34.541199973318726
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.731700002215803
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 28.62330002244562
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 65.14020002214238
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 34.57299998262897
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 29.049300006590784
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.25190001586452
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.823099999688566
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.473799959290773
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 26.031200017314404
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 22.418800042942166
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 24.635799985844642
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 27.62719994643703
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 28.00529997330159
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 18.612999992910773
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.562999966088682
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 33.7747999583371
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 36.708999949041754
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.534300012513995
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.43900001142174
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 87.6628999831155
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 26.299400022253394
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 48.1533000129275
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 31.262300035450608
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 26.71649999683723
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.128799977712333
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 22.218699974473566
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 20.45630000066012
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 27.699600032065064
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 30.44110001064837
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 46.59220000030473
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 23.764399986248463
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 22.255699965171516
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 31.923600006848574
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 36.00459999870509
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 33.46459998283535
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 25.109899987000972
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 66.00970000727102
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 30.724400014150888
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 172.55519999889657
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 113.02439996507019
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 96.48920001927763
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 85.57970001129434
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 29.97460000915453
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 140.90360002592206
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 110.18479999620467
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 19.494400010444224
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/run",
+          "status": 200,
+          "ms": 4713.716299971566
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 147.8574999491684
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 32.418299990240484
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/logs",
+          "status": 200,
+          "ms": 8.355700003448874
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/results",
+          "status": 200,
+          "ms": 26.127699995413423
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/metrics",
+          "status": 200,
+          "ms": 26.099400012753904
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/resume",
+          "status": 200,
+          "ms": 92.17069996520877
+        },
+        {
+          "path": "/experiments/api_checkpoint_task11b/status",
+          "status": 200,
+          "ms": 35.61650001211092
+        }
+      ],
+      "foreground_status_observations": 60,
+      "final_status": {
+        "experiment_id": "api_checkpoint_task11b",
+        "config_fingerprint": "945d0575929c0d3ef509709f694c30f731dbaa14aa438dd4a693423ad23a0572",
+        "lifecycle": "COMPLETED",
+        "foreground_active": false,
+        "jobs": {
+          "planned": 3,
+          "completed": 3,
+          "pending": 0,
+          "failed": 0,
+          "blocked": 0,
+          "unknown": 0,
+          "states": {
+            "SUCCEEDED": 3
+          },
+          "quota_wait_seconds": 0.0
+        },
+        "attempts": 2,
+        "unknown_outcomes": 0,
+        "quota_wait_scope": "SIMULATED_FOR_MOCK",
+        "recovery_required": false,
+        "provenance": {
+          "execution_kind": "MOCK",
+          "experiment_mode": "EXPLORATORY_UNREVIEWED",
+          "synthetic": true,
+          "reference_status": "MOCK_ONLY",
+          "human_correctness_labels": "UNAVAILABLE",
+          "validated_judge_failure": false,
+          "limitations": [
+            "Deterministic mocked provider/encoder outputs; not research evidence."
+          ]
+        }
+      },
+      "hosted_calls": 0,
+      "institution_calls": 0,
+      "scope": "Actual localhost HTTP against isolated SQL copy; one explicit MOCK execution and completed resume"
+    },
+    "verification": {
+      "backend_passed": 429,
+      "backend_skipped": 1,
+      "backend_cases": 430,
+      "all_413_prior_cases_preserved": true,
+      "regression_runs": 1,
+      "regression_seconds": 135.278,
+      "targeted_prior_cases_passed": 81,
+      "new_durability_cases_passed": 17,
+      "frontend_tests_passed": 14,
+      "frontend_reused": true,
+      "frontend_build_reused_and_hash_verified": true,
+      "frontend_source_unchanged": true,
+      "sheshnag_source_unchanged": true,
+      "protected_historical_files": 900,
+      "unchanged_critical_sources": [
+        "Scripts/sheshnag.py",
+        "Scripts/sheshnag_cli.py",
+        "Scripts/sheshnag_experiment.py",
+        "Scripts/prompts.py",
+        "Scripts/api.py",
+        "Scripts/run_models.py",
+        "Scripts/run_judge.py",
+        "Scripts/compute_similarity.py",
+        "Scripts/merge_results.py",
+        "Scripts/identity.py",
+        "backend/schema.sql",
+        "requirements-lock-windows-cpu.txt",
+        "frontend/package-lock.json",
+        "frontend/src/App.tsx",
+        "frontend/src/api.test.ts",
+        "frontend/src/api.ts",
+        "frontend/src/hooks.ts",
+        "frontend/src/main.tsx",
+        "frontend/src/math.test.ts",
+        "frontend/src/math.ts",
+        "frontend/src/research.tsx",
+        "frontend/src/style.css",
+        "frontend/src/ui.tsx",
+        "frontend/src/workspace.tsx"
+      ],
+      "unchanged_common_scientific_and_atomic_functions": [
+        "serialized",
+        "atomic_jsonl",
+        "case_contract",
+        "result_contract",
+        "validate_identity"
+      ]
+    },
+    "environment": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "python": "3.12.10",
+      "filesystem": "Project-local B:/MLSE NTFS workspace; same location before/after"
+    },
+    "remaining_limitations": [
+      "49,998 plan stopped at 180-second scheduling bound; 6,728 provider-like outputs and 10,092 core successes, not a completed 49,998 experiment.",
+      "Bulk reload of the 66,664-job partial plan was stopped when per-result file opens/validation became slow. Saved state/results remain private and preserved; no new dispatch was permitted.",
+      "Full 9,999 run reload passed: 13,332 successful cached jobs, 9,999 preserved attempts, zero new dispatches.",
+      "Process interruption/rollback/corruption/blocked WAL compaction tested; no hardware power-loss guarantee.",
+      "Corrupt/truncated attempt journals fail closed and require explicit operator reconciliation; they are not silently repaired.",
+      "Legacy v1 checkpoints/ledgers remain writable in their original full-snapshot format; new files use v2. No historical migration was performed.",
+      "Readiness grouping applies only to exact QuotaGovernor model/reservation-amount equivalence; other governors fall back to individual groups.",
+      "Some progressive runs overlapped bounded test/recovery activity; only repeats 5/6 support controlled speedup. Few sizes/repetitions do not establish asymptotic complexity.",
+      "Reported stage wall excludes interpreter startup and final connection-close/report printing; SQLite FULL commits are durable before those boundaries.",
+      "RSS is process-lifetime peak including imports/analysis. Storage includes working files and live WAL before close, not archive size.",
+      "Append-only attempt journals retain both reservation/outcome events and are capped at 256 MiB; no unsafe journal truncation/compaction is performed.",
+      "Per-result atomic fsync/replace, per-attempt fsync and SQLite commits remain measurable bottlenecks; initialization/cache validation also grows with planned size.",
+      "Synthetic semantic outputs are not transformer inference; simulated quota/provider time is not physical elapsed time.",
+      "Large database HTTP benchmarks, GPU benchmarks and all Sheshnag remote operations were not repeated."
+    ]
+  }
+]

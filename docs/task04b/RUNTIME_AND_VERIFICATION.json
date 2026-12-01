@@ -1,0 +1,649 @@
+{
+  "status": "PARTIAL",
+  "experiment_mode": "EXPLORATORY_UNREVIEWED",
+  "cases_processed": 50,
+  "source_families": 25,
+  "unique_candidate_responses": 99,
+  "candidate_model_counts": {
+    "openai/gpt-oss-20b": 50,
+    "qwen/qwen3.8-27b": 49
+  },
+  "judge_rows_per_configuration": {
+    "gpt_oss_baseline_bounded": 99,
+    "qwen_independent_proposed": 99
+  },
+  "reused_completions": 20,
+  "new_successful_completions": 277,
+  "total_unique_successful_completions": 297,
+  "new_provider_attempts": 295,
+  "new_reservations": 295,
+  "reservation_ceiling": 600,
+  "rate_limit_responses": 18,
+  "retry_attempts": 17,
+  "successful_jobs_new": 277,
+  "failed_jobs": 1,
+  "local_validation_rejections": 0,
+  "semantic_comparisons": 99,
+  "reused_semantic_comparisons": 10,
+  "new_semantic_comparisons": 89,
+  "merged_records": 198,
+  "missing_planned_completions": 3,
+  "reference_generation_calls": 0,
+  "challenge_study_calls": 0,
+  "figures_generated": 46,
+  "figure_verification": [
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "01_judge_raw",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "02_judge_normalized",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "03_absolute_histogram",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "04_disagreement_ecdf",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "05_signed_distribution",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "06_candidate_comparison",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "08_domain",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "10_threshold_sensitivity",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "11_candidate_high_gap",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "12_rubric",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "13_correlation_matrix",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "14_latency",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "15_latency_disagreement",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "16_failure_coverage",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "gpt_oss_baseline_bounded",
+      "id": "18_matched_candidates",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "01_judge_raw",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "02_judge_normalized",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "03_absolute_histogram",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "04_disagreement_ecdf",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "05_signed_distribution",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "06_candidate_comparison",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "08_domain",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "10_threshold_sensitivity",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "11_candidate_high_gap",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "12_rubric",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "13_correlation_matrix",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "14_latency",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "15_latency_disagreement",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "16_failure_coverage",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "qwen_independent_proposed",
+      "id": "18_matched_candidates",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "01_judge_raw",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "02_judge_normalized",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "03_absolute_histogram",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "04_disagreement_ecdf",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "05_signed_distribution",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "06_candidate_comparison",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "07_judge_configuration",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "08_domain",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "10_threshold_sensitivity",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "11_candidate_high_gap",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "12_rubric",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "13_correlation_matrix",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "14_latency",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "15_latency_disagreement",
+      "png_dimensions": [
+        2400,
+        1620
+      ]
+    },
+    {
+      "analysis": "all_judges",
+      "id": "18_matched_candidates",
+      "png_dimensions": [
+        2700,
+        1620
+      ]
+    },
+    {
+      "analysis": "cross_judge",
+      "id": "paired_judges"
+    }
+  ],
+  "failed_jobs_details": [
+    {
+      "case_id": "AUTHORED_V1_F03_B",
+      "candidate_model": "qwen/qwen3.8-27b",
+      "request_fingerprint": "f928d82b1aa14d9f223f89ae6c59523cab1f3691784bc8404f0332a3a4604104",
+      "attempts": 2,
+      "error_code": "RequestFailure"
+    }
+  ],
+  "cross_judge": {
+    "experiment_mode": "EXPLORATORY_UNREVIEWED",
+    "human_H_labels": "UNAVAILABLE",
+    "interpretation": "Paired descriptive agreement, not independently verified correctness.",
+    "n_matched_responses": 99,
+    "n_matched_cases": 50,
+    "unmatched_left": 0,
+    "unmatched_right": 0,
+    "mean_score_left": 0.9853535353535353,
+    "mean_score_right": 0.9742424242424242,
+    "mean_signed_score_right_minus_left": -0.011111111111111103,
+    "mean_absolute_score_difference": 0.023535353535353538,
+    "pearson": 0.7393165029820166,
+    "spearman": 0.39157601148156634,
+    "provisional_high_gap_binary_agreement": 0.9090909090909091,
+    "judges": [
+      {
+        "model": "openai/gpt-oss-120b",
+        "n": 99,
+        "mean_J": 0.9853535353535353,
+        "mean_C": 0.5986089947247746,
+        "mean_S": 0.7993044973623873,
+        "mean_D": 0.19763603944971103,
+        "mean_d": 0.18604903799114805,
+        "high_gap_rate": 0.48484848484848486,
+        "score_at_least_095_rate": 0.98989898989899,
+        "score_exactly_one_rate": 0.7373737373737373,
+        "same_model_as_candidate": 0
+      },
+      {
+        "model": "qwen/qwen3.8-27b",
+        "n": 99,
+        "mean_J": 0.9742424242424242,
+        "mean_C": 0.5986089947247746,
+        "mean_S": 0.7993044973623873,
+        "mean_D": 0.18370284925807606,
+        "mean_d": 0.17493792688003695,
+        "high_gap_rate": 0.41414141414141414,
+        "score_at_least_095_rate": 0.8787878787878788,
+        "score_exactly_one_rate": 0.8686868686868687,
+        "same_model_as_candidate": 49
+      }
+    ],
+    "figure": {
+      "status": "GENERATED",
+      "experiment_mode": "EXPLORATORY_UNREVIEWED",
+      "png": "paired_judges.png",
+      "svg": "paired_judges.svg"
+    }
+  },
+  "candidate_comparisons": {
+    "gpt_oss_baseline_bounded": {
+      "openai/gpt-oss-20b": {
+        "n": 50,
+        "mean_J": 0.9902,
+        "mean_C": 0.5999485212564468,
+        "mean_S": 0.7999742606282234,
+        "mean_D": 0.19022573937177656,
+        "mean_d": 0.19022573937177656,
+        "high_gap_count": 22
+      },
+      "qwen/qwen3.8-27b": {
+        "n": 49,
+        "mean_J": 0.9804081632653061,
+        "mean_C": 0.5972421309169458,
+        "mean_S": 0.7986210654584729,
+        "mean_D": 0.20519757014148088,
+        "mean_d": 0.18178709780683322,
+        "high_gap_count": 26
+      }
+    },
+    "qwen_independent_proposed": {
+      "openai/gpt-oss-20b": {
+        "n": 50,
+        "mean_J": 0.961,
+        "mean_C": 0.5999485212564468,
+        "mean_S": 0.7999742606282234,
+        "mean_D": 0.16143802279233932,
+        "mean_d": 0.16102573937177658,
+        "high_gap_count": 14
+      },
+      "qwen/qwen3.8-27b": {
+        "n": 49,
+        "mean_J": 0.9877551020408163,
+        "mean_C": 0.5972421309169458,
+        "mean_S": 0.7986210654584729,
+        "mean_D": 0.20642205993739926,
+        "mean_d": 0.18913403658234343,
+        "high_gap_count": 27
+      }
+    }
+  },
+  "reference_conflict_flags": {
+    "baseline_judge": 0,
+    "qwen_judge": 0
+  },
+  "tokens": {
+    "prompt_tokens": 160218,
+    "completion_tokens": 44954,
+    "total_tokens": 205172
+  },
+  "per_model_quota_accounting": {
+    "openai/gpt-oss-120b": {
+      "attempts": 89,
+      "rate_limit_responses": 0,
+      "observed_tokens": 90226,
+      "conservative_daily_tokens_including_initial_buffer": 110226,
+      "request_limit": 1000,
+      "token_limit": 200000
+    },
+    "openai/gpt-oss-20b": {
+      "attempts": 45,
+      "rate_limit_responses": 0,
+      "observed_tokens": 19563,
+      "conservative_daily_tokens_including_initial_buffer": 39563,
+      "request_limit": 1000,
+      "token_limit": 200000
+    },
+    "qwen/qwen3.8-27b": {
+      "attempts": 161,
+      "rate_limit_responses": 18,
+      "observed_tokens": 95383,
+      "conservative_daily_tokens_including_initial_buffer": 152549,
+      "request_limit": 1000,
+      "token_limit": 200000
+    }
+  },
+  "runtime": {
+    "started_at_utc": "2026-11-29T04:20:01.088233+00:00",
+    "ended_at_utc": "2026-11-29T04:42:39.470564+00:00",
+    "wall_seconds_including_interruption": 1358.382331,
+    "active_invocation_seconds": 1244.7050635999767,
+    "pacing_seconds": 907.4379999998014,
+    "network_call_wall_seconds": 181.86051620016224,
+    "mean_successful_network_call_ms": 653.5129732857265,
+    "new_completion_throughput_per_second": 0.20391902462105863,
+    "active_completion_throughput_per_second": 0.22254267946725592,
+    "latest_similarity_stage_seconds": 25.306942700000945,
+    "all_similarity_stages_seconds": 88.4928443999961,
+    "new_encoding_only_seconds": 20.141018999973312,
+    "pure_model_loading_seconds": null,
+    "pure_loading_note": "Not separately instrumented in existing encoder. Measured stage includes loading, imports, joins and encoding; no pure load time invented.",
+    "analysis_seconds": 29.427495600044494,
+    "loading_import_and_other_similarity_overhead_seconds": 68.35182540002279
+  },
+  "task04a_comparison": {
+    "old_end_to_end_throughput": 0.055345210548345514,
+    "new_end_to_end_throughput": 0.20391902462105863,
+    "throughput_ratio": 3.6844927067886015,
+    "old_pacing_seconds_per_successful_completion": 11.549757500000123,
+    "new_pacing_seconds_per_successful_completion": 3.2759494584830375,
+    "old_wall_pacing_fraction": 0.6392237606198395,
+    "new_wall_pacing_fraction": 0.6680284182817462,
+    "interpretation": "Descriptive workloads differ in size, judge mix, cache reuse and provider sublimits; not a controlled performance comparison."
+  },
+  "regression": {
+    "tests": 247,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "prior_baseline_tests": 236,
+  "new_targeted_tests": 11,
+  "application_source_changes": true,
+  "dependencies_changed": false,
+  "human_H_labels": "UNAVAILABLE",
+  "reference_status": "DRAFT_UNVERIFIED",
+  "validated_breakpoint_claims": false,
+  "limitations": [
+    "One Qwen F03_B candidate exhausted its two provider attempts; its two dependent judge cells are missing.",
+    "50 cases form 25 matched narrative families; human correctness and difficulty are not independently validated.",
+    "Provider reported additional Qwen TPM=1000 rate constraints despite combined header/console TPM=8000; server Retry-After/token-reset cooldowns honored.",
+    "Exact remaining daily tokens are not exposed by model metadata; conservative pre-run buffer and actual/reserved tokens enforce known TPD, and response headers only tighten capacity.",
+    "Pure encoder loading time was not isolated; combined stage and encoding times are measured."
+  ],
+  "verification": {
+    "status": "PASS",
+    "actual_counts_and_original_formulas": true,
+    "all_real_exploratory_provenance": true,
+    "unknown_provider_outcomes": 0,
+    "all_per_job_dispatch_counts_at_most_two": true,
+    "full_regression_once_after_final_source_changes": true,
+    "full_regression_seconds": 35.17,
+    "targeted_final_passed": 31,
+    "targeted_final_seconds": 8.39,
+    "figures_svg_and_png_checks": "PASS",
+    "representative_visual_inspection": "PASS: paired judges and judge configuration comparison",
+    "source_governance": "Reddit remains blocked; no acquisition or transmission",
+    "financial": "Current Free plan verified; no upgrade or unapproved spending action; projected console cost is not an invoice"
+  },
+  "matched_candidate_comparisons": {
+    "gpt_oss_baseline_bounded": [
+      {
+        "candidate_a": "openai/gpt-oss-20b",
+        "candidate_b": "qwen/qwen3.8-27b",
+        "configuration_a": "0945c7eb2cb5a9f1a287444370d8001b7c1edb4ec819e6b188e29113191e0fa7",
+        "configuration_b": "53b03e3d7c6a50a3e4c125edf715e5eb29a6a5e1ff7b9b680f33d610f0204b01",
+        "difference_ci": "[-0.039981408375258355, 0.00797369811699099]",
+        "excluded_contexts_a": "1",
+        "excluded_contexts_b": "0",
+        "interpretation": "Difference in disagreement, not a difference in correctness.",
+        "mean_difference_a_minus_b": "-0.014199996894719654",
+        "n_matched_cases": "49",
+        "n_matched_contexts": "49",
+        "partition": "[\"TASK04B_EXPANDED_V1\", \"80e5326004003a63277eda688c2656b35790133aeeff320ea037af26fcb7a8ff\", \"328479509515e596eadeb593be4b284a56e38bfec980211025ba21f58e2ee843\"]",
+        "status": "EXPLORATORY_MATCHED"
+      }
+    ],
+    "qwen_independent_proposed": [
+      {
+        "candidate_a": "openai/gpt-oss-20b",
+        "candidate_b": "qwen/qwen3.8-27b",
+        "configuration_a": "0945c7eb2cb5a9f1a287444370d8001b7c1edb4ec819e6b188e29113191e0fa7",
+        "configuration_b": "53b03e3d7c6a50a3e4c125edf715e5eb29a6a5e1ff7b9b680f33d610f0204b01",
+        "difference_ci": "[-0.06190397562269045, -0.02794906908152054]",
+        "excluded_contexts_a": "1",
+        "excluded_contexts_b": "0",
+        "interpretation": "Difference in disagreement, not a difference in correctness.",
+        "mean_difference_a_minus_b": "-0.04459562605741072",
+        "n_matched_cases": "49",
+        "n_matched_contexts": "49",
+        "partition": "[\"TASK04B_EXPANDED_V1\", \"ee8cb2caa4b94100621a85af43a99e44a697a50f4ee18c88ea4bbf03289f37aa\", \"328479509515e596eadeb593be4b284a56e38bfec980211025ba21f58e2ee843\"]",
+        "status": "EXPLORATORY_MATCHED"
+      }
+    ]
+  },
+  "financial": {
+    "account_plan": "Free",
+    "paid_upgrade_performed": false,
+    "actual_invoice_amount_usd": null,
+    "pre_run_console_projected_cost_usd": 0.01,
+    "projected_cost_is_invoice": false,
+    "evidence": "docs/task04b/ACCOUNT_VERIFICATION.json"
+  },
+  "artifacts": {
+    "run": "experiment_runs/task04b_expanded_v1",
+    "account_verification": "docs/task04b/ACCOUNT_VERIFICATION.json",
+    "reuse_manifest": "experiment_runs/task04b_expanded_v1/reuse_manifest.json",
+    "archive": "B:/MLSE/JudgeBreakPoint_TASK04B_REVIEW.zip"
+  }
+}

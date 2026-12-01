@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "comparison": "Previously accepted TASK11B review archive",
+  "unchanged": {
+    "experiment_runs/task05_recovery_v1/all_judges.merged.jsonl": true,
+    "benchmarks/authored_v1/cases.jsonl": true,
+    "benchmarks/authored_v1/controlled_responses/author_key.jsonl": true,
+    "Scripts/prompts.py": true,
+    "Scripts/scheduling.py": true,
+    "Scripts/checkpoints.py": true,
+    "Scripts/durable.py": true,
+    "Scripts/attempt_budget.py": true,
+    "Scripts/quota.py": true
+  },
+  "canonical_rows": 200
+}

@@ -1,0 +1,15 @@
+{
+  "version": "groq-capabilities-2026-11-28",
+  "verified_at_date": "2026-11-28",
+  "account_verified": false,
+  "sources": ["https://console.groq.com/docs/models", "https://console.groq.com/docs/structured-outputs", "https://console.groq.com/docs/reasoning"],
+  "models": {
+    "openai/gpt-oss-120b": {"family": "gpt_oss", "context_tokens": 131072, "max_completion_tokens": 65536, "strict_json_schema": true, "allowed_parameters": ["temperature", "reasoning_effort", "include_reasoning", "stream", "max_completion_tokens"], "reasoning_efforts": ["low", "medium", "high"], "published_input_usd_per_million": 0.15, "published_output_usd_per_million": 0.60},
+    "openai/gpt-oss-20b": {"family": "gpt_oss", "context_tokens": 131072, "max_completion_tokens": 65536, "strict_json_schema": true, "allowed_parameters": ["temperature", "reasoning_effort", "include_reasoning", "stream", "max_completion_tokens"], "reasoning_efforts": ["low", "medium", "high"], "published_input_usd_per_million": 0.075, "published_output_usd_per_million": 0.30},
+    "qwen/qwen3.8-27b": {"family": "qwen", "context_tokens": 131072, "max_completion_tokens": 16384, "strict_json_schema": true, "allowed_parameters": ["temperature", "reasoning_effort", "reasoning_format", "stream", "max_completion_tokens"], "reasoning_efforts": ["none", "default", "low", "medium", "high"], "published_input_usd_per_million": 0.80, "published_output_usd_per_million": 4.00}
+  },
+  "judge_profiles": {
+    "gpt_oss_baseline_bounded": {"model": "openai/gpt-oss-120b", "live_activation": "REQUIRES_OWNER_APPROVAL", "parameters": {"temperature": 0.0, "reasoning_effort": "low", "include_reasoning": false, "stream": false, "max_completion_tokens": 2048}},
+    "qwen_independent_proposed": {"model": "qwen/qwen3.8-27b", "live_activation": "REQUIRES_OWNER_APPROVAL", "parameters": {"temperature": 0.0, "reasoning_effort": "none", "stream": false, "max_completion_tokens": 2048}}
+  }
+}

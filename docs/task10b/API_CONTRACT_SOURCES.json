@@ -1,0 +1,66 @@
+{
+  "upstream_commit": "c9fde6eec4492f834c131c4e2bda619576557314",
+  "files": [
+    {
+      "path": "backend/routers/batches.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/batches.py",
+      "bytes": 6037,
+      "sha256": "c5a9377b5c896a5bf7cc7135bf697ee9d3eec1e1489e28bf505da6ad79329138"
+    },
+    {
+      "path": "backend/routers/files.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/files.py",
+      "bytes": 5387,
+      "sha256": "f6bfc7bc8b504b6ea1b6d926af6116dc9e609e73ddb293be34f48b9ca19ef8de"
+    },
+    {
+      "path": "backend/routers/models.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/models.py",
+      "bytes": 6710,
+      "sha256": "e5b25bc5a410f8b2ed0b70808e19ec155ecfd550c5b278337e7cc8bf283c5e2a"
+    },
+    {
+      "path": "backend/schemas.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/schemas.py",
+      "bytes": 18496,
+      "sha256": "ed9c128537417c9633bc025ff96224679fa20d2cba9285ce7afc66205c1e997f"
+    },
+    {
+      "path": "backend/services/batch_validator.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/services/batch_validator.py",
+      "bytes": 34637,
+      "sha256": "c6d8ed91ca14ef9ed3f448313639502149070b26d513c8dfecb552fda846ff2c"
+    },
+    {
+      "path": "daemon/daemon/models.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/daemon/daemon/models.py",
+      "bytes": 8488,
+      "sha256": "85b78eb33279dc7f67d5067350e69d0936c3c12f090680879585d5060158ea06"
+    },
+    {
+      "path": "backend/tests/test_batches.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/tests/test_batches.py",
+      "bytes": 8526,
+      "sha256": "ebc11bb8b226e926604655cfea01ff5cc7b9219216c24395c46c40355bd5ffc9"
+    },
+    {
+      "path": "backend/routers/auth.py",
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/auth.py",
+      "bytes": 19856,
+      "sha256": "e0947f9658a9e4af1740b8a06ad5b076bf4d78d0ce603cb0ce24aff9fbe424ff"
+    }
+  ],
+  "review_date": "2026-11-30",
+  "institution_endpoint": "https://sheshnag.dau.ac.in",
+  "institution_requests": 0,
+  "documentation": [
+    "https://sheshnag.io/using-sheshnag/",
+    "https://sheshnag.io/reference/api/",
+    "https://sheshnag.io/reference/openai-compatibility/",
+    "https://sheshnag.io/reference/model-catalogue/"
+  ],
+  "institution_identity": "Owner confirmed; network inaccessible off campus; VPN prohibited",
+  "institution_installed_revision_verified": false,
+  "quota_cost_entitlements_verified": false,
+  "notes": "Pinned public source and docs review only. No institution call, SDK installation, self-hosting, or model download."
+}

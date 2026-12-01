@@ -1,0 +1,15 @@
+{
+  "case_materials": 50,
+  "controlled_answer_materials": 109,
+  "reviewer_case_rows_each": 50,
+  "reviewer_answer_rows_each": 109,
+  "actual_reviewer_ids": 0,
+  "actual_review_timestamps": 0,
+  "actual_human_reviews": 0,
+  "frozen_artifacts_preserved": {
+    "cases.jsonl": "7d240c88efdde67ac7fad416ec6bbd3b7cce3135fe26c45e596baf8c635ce2e2",
+    "dataset_manifest.json": "f5525e64ccbab55814ad5836e747c800b8842add195eeb0df88bc5f5bea6858c",
+    "partitions.json": "aab16489bf1980b2f862db885d8379442659d0891efade782ecfb9920b1f96c1"
+  },
+  "audit": "Flat UTF-8 tables, unique stable keys, matching material/blank-record hashes, no formulas, zero decisions filled."
+}

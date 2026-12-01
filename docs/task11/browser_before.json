@@ -1,0 +1,35 @@
+{
+  "status": "OBSERVED_DEFECT",
+  "synthetic": true,
+  "method": "Isolated installed Chrome headless/native CDP; actual synthetic localhost API",
+  "checks": [
+    {
+      "name": "Small synthetic charts render with complete n=200",
+      "passed": true
+    },
+    {
+      "name": "Large charts reject oversize data explicitly rather than label one page as total",
+      "passed": true
+    }
+  ],
+  "requests": [
+    "/api/v1/datasets/authored_v1",
+    "/api/v1/datasets/authored_v1/cases?limit=100&offset=0",
+    "/api/v1/models",
+    "/api/v1/experiments?limit=100",
+    "/api/v1/benchmarks/task06",
+    "/api/v1/health",
+    "/api/v1/experiments/task05/results?limit=100&offset=0",
+    "/api/v1/experiments/task05/metrics",
+    "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=0",
+    "/api/v1/experiments/api_synthetic_200/metrics",
+    "/api/v1/experiments/api_synthetic_200/results?limit=100&offset=100",
+    "/api/v1/experiments/api_synthetic_50000/results?limit=100&offset=0",
+    "/api/v1/experiments/api_synthetic_50000/metrics"
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "hosted_calls": 0,
+  "observed": "Skip to workspace\nJudgeBreakPoint\nRESEARCH WORKSPACE\nWORKSPACE\nResearch overview\nExperiments\nDataset explorer\nJudge reliability\nResponse explorer\nMLSE performance lab\nSystem monitor\nReports & artifacts\nLocal research environment\nLIVE execution disabled\nCollapse sidebar\nJudgeBreakPoint / TASK09\nWorkspace\n/\nResponse explorer\nLocal API\nJP\nLLM JUDGE RELIABILITY & SYSTEMS INTELLIGENCE\nResponse explorer\n\nTrace each score back to a narrative, response and judge rationale.\n\nRESEARCH SNAPSHOT\nTASK05 · Canonical completed\nTASK04B · Historical partial\nTASK04A · Historical pilot\napi_synthetic_10000 · MOCK\napi_synthetic_200 · MOCK\napi_synthetic_50000 · MOCK\nMOCK · SYNTHETIC Draft references · No human correctness labels · Disagreement is not confirmed judge failure.\nSeparate snapshot\nUnable to load this view\n\nThis view supports up to 5000 records. Use the paginated explorer for larger experiments.\n\nCheck the local API, then use Refresh workspace.\nLocal-only workspace · No hosted completions\nC = cosine · S = (C + 1) / 2 · D = |J − S| · d = J − S\n50",
+  "defect": true
+}

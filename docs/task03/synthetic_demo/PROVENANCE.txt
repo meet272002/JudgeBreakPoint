@@ -1,0 +1,2 @@
+SYNTHETIC TEST DATA - NOT EXPERIMENTAL RESULTS
+No real narratives, human reviews or generated model answers. All labels are unreviewed proposals or unknown.

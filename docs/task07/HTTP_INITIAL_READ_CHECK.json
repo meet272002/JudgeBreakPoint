@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "check": "GET /api/v1/health -> 200",
+      "passed": true
+    }
+  ],
+  "HTTP_requests": [
+    {
+      "method": "GET",
+      "path": "/api/v1/health",
+      "status": 200,
+      "expected_status": 200,
+      "latency_ms": 100.51740001654252,
+      "response_bytes": 212
+    }
+  ],
+  "checks_passed": 1,
+  "checks_failed": 0
+}

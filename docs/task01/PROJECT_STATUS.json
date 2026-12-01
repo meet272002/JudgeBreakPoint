@@ -1,0 +1,371 @@
+{
+  "task_identifier": "TASK01",
+  "task_status": "PARTIAL",
+  "audit_timestamp": "2026-11-28T10:54:39.970474+05:30",
+  "repository": {
+    "branch": "main",
+    "commit": "21b3a3b316eff34da4c7daf96bd0ab46b8013c92",
+    "initial_working_tree": "clean",
+    "tracked_files": 11,
+    "remote": "https://github.com/meet272002/JudgeBreakPoint",
+    "source_modified": false
+  },
+  "environment_summary": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Program Files\\Python313\\python.exe",
+    "os": "Windows-11-10.0.26300-SP0",
+    "virtual_environment": false,
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpu_count": 16,
+    "packages": {
+      "datasets": "4.8.4",
+      "groq": null,
+      "python-dotenv": "1.2.2",
+      "sentence-transformers": "5.3.0",
+      "torch": "2.13.0"
+    },
+    "torch_runtime": {
+      "torch": "2.13.0+cpu",
+      "cuda_build": null,
+      "cuda_available": false,
+      "device_count": 0
+    },
+    "nvidia_smi": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 5881 MiB, 610.91",
+    "supplemental_psutil_probe": {
+      "total_ram_bytes": 16790884352,
+      "available_ram_bytes": 1469947904,
+      "physical_cores": 10,
+      "logical_cores": 16,
+      "evidence": "Later foreground psutil fallback; command recorded in COMMAND_EXECUTION_LOG.md; available RAM is transient."
+    }
+  },
+  "script_inventory": [
+    {
+      "path": "run_pipeline.py",
+      "bytes": 508,
+      "lines": 23,
+      "sha256": "75cb7230699f633dbe643a44a1fd2b17e5f6ccc42bbf60aeb13797025a936a51",
+      "imports": [
+        "subprocess",
+        "sys"
+      ]
+    },
+    {
+      "path": "Scripts/compute_similarity.py",
+      "bytes": 19157,
+      "lines": 686,
+      "sha256": "bf6da0053e06f5388a1233f455c63055f7755885cac1b3f35609672105257f4d",
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "sentence_transformers",
+        "time",
+        "torch"
+      ]
+    },
+    {
+      "path": "Scripts/generate_cases.py",
+      "bytes": 1324,
+      "lines": 46,
+      "sha256": "46ff62acb69929e89d9deb6eb2475ed623d0cc81f78b340e2446738caf762e8f",
+      "imports": [
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/generate_qa.py",
+      "bytes": 10142,
+      "lines": 334,
+      "sha256": "87152a16918b1611e673cd050d8c0225ab1159008922b6a65340bb972544e822",
+      "imports": [
+        "argparse",
+        "dotenv",
+        "groq",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    },
+    {
+      "path": "Scripts/get_data.py",
+      "bytes": 740,
+      "lines": 38,
+      "sha256": "8fc8476ddd71cceb2ac6b68370efc2c59167510c09cabad2e6053a03b3a6d1ce",
+      "imports": [
+        "datasets",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/merge_results.py",
+      "bytes": 13406,
+      "lines": 458,
+      "sha256": "03362a1bbc2e5976695b811ac96266e13573468d33428dec4f06ea1e38a59387",
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib"
+      ]
+    },
+    {
+      "path": "Scripts/preprocess_data.py",
+      "bytes": 3512,
+      "lines": 131,
+      "sha256": "878e3c8340fa21f6f129f096fb0bd90285cd8405a4024e2c55ee8213bab9921a",
+      "imports": [
+        "json",
+        "pathlib",
+        "re"
+      ]
+    },
+    {
+      "path": "Scripts/run_judge.py",
+      "bytes": 21083,
+      "lines": 735,
+      "sha256": "56c26df7024229cbb1917e052875ee6c86d805c665fc33abeb4bdaaa23c583c4",
+      "imports": [
+        "argparse",
+        "datetime",
+        "dotenv",
+        "groq",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    },
+    {
+      "path": "Scripts/run_models.py",
+      "bytes": 10530,
+      "lines": 347,
+      "sha256": "285e29cc48960205c5ce66a19e9371eaf7922ba8451b724203b841a02f1c9528",
+      "imports": [
+        "argparse",
+        "datetime",
+        "dotenv",
+        "groq",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ]
+    }
+  ],
+  "artifact_availability": [
+    {
+      "path": "data/raw/reddit_raw.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/processed/reddit_title_body_processed.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/cases/reddit_cases.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/cases/reddit_cases_qa.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/results/model_outputs.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/results/judge_outputs.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/results/similarity_scores.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    },
+    {
+      "path": "data/results/merged_results.jsonl",
+      "exists": false,
+      "status": "BLOCKED",
+      "detail": "NOT VERIFIED \u2014 INPUT MISSING",
+      "total_records": null,
+      "valid_records": null,
+      "invalid_records": null,
+      "empty_records": null,
+      "unique_case_ids": null,
+      "duplicate_records": null,
+      "missing_fields": null,
+      "status_counts": null,
+      "model_counts": null,
+      "observed_field_types": null,
+      "numeric_violations": null,
+      "provenance_validation": null,
+      "hash_consistency": null
+    }
+  ],
+  "test_check_counts": {
+    "PASS": 23,
+    "FAIL": 17,
+    "PARTIAL": 0,
+    "NOT TESTED": 4,
+    "BLOCKED": 3,
+    "NOT APPLICABLE": 0
+  },
+  "confirmed_issues_by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 10,
+    "MEDIUM": 10,
+    "LOW": 1
+  },
+  "risk_register_entries_by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 13,
+    "MEDIUM": 10,
+    "LOW": 1
+  },
+  "severity_count_scope": "24 risk-register entries, including observed blockers and explicitly unverified configuration risks; not all are empirically confirmed behavior defects",
+  "confirmed_behavior_and_source_issues_by_severity": {
+    "CRITICAL": 0,
+    "HIGH": 10,
+    "MEDIUM": 10,
+    "LOW": 1
+  },
+  "blockers": [
+    "PROJECT_HANDOVER.md missing",
+    "All eight real research artifacts missing",
+    "groq SDK missing",
+    "Global dependency conflicts",
+    "CIM CPU/RAM details denied"
+  ],
+  "pending_validations": [
+    "Handover reconciliation",
+    "Real schema/count/provenance/hash/coverage audit",
+    "Provider catalog, parameter/schema and authorized live smoke validation",
+    "Actual embedding inference and CPU/GPU benchmark",
+    "Linux/Sheshnag execution and quotas",
+    "Independent correctness/reference/label validation",
+    "History-wide secret scan"
+  ],
+  "recommended_next_task": "Project Manager review; supply handover/artifacts and authorize dependency/reliability prerequisites before TASK02.",
+  "acceptance": {
+    "handover_review": "BLOCKED",
+    "source_audit": "PASS",
+    "environment_audit": "PARTIAL",
+    "real_data_audit": "BLOCKED",
+    "offline_checks": "PARTIAL",
+    "required_deliverables": "PASS",
+    "source_preservation": "PASS",
+    "no_live_workload": "PASS"
+  }
+}

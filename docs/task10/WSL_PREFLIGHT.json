@@ -1,0 +1,232 @@
+{
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "system": "Linux",
+  "python": "3.12.3",
+  "python_312": true,
+  "logical_cpus": 16,
+  "memory": {
+    "MemTotal": 8132943872,
+    "MemAvailable": 7600586752
+  },
+  "disk_total_bytes": 104856547328,
+  "disk_free_bytes": 18764496896,
+  "sqlite": "3.45.1",
+  "installed_packages": {
+    "fastapi": null,
+    "uvicorn": null,
+    "torch": null,
+    "sentence-transformers": null,
+    "groq": null,
+    "numpy": "2.4.4",
+    "scipy": null,
+    "matplotlib": "3.10.9",
+    "datasets": null,
+    "python-dotenv": null
+  },
+  "missing_packages": [
+    "fastapi",
+    "uvicorn",
+    "torch",
+    "sentence-transformers",
+    "groq",
+    "scipy",
+    "datasets",
+    "python-dotenv"
+  ],
+  "missing_pinned_packages": [
+    "aiohappyeyeballs",
+    "aiohttp",
+    "aiosignal",
+    "annotated-doc",
+    "annotated-types",
+    "anyio",
+    "charset-normalizer",
+    "cloudpickle",
+    "datasets",
+    "dill",
+    "filelock",
+    "frozenlist",
+    "fsspec",
+    "groq",
+    "h11",
+    "hf-xet",
+    "httpcore",
+    "httpx",
+    "huggingface_hub",
+    "iniconfig",
+    "joblib",
+    "mpmath",
+    "multidict",
+    "multiprocess",
+    "narwhals",
+    "networkx",
+    "pandas",
+    "pluggy",
+    "propcache",
+    "psutil",
+    "pyarrow",
+    "pydantic",
+    "pydantic_core",
+    "pytest",
+    "python-dotenv",
+    "regex",
+    "safetensors",
+    "scikit-learn",
+    "scipy",
+    "sentence-transformers",
+    "shellingham",
+    "sniffio",
+    "sympy",
+    "threadpoolctl",
+    "tokenizers",
+    "torch",
+    "tqdm",
+    "transformers",
+    "typer",
+    "typing-inspection",
+    "tzdata",
+    "xxhash",
+    "yarl",
+    "fastapi",
+    "uvicorn",
+    "starlette",
+    "opentelemetry-api"
+  ],
+  "pin_mismatches": [
+    {
+      "package": "attrs",
+      "expected": "26.1.0",
+      "actual": "23.2.0"
+    },
+    {
+      "package": "certifi",
+      "expected": "2026.11.20",
+      "actual": "2023.11.17"
+    },
+    {
+      "package": "click",
+      "expected": "8.5.1",
+      "actual": "8.1.6"
+    },
+    {
+      "package": "contourpy",
+      "expected": "1.4.0",
+      "actual": "1.3.3"
+    },
+    {
+      "package": "fonttools",
+      "expected": "4.69.1",
+      "actual": "4.62.1"
+    },
+    {
+      "package": "idna",
+      "expected": "3.20",
+      "actual": "3.6"
+    },
+    {
+      "package": "Jinja2",
+      "expected": "3.1.6",
+      "actual": "3.1.2"
+    },
+    {
+      "package": "kiwisolver",
+      "expected": "1.5.1",
+      "actual": "1.5.0"
+    },
+    {
+      "package": "markdown-it-py",
+      "expected": "4.3.0",
+      "actual": "3.0.0"
+    },
+    {
+      "package": "MarkupSafe",
+      "expected": "3.0.3",
+      "actual": "2.1.5"
+    },
+    {
+      "package": "matplotlib",
+      "expected": "3.11.2",
+      "actual": "3.10.9"
+    },
+    {
+      "package": "numpy",
+      "expected": "2.5.5",
+      "actual": "2.4.4"
+    },
+    {
+      "package": "packaging",
+      "expected": "26.4",
+      "actual": "26.2"
+    },
+    {
+      "package": "pillow",
+      "expected": "13.0.0",
+      "actual": "12.2.0"
+    },
+    {
+      "package": "Pygments",
+      "expected": "2.21.0",
+      "actual": "2.17.2"
+    },
+    {
+      "package": "pyparsing",
+      "expected": "3.3.3",
+      "actual": "3.1.1"
+    },
+    {
+      "package": "python-dateutil",
+      "expected": "4.0.0",
+      "actual": "2.9.0.post0"
+    },
+    {
+      "package": "PyYAML",
+      "expected": "6.0.4",
+      "actual": "6.0.1"
+    },
+    {
+      "package": "requests",
+      "expected": "2.34.2",
+      "actual": "2.31.0"
+    },
+    {
+      "package": "rich",
+      "expected": "15.0.0",
+      "actual": "13.7.1"
+    },
+    {
+      "package": "setuptools",
+      "expected": "78.1.0",
+      "actual": "68.1.2"
+    },
+    {
+      "package": "typing_extensions",
+      "expected": "4.16.0",
+      "actual": "4.10.0"
+    },
+    {
+      "package": "urllib3",
+      "expected": "2.8.0",
+      "actual": "2.0.7"
+    }
+  ],
+  "node_available": false,
+  "npm_available": true,
+  "frontend_build_present": true,
+  "project_writable": true,
+  "live_enabled": false,
+  "operator_configured": true,
+  "embedding": {
+    "model": "sentence-transformers/all-mpnet-base-v2",
+    "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "offline_only": true,
+    "pinned_files_present": true,
+    "missing_files": []
+  },
+  "remote_hardware_verified": false,
+  "provider_access_verified": false,
+  "notes": [
+    "Read-only local discovery, not a remote allocation or provider preflight.",
+    "CUDA driver/device compatibility requires platform evidence; torch wheel version alone is insufficient.",
+    "Place the checkout and .local-tmp on approved persistent storage. Confirm local filesystem locking/WAL support."
+  ]
+}

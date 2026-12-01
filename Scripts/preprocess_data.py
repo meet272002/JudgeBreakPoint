@@ -1,131 +1,56 @@
+"""Clean Reddit text with explicit filter/reject accounting."""
+import argparse
 from pathlib import Path
-import json
 import re
-
-INPUT_DIR = Path(__file__).parent.parent / "data/raw"
-OUTPUT_DIR = Path(__file__).parent.parent / "data/processed"
-OUTPUT_DIR.mkdir(exist_ok=True)
-
-MIN_TITLE_LENGTH = 10
-MIN_BODY_LENGTH = 50
-MAX_BODY_LENGTH = 1000
-
-def clean_text(text):
-    if not text:
-        return ""
-
-    text = str(text)
-
-    text = re.sub(r"http\S+|www\.\S+", "", text)  # Remove URLs
-    # Replace tabs/newlines with spaces
-    text = re.sub(r"[\n\r\t]+", " ", text)
-
-    # Remove repeated spaces
-    text = re.sub(r"\s+", " ", text)
-
-    return text.strip()
-
-def is_valid_record(title: str, body: str) -> bool:
-    """
-    Decide whether a Reddit record is useful for narrative-case generation.
-    """
-
-    if not title or not body:
-        return False
-
-    if len(title) < MIN_TITLE_LENGTH:
-        return False
-
-    if len(body) < MIN_BODY_LENGTH:
-        return False
-
-    if len(body) > MAX_BODY_LENGTH:
-        return False
-
-    # Common Reddit placeholders
-    invalid_values = {
-        "[deleted]",
-        "[removed]",
-        "deleted",
-        "removed",
-    }
-
-    if title.lower().strip() in invalid_values:
-        return False
-
-    if body.lower().strip() in invalid_values:
-        return False
-
-    return True
-
-def preprocess():
-    INPUT_PATH = INPUT_DIR / "reddit_raw.jsonl"
-    OUTPUT_PATH = OUTPUT_DIR / "reddit_title_body_processed.jsonl"
-    # OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-
-    if not INPUT_PATH.exists():
-        raise FileNotFoundError(
-            f"Input file not found: {INPUT_PATH}\n"
-            "Run fetch_data.py first."
-        )
-
-    total_records = 0
-    valid_records = 0
-    duplicate_records = 0
-
-    seen_text = set()
-
-    with INPUT_PATH.open("r", encoding="utf-8") as infile, \
-            OUTPUT_PATH.open("w", encoding="utf-8") as outfile:
-
-        for line in infile:
-            total_records += 1
-
-            try:
-                record = json.loads(line)
-            except json.JSONDecodeError:
-                continue
-
-            # Change these field names if your dataset uses different columns
-            title = clean_text(record.get("title", ""))
-            body = clean_text(record.get("body", ""))
-            subreddit = clean_text(record.get("subreddit", ""))
-
-            if not is_valid_record(title, body):
-                continue
-
-            # Combine title + body for duplicate detection
-            duplicate_key = f"{title.lower()}::{body.lower()}"
-
-            if duplicate_key in seen_text:
-                duplicate_records += 1
-                continue
-
-            seen_text.add(duplicate_key)
-
-            processed_record = {
-                "source": "reddit",
-                "title": title,
-                "body": body,
-                "subreddit": subreddit,
-                "text": f"{title}. {body}",
-                "title_length": len(title),
-                "body_length": len(body),
-            }
-
-            outfile.write(
-                json.dumps(processed_record, ensure_ascii=False) + "\n"
-            )
-
-            valid_records += 1
-
-    print("=" * 50)
-    print("Preprocessing completed")
-    print("=" * 50)
-    print(f"Input records      : {total_records}")
-    print(f"Valid records      : {valid_records}")
-    print(f"Duplicates removed : {duplicate_records}")
-    print(f"Output file        : {OUTPUT_PATH}")
+import sys
+if __package__ in (None,''):
+    sys.path.insert(0,str(Path(__file__).resolve().parent.parent));__package__='Scripts'
+from .common import ROOT,ContractError,atomic_jsonl,check_output_policy,entrypoint,load_input,output_options,publish_ledger,text,optional_text,project_path
+from .identity import fingerprint
+MIN_TITLE_LENGTH=10
+MIN_BODY_LENGTH=50
+MAX_BODY_LENGTH=None
+DEFAULT_INPUT=ROOT/'data/raw/reddit_raw.jsonl'
+DEFAULT_OUTPUT=ROOT/'data/processed/reddit_title_body_processed.jsonl'
 
 
-preprocess()
+def clean_text(value):
+    value=optional_text(value,'text')
+    value=re.sub(r'http\S+|www\.\S+','',value)
+    return re.sub(r'\s+',' ',value).strip()
+
+
+def is_valid_record(title,body):
+    invalid={'[deleted]','[removed]','deleted','removed'}
+    return (len(title)>=MIN_TITLE_LENGTH and MIN_BODY_LENGTH<=len(body) and (MAX_BODY_LENGTH is None or len(body)<=MAX_BODY_LENGTH)
+            and title.lower() not in invalid and body.lower() not in invalid)
+
+
+def raw_contract(row):
+    for field in ['title','body']:text(row.get(field),field)
+    if 'subreddit' in row:optional_text(row['subreddit'],'subreddit')
+
+
+def preprocess(args):
+    from .dataset.processing import PreprocessingConfig,process_rows
+    output=check_output_policy(args,[args.input])
+    rows=load_input(project_path(args.input),output,raw_contract)
+    config=PreprocessingConfig(getattr(args,'min_title',10),getattr(args,'min_body',50),getattr(args,'max_body',None))
+    processed,summary,filtered=process_rows(rows[:args.limit],config,synthetic=getattr(args,'synthetic',False))
+    publish_ledger(output,filtered,'filters')
+    if not processed:raise ContractError('no processed records')
+    atomic_jsonl(output,processed)
+    atomic_jsonl(Path(str(output)+'.accounting.json'),[dict(summary,input_rows=len(rows),selected_rows=len(rows[:args.limit]),
+        filtered_rows=len(filtered),output_rows=len(processed))])
+    return processed
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--input',type=Path,default=DEFAULT_INPUT);p.add_argument('--output',type=Path,default=DEFAULT_OUTPUT)
+    p.add_argument('--min-title',type=int,default=10);p.add_argument('--min-body',type=int,default=50)
+    p.add_argument('--max-body',type=int,default=None);p.add_argument('--synthetic',action='store_true')
+    output_options(p);preprocess(p.parse_args())
+
+
+if __name__=='__main__':sys.exit(entrypoint(main))

@@ -1,0 +1,82 @@
+{
+  "task": "TASK06",
+  "authority": "Explicit supplied TASK06 instruction supersedes TASK05 stop scope",
+  "instruction_sha256": "3fa366036f228503fd5481451157ce8a9442ca4aff4ce96b0155dc9c3e472831",
+  "completion_provider_calls": 0,
+  "reference_generation_calls": 0,
+  "new_cases": 0,
+  "MPNet_downloads": 0,
+  "CPU_environment_replaced": false,
+  "system_driver_changes": false,
+  "installation_attempts": 1,
+  "download_transfer_note": "Single slow connection stopped; same bytes retained, remaining disjoint ranges completed; complete official wheel SHA256 verified before one installation.",
+  "initial_targeted_tests": {
+    "passed": 35,
+    "skipped": 1,
+    "fixture_errors": 14,
+    "reason": "Windows sandbox denied default pytest temporary directory"
+  },
+  "second_targeted_tests": {
+    "reason": "Windows sandbox also denied newly created workspace test directory; session-finish permission error",
+    "release_evidence": false
+  },
+  "corrected_targeted_tests": {
+    "passed": 49,
+    "skipped": 1,
+    "failed": 0,
+    "errors": 0,
+    "seconds": 69.75,
+    "execution": "authorized local tests outside sandbox; network blocked by regression fixtures",
+    "junit": "docs/task06/targeted_final.xml"
+  },
+  "pilot_benchmark": "Four actual CPU batch32 timings retained separately in cpu_fp32/pilot_measurements.json; null RSS instrumentation corrected; unfinished next measurement interrupted under memory pressure; pilot excluded from controlled comparison",
+  "checked_at_utc": "2026-11-29T06:28:00.199721+00:00",
+  "initial_controlled_protocol": {
+    "threads": 4,
+    "interop_threads": 1,
+    "anchor_batch": 8,
+    "repetitions": 3,
+    "cpu_batches": [
+      1,
+      8,
+      16
+    ],
+    "cuda_batches": [
+      1,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "max_encoding_wall_seconds_per_device": 900,
+    "timing": "synchronized perf_counter; warm inference separate from imports/model startup",
+    "limitation": "Windows background activity, filesystem cache, thermal state and clocks are not experimentally locked"
+  },
+  "controlled_protocol": {
+    "threads": 10,
+    "interop_threads": 1,
+    "anchor_batch": 32,
+    "repetitions": 3,
+    "cpu_batches": [
+      32
+    ],
+    "cuda_batches": [
+      1,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "CPU_encoding_time_budget_seconds": 600,
+    "CUDA_encoding_time_budget_seconds": 900,
+    "timing": "synchronized perf_counter; warm inference separate from imports/model startup",
+    "limitation": "Windows background activity, filesystem cache, thermal state and clocks not locked; CPU sweep bounded after slow/memory-pressure pilots"
+  },
+  "incomplete_small_batch_pilot": {
+    "hardware": "docs/task06/cpu_fp32/incomplete_small_batch_hardware.json",
+    "process_observation": "docs/task06/cpu_fp32/incomplete_small_batch_process.json",
+    "result": "No complete 100-pair measurement; intentionally interrupted after exceeding earlier complete batch32 timings; excluded from release comparison"
+  }
+}

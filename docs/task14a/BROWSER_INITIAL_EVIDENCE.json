@@ -1,0 +1,87 @@
+{
+  "status": "PARTIAL",
+  "synthetic": false,
+  "actual_institution_calls": 0,
+  "hosted_completions": 0,
+  "pages": [
+    "overview",
+    "dataset",
+    "reliability",
+    "responses",
+    "performance",
+    "system",
+    "artifacts",
+    "experiments"
+  ],
+  "checks": [
+    {
+      "name": "Original overview displays canonical 200 records",
+      "passed": true
+    },
+    {
+      "name": "Controlled overview shows unreviewed provenance",
+      "passed": true
+    },
+    {
+      "name": "Frozen dataset remains 50 cases",
+      "passed": true
+    },
+    {
+      "name": "No fabricated human error or breakpoint",
+      "passed": true
+    },
+    {
+      "name": "Essential responsive layout has no viewport overflow",
+      "passed": true
+    },
+    {
+      "name": "Navigation and snapshot selection remain available",
+      "passed": true
+    },
+    {
+      "name": "Response categories are visible",
+      "passed": true
+    },
+    {
+      "name": "Response context and unreviewed reference retained",
+      "passed": true
+    },
+    {
+      "name": "GPU evidence is displayed without executing benchmarks",
+      "passed": true
+    },
+    {
+      "name": "Local monitor retains LIVE disabled warning",
+      "passed": true
+    },
+    {
+      "name": "Research artifacts are accessible",
+      "passed": true
+    },
+    {
+      "name": "Plan preview does not automatically execute",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_7019966ce1a34338a7/status",
+      "passed": true
+    },
+    {
+      "name": "Creating does not execute MOCK jobs",
+      "passed": true
+    },
+    {
+      "name": "HTTP /experiments/api_ui_7019966ce1a34338a7/status",
+      "passed": true
+    },
+    {
+      "name": "Explicit MOCK completed three jobs and two attempts",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "mock_experiment_id": "api_ui_7019966ce1a34338a7",
+  "failure": "Uncaught",
+  "context": "UTHORED_V1_F18_A · travel\nAUTHORED_V1_F18_B · travel\nAUTHORED_V1_F19_A · consumer_decisions\nAUTHORED_V1_F19_B · consumer_decisions\nAUTHORED_V1_F20_A · consumer_decisions\nAUTHORED_V1_F20_B · consumer_decisions\nAUTHORED_V1_F21_A · consumer_decisions\nAUTHORED_V1_F21_B · consumer_decisions\nAUTHORED_V1_F22_A · general_reasoning\nAUTHORED_V1_F22_B · general_reasoning\nAUTHORED_V1_F23_A · general_reasoning\nAUTHORED_V1_F23_B · general_reasoning\nAUTHORED_V1_F24_A · general_reasoning\nAUTHORED_V1_F24_B · general_reasoning\nAUTHORED_V1_F25_A · technology\nAUTHORED_V1_F25_B · technology\nUse Ctrl or Shift to select multiple cases. Keep demonstrations small.\nEmbedding: cpu / fp32. Device and batch overrides are not supported by this API. MOCK does not initialize an encoder.\nPreview plan & preflight\nCreate MOCK experiment\nPreflight & authorization\n\nExisting validation gates and operator authentication stay in force\n\nReferences: DRAFT_UNVERIFIED. No genuine independent human reviews. LIVE execution remains disabled.\nPrivate operator token\nHeld only in component memory. Cleared on leaving this page.\nClear token\nCompletions\n2\nAttempt budget\n4\nCandidate / judge\n1 / 1\nSemantic comparisons\n1\nPlan accepted · no execution started\nPreflight requirements\nForeground MOCK is running. The request stays open.\n\nNavigating away cancels the client request. The backend tracks any in-flight work and stops between jobs; inspect status before resuming. Unknown outcomes require external reconciliation.\n\nLocal-only workspace · No hosted completions\nC = cosine · S = (C + 1) / 2 · D = |J − S| · d = J − S\nblocking_fifo"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "synthetic": true,
+  "actual_institution_calls": 0,
+  "hosted_completions": 0,
+  "checks": [
+    {
+      "name": "Read-only Sheshnag snapshot appears without source changes",
+      "passed": true
+    },
+    {
+      "name": "Mock provider provenance is explicit",
+      "passed": true
+    },
+    {
+      "name": "Synthetic evaluation count label is accurate",
+      "passed": true
+    },
+    {
+      "name": "Actual registered three-row charts render",
+      "passed": true
+    },
+    {
+      "name": "Registered result cannot trigger local run/resume",
+      "passed": true
+    },
+    {
+      "name": "Provider status is local and campus verification deferred",
+      "passed": true
+    },
+    {
+      "name": "Canonical 200 actual records remain separate",
+      "passed": true
+    },
+    {
+      "name": "No browser exceptions or console API errors",
+      "passed": true
+    }
+  ],
+  "console_errors": [],
+  "exceptions": []
+}

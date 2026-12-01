@@ -1,0 +1,130 @@
+{
+  "results": [
+    {
+      "synthetic": true,
+      "records": 100,
+      "parsed_rows": 100,
+      "parse_rejects": 0,
+      "eligible_cases": 93,
+      "excluded_rows": 7,
+      "input_bytes": 60794,
+      "timings_seconds": {
+        "parsing": 0.022301599994534627,
+        "processing": 0.07527070000651293,
+        "preprocessing": 0.002086200169287622,
+        "privacy_screening": 0.0585744000854902,
+        "duplicate_detection": 0.0018057001288980246,
+        "classification": 0.01208870008122176,
+        "case_construction": 0.004164899990428239,
+        "manifest_creation": 0.007051900000078604,
+        "partition_creation": 0.0027566999779082835,
+        "total_processing": 0.11154789998545311
+      },
+      "peak_process_memory_bytes": 25522176,
+      "memory_scope": "Windows process lifetime peak working set, including imports and all resident parsed/processed/case/manifest representations; excludes fixture-generation parent",
+      "manifest_id": "e6493dc1bed15e1ded70c37984c62dad3eca56d74677c129803acb88c113391f",
+      "partition_counts": {
+        "development": 22,
+        "calibration": 13,
+        "held_out": 58,
+        "human_review": 22
+      },
+      "limitation": "Single local synthetic trial; not Hugging Face streaming, LLM or distributed throughput. Phase sub-timers exclude dispatch overhead; processing is inclusive."
+    },
+    {
+      "synthetic": true,
+      "records": 1000,
+      "parsed_rows": 1000,
+      "parse_rejects": 0,
+      "eligible_cases": 934,
+      "excluded_rows": 66,
+      "input_bytes": 617924,
+      "timings_seconds": {
+        "parsing": 0.03026790000149049,
+        "processing": 0.7123907000059262,
+        "preprocessing": 0.018031200190307572,
+        "privacy_screening": 0.5621263006469235,
+        "duplicate_detection": 0.01710159974754788,
+        "classification": 0.10960289987269789,
+        "case_construction": 0.038280799984931946,
+        "manifest_creation": 0.07964680000441149,
+        "partition_creation": 0.02525989999412559,
+        "total_processing": 0.8858485000091605
+      },
+      "peak_process_memory_bytes": 37928960,
+      "memory_scope": "Windows process lifetime peak working set, including imports and all resident parsed/processed/case/manifest representations; excludes fixture-generation parent",
+      "manifest_id": "0be400b03358d83e12eb0909a1872e1751ffad438f96d501e2b91acb6a209c87",
+      "partition_counts": {
+        "development": 207,
+        "calibration": 178,
+        "held_out": 549,
+        "human_review": 40
+      },
+      "limitation": "Single local synthetic trial; not Hugging Face streaming, LLM or distributed throughput. Phase sub-timers exclude dispatch overhead; processing is inclusive."
+    },
+    {
+      "synthetic": true,
+      "records": 10000,
+      "parsed_rows": 10000,
+      "parse_rejects": 0,
+      "eligible_cases": 9376,
+      "excluded_rows": 624,
+      "input_bytes": 6212470,
+      "timings_seconds": {
+        "parsing": 0.16606010001851246,
+        "processing": 7.023634900018806,
+        "preprocessing": 0.17310100165195763,
+        "privacy_screening": 5.590128600306343,
+        "duplicate_detection": 0.15975249983603135,
+        "classification": 1.0505399005196523,
+        "case_construction": 0.3849177999945823,
+        "manifest_creation": 0.7637071999779437,
+        "partition_creation": 0.2775637999875471,
+        "total_processing": 8.61588950001169
+      },
+      "peak_process_memory_bytes": 162369536,
+      "memory_scope": "Windows process lifetime peak working set, including imports and all resident parsed/processed/case/manifest representations; excludes fixture-generation parent",
+      "manifest_id": "84d792a5948f04bf5c330388410bed5b2a7e63b9a54b889d44eb07e4ba4b119e",
+      "partition_counts": {
+        "development": 1894,
+        "calibration": 1868,
+        "held_out": 5614,
+        "human_review": 40
+      },
+      "limitation": "Single local synthetic trial; not Hugging Face streaming, LLM or distributed throughput. Phase sub-timers exclude dispatch overhead; processing is inclusive."
+    },
+    {
+      "synthetic": true,
+      "records": 50000,
+      "parsed_rows": 50000,
+      "parse_rejects": 0,
+      "eligible_cases": 46904,
+      "excluded_rows": 3096,
+      "input_bytes": 31157103,
+      "timings_seconds": {
+        "parsing": 0.51657440001145,
+        "processing": 36.194325199991,
+        "preprocessing": 0.8943738998495974,
+        "privacy_screening": 28.85124579904368,
+        "duplicate_detection": 0.8109392034530174,
+        "classification": 5.378535997268045,
+        "case_construction": 2.3643931999977212,
+        "manifest_creation": 4.022695199993905,
+        "partition_creation": 1.4710144000127912,
+        "total_processing": 44.56901030000881
+      },
+      "peak_process_memory_bytes": 705228800,
+      "memory_scope": "Windows process lifetime peak working set, including imports and all resident parsed/processed/case/manifest representations; excludes fixture-generation parent",
+      "manifest_id": "5c9fc1dd584b1c21f14c00e4fcaaabca8b39fc9d7356a876834070edf27d900a",
+      "partition_counts": {
+        "development": 9459,
+        "calibration": 9421,
+        "held_out": 28024,
+        "human_review": 40
+      },
+      "limitation": "Single local synthetic trial; not Hugging Face streaming, LLM or distributed throughput. Phase sub-timers exclude dispatch overhead; processing is inclusive."
+    }
+  ],
+  "replications": 1,
+  "scratch_excluded_from_archive": true
+}

@@ -1,0 +1,93 @@
+{
+  "task": "TASK11",
+  "status": "PARTIAL",
+  "date": "2026-11-30",
+  "timezone": "Asia/Calcutta",
+  "hosted_LLM_calls": 0,
+  "remote_connections": 0,
+  "synthetic_only": true,
+  "production_data_changed": false,
+  "protected_historical_files_hash_verified": 900,
+  "application_source_sha256": {
+    "backend/sqlite_store.py": "eb4d59849ea6b0a2298078c25fd992e3f7af283e5de2b4b4dd2c261d558e5411",
+    "frontend/src/App.tsx": "d4869a3e7ad81c57bbb0702708a7fca88523d6f35e9237f853523e255d788089",
+    "frontend/src/research.tsx": "ce2d5756957794cb24e853a1c97c193b1ca21f47b2ed8e65b6e05383dce4bca9"
+  },
+  "backend": {
+    "backend_passed": 374,
+    "backend_skip": 1,
+    "backend_cases": 375,
+    "complete_regression_runs": 1,
+    "seconds": 193.345,
+    "all_369_prior_backend_and_deployment_cases_preserved": true,
+    "protected_historical_files_unchanged": 900,
+    "targeted_passed": 24,
+    "frontend_tests_passed": 12,
+    "frontend_typecheck": "PASS",
+    "frontend_build": {
+      "command": "npm run build (includes TypeScript checking)",
+      "exit_code": 0,
+      "seconds": 44.00462379999226,
+      "build_files": [
+        {
+          "path": "assets/index-Dxm5eRxF.css",
+          "bytes": 19360,
+          "sha256": "7ba283d60d63b329e5f6c8b0923836582c6f95d17a8e66ec8e037566c97ea76b"
+        },
+        {
+          "path": "assets/index-wJW7tP48.js",
+          "bytes": 772566,
+          "sha256": "1fb6cf1caf4b94d6bccd54e0eac961178820a602e0d010d014885fb861589f88"
+        },
+        {
+          "path": "index.html",
+          "bytes": 575,
+          "sha256": "b1bfca3bfe2aea91c8b19f821a37eecc5b90e763cb9a4cb5d3d14108a7474863"
+        }
+      ]
+    },
+    "frontend_tests": {
+      "command": "npm test",
+      "exit_code": 0,
+      "seconds": 2.7432005999726243
+    },
+    "sandbox_process_retries": "Node test runner/esbuild initially failed spawn EPERM; host-access retry passed. No dependency changes."
+  },
+  "targeted": {
+    "passed": 24,
+    "evidence": "targeted.xml"
+  },
+  "dashboard": {
+    "status": "PASS",
+    "checks": 10,
+    "console_errors": 0,
+    "exceptions": 0,
+    "large_rows": 50000,
+    "large_aggregate_charts": "EXPLICIT_LIMIT_5000_NO_PARTIAL_SAMPLE",
+    "animation_frame_ms": 6.800000011920929
+  },
+  "api_requests": 474,
+  "api_errors": 0,
+  "actual_process_recovery": "PASS_UNKNOWN_NOT_RETRIED",
+  "synthetic_server_stopped": true,
+  "synthetic_fixture_isolation": ".local-tmp/task11 only; no accepted database or experiment modified",
+  "figures": {
+    "png": 6,
+    "svg": 6
+  },
+  "archive": "B:/MLSE/JudgeBreakPoint_TASK11_REVIEW.zip",
+  "limitations": [
+    "9999 and 49998 completion matrices not executed; 999 plan stopped after 423 outputs. Checkpoint preserved privately.",
+    "49,998 mocked completions are not claimed; no actual large-scale inference.",
+    "Time bound checked during preparation; initialization/save can extend nominal bound slightly.",
+    "Scheduler timing includes real atomic fsync checkpoints and a deterministic synthetic durable ledger, not BudgetedClient/network/provider tokenization or actual encoding. Callback service and governor waits use a simulated clock.",
+    "Summary analysis uses the existing summarize kernel and 20 bootstrap repetitions; not a complete scientific analysis or new judge failure evidence.",
+    "Process-lifetime RSS peaks include imports/analysis; API RSS sampled every 20ms. No isolated OS-wide memory measurement.",
+    "HTTP load uses preseeded SQL, bypasses historical projection refresh. Separate synthetic rebuild verifies exact rows; not a historical reimport.",
+    "Small five-sample pagination measurements are noisy; first-page gains are not established. OFFSET/count remain linear; 25 readers show contention.",
+    "Large aggregate charts explicitly refuse >5000 rows; server-wide aggregate charts for 50000 rows are not implemented. Explorer pagination remains functional.",
+    "Synthetic DB/state and private headless profiles stay isolated under .local-tmp; test server is stopped after verification.",
+    "Vite retains main-chunk size advisory; Starlette/httpx TestClient retains one deprecation warning.",
+    "No remote deployment, institutional hardware or hosted provider performance verified."
+  ]
+}
