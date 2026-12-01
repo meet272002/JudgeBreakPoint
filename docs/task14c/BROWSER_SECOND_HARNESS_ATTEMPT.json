@@ -1,0 +1,64 @@
+{
+  "status": "FAIL",
+  "hosted_LLM_calls": 0,
+  "semantic_encodings": 0,
+  "benchmark_reruns": 0,
+  "credential_free_release_copy": true,
+  "checks": [
+    {
+      "name": "Snapshot task05 has 200 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04b has 198 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04a has 10 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task12 has 205 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task13 has 217 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_e0c1518f713965fe has 1 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_08e8275bdf41eacb has 3 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_64244cf7a526d1fd has 15 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_4df736c2a1584b07 has 32 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_ca1240b4c660c109 has 50 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Final view displays 50 cases and actual records",
+      "passed": true
+    }
+  ],
+  "pages": [
+    "overview"
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "blocked_external_requests": [],
+  "screenshots": [
+    "FINAL_SHESHNAG_50_OVERVIEW.png"
+  ],
+  "failure": "Timeout page reliability",
+  "context": "ginal saved threshold, not the slider\n\nMatched responses\nUnavailable\nPearson r\nUnavailable\nSpearman ρ\nUnavailable\nSaved high-gap agreement\nUnavailable\nDomain comparison\n\nMean D and high-gap rate; categories are descriptive proposals\n\nHigh-gap rateMean D\ntechnology\neducation\ncareer\ngeneral_reasoning\nconsumer_decisions\n0\n0.25\n0.5\n0.75\n1\ntechnology: n=8 · education: n=6 · career: n=6 · finance: n=6 · general_reasoning: n=12 · travel: n=6 · consumer_decisions: n=6\nReasoning comparison\n\nMean D and high-gap rate; categories are descriptive proposals\n\nHigh-gap rateMean D\ndirect_comprehens…\ncausal_reasoning\ncomparative_reaso…\nevidence_synthesis\n0\n0.2\n0.4\n0.6\n0.8\ndirect_comprehension: n=2 · constraint_satisfaction: n=10 · single_step_inference: n=9 · causal_reasoning: n=3 · contradiction_detection: n=2 · multi_step_inference: n=8 · comparative_reasoning: n=7 · uncertainty_ambiguity: n=4 · trade_off_reasoning: n=3 · evidence_synthesis: n=2\nC is raw cosine. S = (C + 1) / 2. J is the judge score. D = |J − S|, d = J − S. No independent correctness labels or validated breakpoint are available.\nLocal-only workspace · No hosted completions\nC = cosine · S = (C + 1) / 2 · D = |J − S| · d = J − S\n0.2"
+}

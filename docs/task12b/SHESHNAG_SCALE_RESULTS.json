@@ -1,0 +1,130 @@
+{
+  "task": "TASK12B",
+  "status": "STAGE_A_COMPLETED_ACTUAL_DAU",
+  "largest_new_authorized_stage": "A",
+  "largest_completed_new_stage": "A",
+  "new_actual_completions": 30,
+  "new_remote_batches": 6,
+  "new_actual_tokens": 14965,
+  "new_semantic_comparisons": 15,
+  "new_merged_records": 15,
+  "new_failures": 0,
+  "new_unknown_outcomes": 0,
+  "unique_source_narratives": 50,
+  "controlled_variants": 109,
+  "controlled_unique_case_answer_inputs": 108,
+  "controlled_unique_answer_texts": 108,
+  "controlled_narratives": 12,
+  "baseline_actual_sheshnag_cases": 3,
+  "baseline_unique_candidate_answer_texts": 3,
+  "combined_controlled_and_actual_smoke_answer_texts": 111,
+  "baseline_successes": 6,
+  "baseline_failed_requests": 1,
+  "baseline_remote_batches": 5,
+  "baseline_reported_successful_tokens": 3252,
+  "baseline_failed_usage": null,
+  "baseline_semantic_records": 3,
+  "baseline_merged_records": 3,
+  "baseline_server_clock_completions_per_second": 0.01507537688442211,
+  "baseline_server_clock_tokens_per_second": 8.170854271356784,
+  "model_configuration": {
+    "candidate": "llama3-2-3b-q4km",
+    "judge": "llama3-2-3b-q4km",
+    "runtime": "llamacpp",
+    "catalogue_provenance": "unverified",
+    "candidate_output_cap": 512,
+    "judge_output_cap": 1024,
+    "strict_schema": true,
+    "embedding": "sentence-transformers/all-mpnet-base-v2",
+    "embedding_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+  },
+  "scientific_findings": {
+    "source": "PRIOR_SMOKE_ONLY",
+    "judge_score_distribution": {
+      "n": 3,
+      "min": 1,
+      "max": 1,
+      "mean": 1,
+      "saturation_at_one": 1
+    },
+    "raw_cosine": [
+      0.4324730932712555,
+      0.4494980275630951,
+      0.4978334307670593
+    ],
+    "normalized_similarity": [
+      0.7162365466356277,
+      0.7247490137815475,
+      0.7489167153835297
+    ],
+    "signed_disagreement": [
+      0.28376345336437225,
+      0.27525098621845245,
+      0.25108328461647034
+    ],
+    "absolute_disagreement": [
+      0.28376345336437225,
+      0.27525098621845245,
+      0.25108328461647034
+    ],
+    "paired_cross_judge_comparisons": null,
+    "human_labels": 0,
+    "validated_breakpoint": false
+  },
+  "stage_a_config_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed",
+  "stage_a_counts": {
+    "candidate_generation_requests": 15,
+    "distinct_families": 15,
+    "expected_merged_records": 15,
+    "expected_semantic_records": 15,
+    "generated_answer_texts": "UNKNOWN_UNTIL_INFERENCE",
+    "judge_evaluation_requests": 15,
+    "nominal_new_completions": 30,
+    "planned_remote_batches": 6,
+    "repeated_measurements": 0,
+    "unique_cases": 15
+  },
+  "stage_a_budget": {
+    "application_retries": 0,
+    "candidate_answer_provision_bytes": 2048,
+    "candidate_group_tokens": 21805,
+    "estimator": "utf8-byte-per-token-plus-128-and-schema; actual-wire-checked",
+    "judge_group_tokens": 92931,
+    "nominal_requests": 30,
+    "nominal_tokens": 114736,
+    "remaining_institutional_quota": "UNKNOWN_SERVER_ENFORCED",
+    "reserved_requests": 90,
+    "reserved_tokens": 344208,
+    "upstream_attempt_allowance": 3
+  },
+  "progress": {
+    "target_new_successes": 50000,
+    "task12b_new_successes": 30,
+    "baseline_inclusive_successes": 36,
+    "baseline_inclusive_percent_of_50000": 0.072
+  },
+  "limitations": [
+    "Same-model judging; unverified catalogue provenance; no new paired cross-judge results.",
+    "C-E require predeclared repetition allocation: repeated inputs do not expand unique narrative sample size.",
+    "Only exact Stage A executed. No unrestricted allowance or Stage B/larger approval inferred; self-hosted results remain zero."
+  ],
+  "verification": {
+    "backend_passed": 476,
+    "backend_skipped": 1,
+    "prior_passing_IDs_preserved": 472,
+    "planner_and_status_checks": 4,
+    "baseline_completed_output_hashes": "PASS",
+    "task10bb_archive_sha256": "UNCHANGED",
+    "new_task12b_batch_checkpoints": 0,
+    "dashboard_status": "PASS",
+    "figures_visually_inspected": true
+  },
+  "owner_authorized_manifest_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed",
+  "institutional_stage_allowance_verified": false,
+  "active_worker_batch_limit_verified": "At least six admitted requests per original batch; no larger cap established",
+  "smaller_permitted_workload_established": false,
+  "fallback": "TASK14B_LOCAL_RELEASE_AND_RESEARCH_DOCUMENTATION",
+  "stage_a_actual_result": "docs/task12br/ACTUAL_STAGE_A_RESULTS.json",
+  "institutional_permission_basis": "Documented ordinary personal-key workflow and actual authenticated server admission, not invented numerical quota",
+  "remaining_quota": "UNKNOWN_SERVER_ENFORCED"
+}

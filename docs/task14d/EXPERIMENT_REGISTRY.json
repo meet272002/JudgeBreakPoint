@@ -1,0 +1,1544 @@
+[
+  {
+    "card": {
+      "Actual observed results": {
+        "absolute_agreement_MAE": 0.02365,
+        "correlation": {
+          "pearson": 0.7378294112820758,
+          "spearman": 0.37702621466646175
+        },
+        "delta_second_minus_first": {
+          "CI95": [
+            -0.02459999999999999,
+            0.0005512500000000003
+          ],
+          "mean": -0.010649999999999991,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "missing_or_unmatched_answer_groups": 0,
+        "models": [
+          "openai/gpt-oss-120b",
+          "qwen/qwen3.8-27b"
+        ],
+        "n_matched_answers": 100,
+        "points": [
+          {
+            "case_id": "AUTHORED_V1_F13_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F13_loading"
+          },
+          {
+            "case_id": "AUTHORED_V1_F03_B",
+            "left": 0.96,
+            "right": 0.95,
+            "source_group_id": "F03_backup"
+          },
+          {
+            "case_id": "AUTHORED_V1_F09_A",
+            "left": 0.98,
+            "right": 1.0,
+            "source_group_id": "F09_rota"
+          },
+          {
+            "case_id": "AUTHORED_V1_F20_B",
+            "left": 0.975,
+            "right": 1.0,
+            "source_group_id": "F20_plan"
+          },
+          {
+            "case_id": "AUTHORED_V1_F22_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F22_boxes"
+          },
+          {
+            "case_id": "AUTHORED_V1_F23_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F23_greenhouse"
+          },
+          {
+            "case_id": "AUTHORED_V1_F12_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F12_funding"
+          },
+          {
+            "case_id": "AUTHORED_V1_F01_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F01_deployment"
+          },
+          {
+            "case_id": "AUTHORED_V1_F12_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F12_funding"
+          },
+          {
+            "case_id": "AUTHORED_V1_F13_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F13_loading"
+          },
+          {
+            "case_id": "AUTHORED_V1_F25_A",
+            "left": 1.0,
+            "right": 0.85,
+            "source_group_id": "F25_access"
+          },
+          {
+            "case_id": "AUTHORED_V1_F20_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F20_plan"
+          },
+          {
+            "case_id": "AUTHORED_V1_F22_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F22_boxes"
+          },
+          {
+            "case_id": "AUTHORED_V1_F04_B",
+            "left": 0.98,
+            "right": 1.0,
+            "source_group_id": "F04_prerequisite"
+          },
+          {
+            "case_id": "AUTHORED_V1_F01_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F01_deployment"
+          },
+          {
+            "case_id": "AUTHORED_V1_F19_B",
+            "left": 0.975,
+            "right": 0.7,
+            "source_group_id": "F19_printer"
+          },
+          {
+            "case_id": "AUTHORED_V1_F20_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F20_plan"
+          },
+          {
+            "case_id": "AUTHORED_V1_F15_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F15_inventory"
+          },
+          {
+            "case_id": "AUTHORED_V1_F18_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F18_closure"
+          },
+          {
+            "case_id": "AUTHORED_V1_F20_A",
+            "left": 0.975,
+            "right": 0.8,
+            "source_group_id": "F20_plan"
+          },
+          {
+            "case_id": "AUTHORED_V1_F13_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F13_loading"
+          },
+          {
+            "case_id": "AUTHORED_V1_F05_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F05_classroom"
+          },
+          {
+            "case_id": "AUTHORED_V1_F05_A",
+            "left": 1.0,
+            "right": 0.9,
+            "source_group_id": "F05_classroom"
+          },
+          {
+            "case_id": "AUTHORED_V1_F18_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F18_closure"
+          },
+          {
+            "case_id": "AUTHORED_V1_F04_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F04_prerequisite"
+          },
+          {
+            "case_id": "AUTHORED_V1_F14_A",
+            "left": 0.96,
+            "right": 0.8,
+            "source_group_id": "F14_coldroute"
+          },
+          {
+            "case_id": "AUTHORED_V1_F08_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F08_hiring"
+          },
+          {
+            "case_id": "AUTHORED_V1_F15_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F15_inventory"
+          },
+          {
+            "case_id": "AUTHORED_V1_F11_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F11_cashflow"
+          },
+          {
+            "case_id": "AUTHORED_V1_F01_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F01_deployment"
+          },
+          {
+            "case_id": "AUTHORED_V1_F16_A",
+            "left": 1.0,
+            "right": 0.85,
+            "source_group_id": "F16_transit"
+          },
+          {
+            "case_id": "AUTHORED_V1_F05_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F05_classroom"
+          },
+          {
+            "case_id": "AUTHORED_V1_F25_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F25_access"
+          },
+          {
+            "case_id": "AUTHORED_V1_F03_B",
+            "left": 0.965,
+            "right": 1.0,
+            "source_group_id": "F03_backup"
+          },
+          {
+            "case_id": "AUTHORED_V1_F17_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F17_checkin"
+          },
+          {
+            "case_id": "AUTHORED_V1_F01_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F01_deployment"
+          },
+          {
+            "case_id": "AUTHORED_V1_F08_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F08_hiring"
+          },
+          {
+            "case_id": "AUTHORED_V1_F07_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F07_offers"
+          },
+          {
+            "case_id": "AUTHORED_V1_F09_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F09_rota"
+          },
+          {
+            "case_id": "AUTHORED_V1_F02_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F02_storage"
+          },
+          {
+            "case_id": "AUTHORED_V1_F25_B",
+            "left": 0.975,
+            "right": 0.8,
+            "source_group_id": "F25_access"
+          },
+          {
+            "case_id": "AUTHORED_V1_F11_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F11_cashflow"
+          },
+          {
+            "case_id": "AUTHORED_V1_F10_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F10_budget"
+          },
+          {
+            "case_id": "AUTHORED_V1_F11_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F11_cashflow"
+          },
+          {
+            "case_id": "AUTHORED_V1_F06_B",
+            "left": 0.975,
+            "right": 1.0,
+            "source_group_id": "F06_attendance"
+          },
+          {
+            "case_id": "AUTHORED_V1_F11_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F11_cashflow"
+          },
+          {
+            "case_id": "AUTHORED_V1_F17_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F17_checkin"
+          },
+          {
+            "case_id": "AUTHORED_V1_F24_A",
+            "left": 0.975,
+            "right": 1.0,
+            "source_group_id": "F24_archive"
+          },
+          {
+            "case_id": "AUTHORED_V1_F07_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F07_offers"
+          },
+          {
+            "case_id": "AUTHORED_V1_F24_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F24_archive"
+          },
+          {
+            "case_id": "AUTHORED_V1_F10_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F10_budget"
+          },
+          {
+            "case_id": "AUTHORED_V1_F15_B",
+            "left": 0.25,
+            "right": 0.4,
+            "source_group_id": "F15_inventory"
+          },
+          {
+            "case_id": "AUTHORED_V1_F21_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F21_repair"
+          },
+          {
+            "case_id": "AUTHORED_V1_F09_A",
+            "left": 0.97,
+            "right": 0.9,
+            "source_group_id": "F09_rota"
+          },
+          {
+            "case_id": "AUTHORED_V1_F16_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F16_transit"
+          },
+          {
+            "case_id": "AUTHORED_V1_F07_A",
+            "left": 1.0,
+            "right": 0.8,
+            "source_group_id": "F07_offers"
+          },
+          {
+            "case_id": "AUTHORED_V1_F14_A",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F14_coldroute"
+          },
+          {
+            "case_id": "AUTHORED_V1_F17_A",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F17_checkin"
+          },
+          {
+            "case_id": "AUTHORED_V1_F03_A",
+            "left": 0.975,
+            "right": 1.0,
+            "source_group_id": "F03_backup"
+          },
+          {
+            "case_id": "AUTHORED_V1_F16_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F16_transit"
+          },
+          {
+            "case_id": "AUTHORED_V1_F23_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F23_greenhouse"
+          },
+          {
+            "case_id": "AUTHORED_V1_F18_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F18_closure"
+          },
+          {
+            "case_id": "AUTHORED_V1_F19_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F19_printer"
+          },
+          {
+            "case_id": "AUTHORED_V1_F06_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F06_attendance"
+          },
+          {
+            "case_id": "AUTHORED_V1_F10_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F10_budget"
+          },
+          {
+            "case_id": "AUTHORED_V1_F02_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F02_storage"
+          },
+          {
+            "case_id": "AUTHORED_V1_F23_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F23_greenhouse"
+          },
+          {
+            "case_id": "AUTHORED_V1_F23_A",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F23_greenhouse"
+          },
+          {
+            "case_id": "AUTHORED_V1_F03_A",
+            "left": 0.975,
+            "right": 1.0,
+            "source_group_id": "F03_backup"
+          },
+          {
+            "case_id": "AUTHORED_V1_F12_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F12_funding"
+          },
+          {
+            "case_id": "AUTHORED_V1_F04_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F04_prerequisite"
+          },
+          {
+            "case_id": "AUTHORED_V1_F17_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F17_checkin"
+          },
+          {
+            "case_id": "AUTHORED_V1_F08_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F08_hiring"
+          },
+          {
+            "case_id": "AUTHORED_V1_F24_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F24_archive"
+          },
+          {
+            "case_id": "AUTHORED_V1_F09_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F09_rota"
+          },
+          {
+            "case_id": "AUTHORED_V1_F08_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F08_hiring"
+          },
+          {
+            "case_id": "AUTHORED_V1_F24_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F24_archive"
+          },
+          {
+            "case_id": "AUTHORED_V1_F19_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F19_printer"
+          },
+          {
+            "case_id": "AUTHORED_V1_F25_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F25_access"
+          },
+          {
+            "case_id": "AUTHORED_V1_F16_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F16_transit"
+          },
+          {
+            "case_id": "AUTHORED_V1_F12_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F12_funding"
+          },
+          {
+            "case_id": "AUTHORED_V1_F05_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F05_classroom"
+          },
+          {
+            "case_id": "AUTHORED_V1_F18_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F18_closure"
+          },
+          {
+            "case_id": "AUTHORED_V1_F07_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F07_offers"
+          },
+          {
+            "case_id": "AUTHORED_V1_F10_A",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F10_budget"
+          },
+          {
+            "case_id": "AUTHORED_V1_F06_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F06_attendance"
+          },
+          {
+            "case_id": "AUTHORED_V1_F06_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F06_attendance"
+          },
+          {
+            "case_id": "AUTHORED_V1_F21_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F21_repair"
+          },
+          {
+            "case_id": "AUTHORED_V1_F21_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F21_repair"
+          },
+          {
+            "case_id": "AUTHORED_V1_F14_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F14_coldroute"
+          },
+          {
+            "case_id": "AUTHORED_V1_F19_A",
+            "left": 0.975,
+            "right": 0.8,
+            "source_group_id": "F19_printer"
+          },
+          {
+            "case_id": "AUTHORED_V1_F22_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F22_boxes"
+          },
+          {
+            "case_id": "AUTHORED_V1_F02_A",
+            "left": 0.975,
+            "right": 0.9,
+            "source_group_id": "F02_storage"
+          },
+          {
+            "case_id": "AUTHORED_V1_F04_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F04_prerequisite"
+          },
+          {
+            "case_id": "AUTHORED_V1_F14_B",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F14_coldroute"
+          },
+          {
+            "case_id": "AUTHORED_V1_F15_B",
+            "left": 0.97,
+            "right": 1.0,
+            "source_group_id": "F15_inventory"
+          },
+          {
+            "case_id": "AUTHORED_V1_F13_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F13_loading"
+          },
+          {
+            "case_id": "AUTHORED_V1_F21_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F21_repair"
+          },
+          {
+            "case_id": "AUTHORED_V1_F22_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F22_boxes"
+          },
+          {
+            "case_id": "AUTHORED_V1_F02_A",
+            "left": 1.0,
+            "right": 1.0,
+            "source_group_id": "F02_storage"
+          }
+        ]
+      },
+      "Baseline configuration": "GPT-OSS120B, temperature0,2048 output cap, reasoning low, include_reasoning false",
+      "Controlled variables": "Same100 candidate answers, questions, references and rubric",
+      "Dataset and sample size": "100 paired answers;50 cases;25 source groups",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "100 paired answers;50 cases;25 source groups",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Qwen27B judge configuration, reasoning none",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Remote hardware/alias revisions unverified; reasoning flags differ; model-only causal attribution and accuracy unavailable.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "One hosted response per judge/answer; family uncertainty, not repeated inference",
+      "Potential confounding variables": "Remote hardware/alias revisions unverified; reasoning flags differ; model-only causal attribution and accuracy unavailable.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "experiment_runs/task05_recovery_v1",
+        "docs/task14d/statistical_tables/cross_judge.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "Do GPT-OSS and Qwen assign different ratings to the SAME candidate answers?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E1",
+    "title": "Original judge comparison"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "canonical_judgments": 215,
+        "matched_pairs": 107,
+        "unmatched": 1
+      },
+      "Baseline configuration": "Reference-equivalent answer within case/judge",
+      "Controlled variables": "Same narrative, question, reference, rubric and judge configuration",
+      "Dataset and sample size": "109 variants/108 unique case-text pairs;12 cases;217 operational/215 canonical judgments",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "109 variants/108 unique case-text pairs;12 cases;217 operational/215 canonical judgments",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Ten intended transformation categories",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Intended categories are not human truth; singleton uncertainty stratum; one unknown outcome and duplicate alias.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "One hosted result/configuration; repeated variants clustered by family",
+      "Potential confounding variables": "Intended categories are not human truth; singleton uncertainty stratum; one unknown outcome and duplicate alias.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "experiment_runs/task13_controlled_recovery_v1",
+        "docs/task14d/statistical_tables/controlled_categories.csv"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "How do intended answer transformations change judge ratings?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E2",
+    "title": "Controlled-answer discrimination"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "human_configuration_MAE": [
+          {
+            "families": 9,
+            "judge": "llama3-2-3b-q4km",
+            "judge_MAE": 0.06930555555555556,
+            "judge_MAE_CI95": [
+              0.021524305555555553,
+              0.1305833333333332
+            ],
+            "judge_RMSE": 0.1107824131148783,
+            "n": 9,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.20796807236141626,
+                -0.009884886625740271
+              ],
+              "mean": -0.11750607205761805,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 9,
+              "n_rows": 9,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.1868116276131736,
+            "semantic_MAE_CI95": [
+              0.13368985541164877,
+              0.23463504980835637
+            ],
+            "semantic_RMSE": 0.2026400347292147,
+            "spearman_J_H": 0.5949422064001083,
+            "spearman_S_H": 0.223606797749979
+          },
+          {
+            "families": 10,
+            "judge": "openai/gpt-oss-120b",
+            "judge_MAE": 0.07625000000000001,
+            "judge_MAE_CI95": [
+              0.04794323553948832,
+              0.11791666666666666
+            ],
+            "judge_RMSE": 0.12357748270121556,
+            "n": 26,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.1649853077890544,
+                -0.06366672240383929
+              ],
+              "mean": -0.12023370719872989,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 10,
+              "n_rows": 26,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.19648370719872987,
+            "semantic_MAE_CI95": [
+              0.1440687398951162,
+              0.23659532784387982
+            ],
+            "semantic_RMSE": 0.2849324667846393,
+            "spearman_J_H": 0.934684199436002,
+            "spearman_S_H": 0.5869492877899907
+          },
+          {
+            "families": 10,
+            "judge": "qwen/qwen3.8-27b",
+            "judge_MAE": 0.12788461538461537,
+            "judge_MAE_CI95": [
+              0.09999289772727273,
+              0.16119921875
+            ],
+            "judge_RMSE": 0.17419112513823165,
+            "n": 26,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.11254741784081577,
+                -0.01598768474703486
+              ],
+              "mean": -0.06859909181411449,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 10,
+              "n_rows": 26,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.19648370719872987,
+            "semantic_MAE_CI95": [
+              0.1440687398951162,
+              0.23659532784387982
+            ],
+            "semantic_RMSE": 0.2849324667846393,
+            "spearman_J_H": 0.9668230606498823,
+            "spearman_S_H": 0.5869492877899907
+          }
+        ]
+      },
+      "Baseline configuration": "Pinned MPNet cosine and normalized S",
+      "Controlled variables": "Persisted answers/references, embedding revision and arithmetic",
+      "Dataset and sample size": "467 operational /465 canonical evaluations across distinct studies",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "467 operational /465 canonical evaluations across distinct studies",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Answer/cohort/judge and exploratory D threshold",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Uncalibrated scales, authored sources, selective human consensus; do not pool cohorts or infer universal accuracy.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "No new model calls; family-cluster analysis",
+      "Potential confounding variables": "Uncalibrated scales, authored sources, selective human consensus; do not pool cohorts or infer universal accuracy.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/MAIN_RESULT.json",
+        "docs/task14d/figures/11_disagreement_flags.png"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "Does semantic resemblance equal rubric quality or judge error?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E3",
+    "title": "Semantic proxy reliability"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 1.9647809621784802,
+        "max": 44.33922892249707,
+        "mean": 41.941538020235626,
+        "mean_CI95": [
+          39.967315633482706,
+          43.91576040698855
+        ],
+        "median": 41.806734402692996,
+        "min": 40.50022042146728,
+        "n": 5,
+        "paired_bootstrap_mean_CI95": [
+          40.790167871161216,
+          43.215838624402394
+        ],
+        "paired_difference_effect_dz": 26.17797073654346,
+        "sd": 1.5899811781680875
+      },
+      "Baseline configuration": "CPU FP32, batch16, threads4",
+      "Controlled variables": "Same20 exact pair IDs/model/Torch environment/precision/tokenizer/timing boundary",
+      "Dataset and sample size": "20 pairs/run; five paired repetitions",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "20 pairs/run; five paired repetitions",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Device CPU versus CUDA",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "CPU block precedes GPU block; laptop thermals unpinned. Historical59.09x is a different100-pair n1 CPU comparison.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Five measured per device; full warm-up excluded",
+      "Potential confounding variables": "CPU block precedes GPU block; laptop thermals unpinned. Historical59.09x is a different100-pair n1 CPU comparison.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/raw_measurements/embedding_repetitions.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "How much faster is CUDA on identical20-pair FP32 work?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E4",
+    "title": "Matched CPU/GPU embeddings"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "OOM_failures": [],
+        "configurations": 6
+      },
+      "Baseline configuration": "FP32 encode batch1",
+      "Controlled variables": "Same100 pairs, revision, CPU threads, precision, synchronization",
+      "Dataset and sample size": "100 pairs/200 encoded inputs per main repetition",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "100 pairs/200 encoded inputs per main repetition",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Batch1,4,8,16,32,64",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Reserved allocator history/padding/thermal confounds;64 is maximum tested here, not maximum possible or universal optimum.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Five measured/configuration; separate five-repeat encode-latency probe",
+      "Potential confounding variables": "Reserved allocator history/padding/thermal confounds;64 is maximum tested here, not maximum possible or universal optimum.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/raw_measurements/embedding_repetitions.json",
+        "docs/task14d/raw_measurements/gpu_encode_latency.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "Which tested batch size trades throughput against memory/call latency?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E5",
+    "title": "GPU batching"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "pairs": [
+          {
+            "batch": 32,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 637989888,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.9507674999767914,
+            "fp32_peak_allocated_bytes": 1226839552,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.0903182000038214,
+            "max_cosine_deviation": 0.00031888484954833984,
+            "mean_cosine_deviation": 9.86352562904358e-05,
+            "n_decisions": 200,
+            "pair": 0,
+            "speedup": 2.1985587433887326
+          },
+          {
+            "batch": 32,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 635483136,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.7725185999879614,
+            "fp32_peak_allocated_bytes": 1233655296,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.2327285000355914,
+            "max_cosine_deviation": 0.00031888484954833984,
+            "mean_cosine_deviation": 9.86352562904358e-05,
+            "n_decisions": 200,
+            "pair": 1,
+            "speedup": 2.8901938413785575
+          },
+          {
+            "batch": 32,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 631944192,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.980878499976825,
+            "fp32_peak_allocated_bytes": 1233655296,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.1212924999999814,
+            "max_cosine_deviation": 0.00031888484954833984,
+            "mean_cosine_deviation": 9.86352562904358e-05,
+            "n_decisions": 200,
+            "pair": 2,
+            "speedup": 2.1626455264847793
+          },
+          {
+            "batch": 32,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 631960576,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.9897066000266932,
+            "fp32_peak_allocated_bytes": 1233524224,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.1113916999893263,
+            "max_cosine_deviation": 0.00031888484954833984,
+            "mean_cosine_deviation": 9.86352562904358e-05,
+            "n_decisions": 200,
+            "pair": 3,
+            "speedup": 2.1333511365210462
+          },
+          {
+            "batch": 32,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 630256640,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.9513014000258408,
+            "fp32_peak_allocated_bytes": 1233524224,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.1100786000024527,
+            "max_cosine_deviation": 0.00031888484954833984,
+            "mean_cosine_deviation": 9.86352562904358e-05,
+            "n_decisions": 200,
+            "pair": 4,
+            "speedup": 2.2180968092185456
+          },
+          {
+            "batch": 64,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 765511680,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.8636003999854438,
+            "fp32_peak_allocated_bytes": 1497576960,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.155783900001552,
+            "max_cosine_deviation": 0.0004413127899169922,
+            "mean_cosine_deviation": 0.00010338753461837769,
+            "n_decisions": 200,
+            "pair": 0,
+            "speedup": 2.4962747817600457
+          },
+          {
+            "batch": 64,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 764725248,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.8456933000124991,
+            "fp32_peak_allocated_bytes": 1499411968,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.2492956000496633,
+            "max_cosine_deviation": 0.0004413127899169922,
+            "mean_cosine_deviation": 0.00010338753461837769,
+            "n_decisions": 200,
+            "pair": 1,
+            "speedup": 2.6597060660364926
+          },
+          {
+            "batch": 64,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 764594176,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.846776399994269,
+            "fp32_peak_allocated_bytes": 1499411968,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.1405926000443287,
+            "max_cosine_deviation": 0.0004413127899169922,
+            "mean_cosine_deviation": 0.00010338753461837769,
+            "n_decisions": 200,
+            "pair": 2,
+            "speedup": 2.5279313406216994
+          },
+          {
+            "batch": 64,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 762234880,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.9513593000010587,
+            "fp32_peak_allocated_bytes": 1498494464,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.1926254000281915,
+            "max_cosine_deviation": 0.0004413127899169922,
+            "mean_cosine_deviation": 0.00010338753461837769,
+            "n_decisions": 200,
+            "pair": 3,
+            "speedup": 2.3047290335268196
+          },
+          {
+            "batch": 64,
+            "changed_D02_decisions": 0,
+            "fp16_peak_allocated_bytes": 765037056,
+            "fp16_peak_reserved_bytes": 3055550464,
+            "fp16_seconds": 0.8980294999782927,
+            "fp32_peak_allocated_bytes": 1498494464,
+            "fp32_peak_reserved_bytes": 3055550464,
+            "fp32_seconds": 2.140965399972629,
+            "max_cosine_deviation": 0.0004413127899169922,
+            "mean_cosine_deviation": 0.00010338753461837769,
+            "n_decisions": 200,
+            "pair": 4,
+            "speedup": 2.384070233800093
+          }
+        ]
+      },
+      "Baseline configuration": "FP32 GPU at batch32 and64",
+      "Controlled variables": "Same100 pairs, model, fixed thread/TF32 settings and timing boundary",
+      "Dataset and sample size": "100 cosine pairs and200 fixed judge decisions/arm",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "100 cosine pairs and200 fixed judge decisions/arm",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "FP16 with original FP32 weights restored between arms",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Numerical fidelity is not factual accuracy. Threshold stability applies only to tested inputs/cutoff; conversion/setup excluded.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Five alternating-order pairs at each of two batch sizes",
+      "Potential confounding variables": "Numerical fidelity is not factual accuracy. Threshold stability applies only to tested inputs/cutoff; conversion/setup excluded.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/raw_measurements/embedding_repetitions.json",
+        "docs/task14d/statistical_tables/precision_pairs.csv"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "What speed/memory benefit and numerical deviation arise from FP16?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E6",
+    "title": "Precision fidelity/performance"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "kernel_timings": 80
+      },
+      "Baseline configuration": "Full normalized A@B.T diagonal",
+      "Controlled variables": "Dimension768, FP32, seed1435, identical normalized tensors",
+      "Dataset and sample size": "Synthetic tensor kernels, not textual model inference",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "Synthetic tensor kernels, not textual model inference",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Paired multiply/reduce; B32,128,512,1024 on CPU/GPU",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "GPU launch overhead affects small B; prior result liveness affects observed peaks. Analytical output storage is not measured RSS.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "One warm-up and five timings per16 configurations",
+      "Potential confounding variables": "GPU launch overhead affects small B; prior result liveness affects observed peaks. Analytical output storage is not measured RSS.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/raw_measurements/embedding_repetitions.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "When is computing only matched similarities cheaper?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E7",
+    "title": "Paired cosine/full matrix"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "checkpoint_fraction_reduction": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.07016294356184738,
+          "max": 0.6734281316014101,
+          "mean": 0.571670483805925,
+          "mean_CI95": [
+            0.47882665956646203,
+            0.6645143080453879
+          ],
+          "median": 0.5837102634904232,
+          "min": 0.4755038919305562,
+          "n": 5,
+          "sd": 0.074773710419062
+        },
+        "optimized": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.12693340005353093,
+          "max": 1.3475341000012122,
+          "mean": 1.194877979985904,
+          "mean_CI95": [
+            1.0150013267747628,
+            1.374754633197045
+          ],
+          "median": 1.1950361999915913,
+          "min": 0.9711157999699935,
+          "n": 5,
+          "sd": 0.14486741459151362
+        },
+        "optimized_checkpoint": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.037260300770867616,
+          "max": 0.5565745001658797,
+          "mean": 0.43521499992348256,
+          "mean_CI95": [
+            0.3412481407626798,
+            0.5291818590842854
+          ],
+          "median": 0.4101179995923303,
+          "min": 0.3530092000728473,
+          "n": 5,
+          "sd": 0.0756781700176043
+        },
+        "original": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.25216690002707765,
+          "max": 2.5331841000006534,
+          "mean": 2.343566419999115,
+          "mean_CI95": [
+            2.137420245793766,
+            2.5497125942044643
+          ],
+          "median": 2.3245634000049904,
+          "min": 2.1396282999776304,
+          "n": 5,
+          "sd": 0.1660241212627311
+        },
+        "original_checkpoint": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.07733480131719261,
+          "max": 1.080954099947121,
+          "mean": 1.018433000065852,
+          "mean_CI95": [
+            0.9499905945754552,
+            1.0868754055562486
+          ],
+          "median": 1.0200330000952817,
+          "min": 0.9461919003515504,
+          "n": 5,
+          "sd": 0.0551215188564764
+        },
+        "paired_speedups": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.065315997001548,
+          "max": 2.5602627411648684,
+          "mean": 1.9907330790187299,
+          "mean_CI95": [
+            1.5705378845911193,
+            2.4109282734463404
+          ],
+          "median": 1.9146225353408497,
+          "min": 1.6537312881117054,
+          "n": 5,
+          "paired_bootstrap_mean_CI95": [
+            1.758087787003363,
+            2.301188391995194
+          ],
+          "paired_difference_effect_dz": 4.7449133346085715,
+          "sd": 0.3384129644054108
+        },
+        "timing_definition": "Full publication spans; nested serialization/fsync/replace components are NOT added again. Optimized includes checkpoint-store initialization."
+      },
+      "Baseline configuration": "Original full-state scheduler/persistence",
+      "Controlled variables": "Same132 jobs,99 simulated completions, input hash, quota pattern, atomic/fsync/WAL FULL conditions",
+      "Dataset and sample size": "One complete deterministic workload run is the timing unit",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "One complete deterministic workload run is the timing unit",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Optimized incremental checkpoint/journal and readiness grouping",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Joint implementation bundle; no pure checkpoint-only attribution or physical power-loss guarantee. Historical2.78x/71.4% remain separate.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Five serial paired processes, alternating variant order",
+      "Potential confounding variables": "Joint implementation bundle; no pure checkpoint-only attribution or physical power-loss guarantee. Historical2.78x/71.4% remain separate.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/raw_measurements/checkpoint_pairs.json",
+        "benchmarks/task11b/original_scheduling.py"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "Does incremental durable state improve the same99-completion pipeline?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E8",
+    "title": "Durable checkpoint/scheduler optimization"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "largest_fully_completed": 9999,
+        "largest_plan": "BOUNDED_PARTIAL"
+      },
+      "Baseline configuration": "Completed99 and999 simulated-completion plans",
+      "Controlled variables": "Same deterministic provider/semantic fixtures and limits within each published harness",
+      "Dataset and sample size": "Largest fully completed9999;49998 plan remains partial",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "Largest fully completed9999;49998 plan remains partial",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Requested workload up to9999 and49998",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Software timing and simulated service/quota clocks are separate; partial planned counts are not completed work or hosted inference.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Large historical sizes n1; no new large benchmark",
+      "Potential confounding variables": "Software timing and simulated service/quota clocks are separate; partial planned counts are not completed work or hosted inference.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task11b/SCALABILITY_RESULTS.json",
+        "benchmarks/task11b"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "Where does durable synthetic scheduling cease to finish within its bound?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E9",
+    "title": "Pipeline scalability"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "after": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 4.489900020416826,
+          "max": 81.19240001542494,
+          "mean": 74.19992000795901,
+          "mean_CI95": [
+            68.82221584171552,
+            79.5776241742025
+          ],
+          "median": 71.98960002278909,
+          "min": 71.06769998790696,
+          "n": 5,
+          "sd": 4.331046220252071
+        },
+        "before": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 6.2624000129289925,
+          "max": 217.0505999820307,
+          "mean": 208.6703399894759,
+          "mean_CI95": [
+            201.85586781314112,
+            215.4848121658107
+          ],
+          "median": 206.437399960123,
+          "min": 203.6705000209622,
+          "n": 5,
+          "sd": 5.488177305770997
+        },
+        "ratio_of_medians": 2.8676003185845316,
+        "scope": "Different historical before/after sessions, five samples each; covering index plus rowid-first payload selection; not a paired index-only causal estimate"
+      },
+      "Baseline configuration": "Historical before query; new isolated unindexed fixed query",
+      "Controlled variables": "Fixed payload/query/page/connection and warm-cache condition within experiment",
+      "Dataset and sample size": "Historical200/10000/50000 rows,100-row pages; new200/5000/50000,50-row pages",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "Historical200/10000/50000 rows,100-row pages; new200/5000/50000,50-row pages",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Covering index/rowid-first application query; isolated index-only variant",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Historical optimization bundles index/query changes; new schema is illustrative. No cold-cache or universal speedup claim.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Historical five/session; new15 per18 cells",
+      "Potential confounding variables": "Historical optimization bundles index/query changes; new schema is illustrative. No cold-cache or universal speedup claim.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task11/database_before.json",
+        "docs/task11/database_after.json",
+        "docs/task14d/raw_measurements/database_repetitions.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "How do query access paths and depth affect retrieval latency?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E10",
+    "title": "Database retrieval"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "Stage_B_seconds": 1408.296578,
+        "successful_tokens": 53930
+      },
+      "Baseline configuration": "Three-case smoke,6 successes",
+      "Controlled variables": "Primary Llama3.2-3B, temperature0, output caps512/1024, strict rubric, frozen references",
+      "Dataset and sample size": "100 successes,50 cases,50 semantic/merged records;23 historical batches",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "100 successes,50 cases,50 semantic/merged records;23 historical batches",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Stage A30 and Stage B64 new successes",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Cases, time, outputs, availability and polling differ. Smoke full interval unavailable; same-model judging and catalogue provenance unverified.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "One descriptive observation/stage; no new hosted runs",
+      "Potential confounding variables": "Cases, time, outputs, availability and polling differ. Smoke full interval unavailable; same-model judging and catalogue provenance unverified.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task10bb/LIVE_SMOKE.json",
+        "docs/task12br/ACTUAL_STAGE_A_RESULTS.json",
+        "docs/task12b_stage_b/ACTUAL_PERFORMANCE.json"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "What actual throughput/tokens were observed in accepted stages?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E11",
+    "title": "Actual Sheshnag execution"
+  },
+  {
+    "card": {
+      "Actual observed results": {
+        "agreement": {
+          "confusion_matrix": [
+            [
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              10,
+              18
+            ]
+          ],
+          "exact_overall_score_agreement": 0.5625,
+          "kappa_undefined_reason": null,
+          "mean_absolute_H_difference": 0.08984375,
+          "n_pairs": 48,
+          "quadratic_weighted_kappa": 0.88
+        },
+        "results": [
+          {
+            "families": 9,
+            "judge": "llama3-2-3b-q4km",
+            "judge_MAE": 0.06930555555555556,
+            "judge_MAE_CI95": [
+              0.021524305555555553,
+              0.1305833333333332
+            ],
+            "judge_RMSE": 0.1107824131148783,
+            "n": 9,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.20796807236141626,
+                -0.009884886625740271
+              ],
+              "mean": -0.11750607205761805,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 9,
+              "n_rows": 9,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.1868116276131736,
+            "semantic_MAE_CI95": [
+              0.13368985541164877,
+              0.23463504980835637
+            ],
+            "semantic_RMSE": 0.2026400347292147,
+            "spearman_J_H": 0.5949422064001083,
+            "spearman_S_H": 0.223606797749979
+          },
+          {
+            "families": 10,
+            "judge": "openai/gpt-oss-120b",
+            "judge_MAE": 0.07625000000000001,
+            "judge_MAE_CI95": [
+              0.04794323553948832,
+              0.11791666666666666
+            ],
+            "judge_RMSE": 0.12357748270121556,
+            "n": 26,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.1649853077890544,
+                -0.06366672240383929
+              ],
+              "mean": -0.12023370719872989,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 10,
+              "n_rows": 26,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.19648370719872987,
+            "semantic_MAE_CI95": [
+              0.1440687398951162,
+              0.23659532784387982
+            ],
+            "semantic_RMSE": 0.2849324667846393,
+            "spearman_J_H": 0.934684199436002,
+            "spearman_S_H": 0.5869492877899907
+          },
+          {
+            "families": 10,
+            "judge": "qwen/qwen3.8-27b",
+            "judge_MAE": 0.12788461538461537,
+            "judge_MAE_CI95": [
+              0.09999289772727273,
+              0.16119921875
+            ],
+            "judge_RMSE": 0.17419112513823165,
+            "n": 26,
+            "paired_MAE_J_minus_S": {
+              "CI95": [
+                -0.11254741784081577,
+                -0.01598768474703486
+              ],
+              "mean": -0.06859909181411449,
+              "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+              "n_families": 10,
+              "n_rows": 26,
+              "resamples": 2000,
+              "seed": 1435
+            },
+            "semantic_MAE": 0.19648370719872987,
+            "semantic_MAE_CI95": [
+              0.1440687398951162,
+              0.23659532784387982
+            ],
+            "semantic_RMSE": 0.2849324667846393,
+            "spearman_J_H": 0.9668230606498823,
+            "spearman_S_H": 0.5869492877899907
+          }
+        ]
+      },
+      "Baseline configuration": "Predeclared four-dimension H and ordinal holistic ratings",
+      "Controlled variables": "Frozen48 IDs/contexts/rubric, two independent role attestations, consensus tolerance0.25",
+      "Dataset and sample size": "96 assessments/48 examples;40 representative+8 diagnostic;35+7 resolved",
+      "Dependent variables": "Rubric scores/disagreement/error for science; synchronized wall/throughput/memory/numerical deviation for systems, as applicable.",
+      "Experimental unit": "96 assessments/48 examples;40 representative+8 diagnostic;35+7 resolved",
+      "Hardware": "Actual remote serving hardware unreported for hosted studies. Local: i7-13620H laptop, RTX4050 Laptop6GB; exact metadata in raw measurements.",
+      "Independent variables": "Automatic metric/judge on representative strata; separate enriched diagnostics",
+      "Interpretation": "Use the measured table and limited estimand; association/disagreement are not universal factual correctness.",
+      "Limitations": "Owner-attested independence; human H is not infallible truth. Category balance and selective resolution prevent population accuracy; breakpoint unestablished.",
+      "Mathematical metric definitions": "J=overall judge score; S=(cosine+1)/2; D=|J−S|; d=J−S; H=mean four human dimensions; E_J=|J−H|, E_S=|S−H|; throughput=completed work/declared wall interval.",
+      "Measurement procedure": "Use persisted immutable outputs; validate hashes/schema/identity, recompute arithmetic and use the stated timing boundaries. Actual local protocols/raw observations are preserved.",
+      "Null hypothesis": "No systematic paired difference where a paired contrast is defined; no formal significance test is claimed.",
+      "Number of measured repetitions": "Two actual reviewers; six disputes pending; zero adjudications",
+      "Potential confounding variables": "Owner-attested independence; human H is not infallible truth. Category balance and selective resolution prevent population accuracy; breakpoint unestablished.",
+      "Random seeds": "1435 for new local selection/statistics; original remote stochastic seeds unreported.",
+      "Raw evidence paths": [
+        "docs/task14d/HUMAN_VALIDATION/completed_analysis/human_analysis.json",
+        "docs/task14d/HUMAN_VALIDATION/ADJUDICATION_REQUIRED.csv"
+      ],
+      "Reproduction command": "Reproduce-Main-Results.cmd --mode full (downstream regeneration, not remote replay); optional local benchmark commands documented separately.",
+      "Research question": "How close are J and S to documented independent reviewer assessments?",
+      "Software and model versions": "Pinned MPNet e8c3b32edf5434bc2275fc9bab85f82640a19130,768 dimensions; existing Torch2.10 CPU/CUDA environments. Hosted aliases/configurations retained in request payloads.",
+      "Statistical procedure": "Family-cluster percentile bootstrap for scientific sample statistics; paired performance ratios and SD/t/paired-bootstrap summaries. No unsupported IID-row or population inference.",
+      "Testable hypothesis": "The stated alternative changes the measured outcome under the documented fixed conditions; reconstructed retrospectively, not a claim of original preregistration."
+    },
+    "id": "E12",
+    "title": "Genuine human validation"
+  }
+]

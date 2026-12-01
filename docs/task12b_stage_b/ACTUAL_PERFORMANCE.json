@@ -1,0 +1,431 @@
+{
+  "status": "COMPLETED_ACTUAL_DAU_STAGE_B",
+  "observed_at": "2026-12-01T15:37:51.923051+00:00",
+  "owner_manifest_sha256": "a6705cd5a834a5e5a6f5cf4eee92ec169e95d80e8b6e403ea9f65da835d6349f",
+  "runtime_sha256": "4df736c2a1584b07ce95bec3728353ebabec0990d6de4008acd3d35d17d33975",
+  "new_successful_completions": 64,
+  "new_candidates": 32,
+  "new_judges": 32,
+  "new_semantic_comparisons": 32,
+  "new_merged_records": 32,
+  "new_remote_batches": 12,
+  "new_logical_requests": 64,
+  "new_failures": 0,
+  "new_unknown_outcomes": 0,
+  "application_retries": 0,
+  "reported_successful_usage": {
+    "prompt_tokens": 27623,
+    "completion_tokens": 8090,
+    "total_tokens": 35713
+  },
+  "cumulative": {
+    "successful_completions": 100,
+    "unique_cases": 50,
+    "candidates": 50,
+    "judges": 50,
+    "semantic_records": 50,
+    "merged_records": 50,
+    "remote_batches": 23,
+    "logical_requests": 101,
+    "historical_gemma_failures": 1,
+    "reported_successful_tokens": 53930
+  },
+  "timing": {
+    "client_start": "2026-12-01T15:12:48.458146+00:00",
+    "client_end": "2026-12-01T15:36:16.754724+00:00",
+    "end_to_end_seconds": 1408.296578,
+    "end_to_end_successes_per_second": 0.04544497302612916,
+    "server_interval_seconds": 1375,
+    "server_interval_successes_per_second": 0.04654545454545454,
+    "server_interval_tokens_per_second": 25.97309090909091,
+    "http": {
+      "batch_status": {
+        "count": 103,
+        "seconds": 10.187999999849126
+      },
+      "batches": {
+        "count": 12,
+        "seconds": 0.5160000000032596
+      },
+      "file_content": {
+        "count": 12,
+        "seconds": 0.5330000000540167
+      },
+      "files": {
+        "count": 12,
+        "seconds": 0.7020000000484288
+      }
+    },
+    "active_batch_windows_seconds": 1382.3620000001974,
+    "local_phases": [
+      {
+        "finished_at": "2026-12-01T15:36:16.300805+00:00",
+        "phase": "full_local_semantic_stage",
+        "seconds": 25.25,
+        "started_at": "2026-12-01T15:35:51.052506+00:00"
+      },
+      {
+        "finished_at": "2026-12-01T15:36:16.382785+00:00",
+        "phase": "merge",
+        "seconds": 0.0779999999795109,
+        "started_at": "2026-12-01T15:36:16.303803+00:00"
+      }
+    ],
+    "new_registration_seconds": 0.0470000000204891,
+    "cumulative_composition_and_registration_seconds": 0.25,
+    "interpretation": "Client interval includes polling, durable writes, queue/execution and local processing. Server interval includes gaps between sequential batches. HTTP status time is client request overhead, not total waiting time; worker durations are provider batch windows, not per-prompt latency. Availability-dependent pilot rates are not steady-state capacity.",
+    "local_encoding_only_seconds_approx": 4.321717500046361
+  },
+  "batches": [
+    {
+      "stage": "candidate_0",
+      "batch_id": "batch-82659332bce241b19de1ce93",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796137968,
+      "completed_at": 1796138087,
+      "validation_seconds": 0,
+      "queue_seconds": 1,
+      "worker_execution_seconds": 118,
+      "server_lifecycle_seconds": 119,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1359,
+        "completion_tokens": 728,
+        "total_tokens": 2087
+      },
+      "input_bytes": 7786,
+      "successful_completions_per_lifecycle_second": 0.05042016806722689
+    },
+    {
+      "stage": "candidate_1",
+      "batch_id": "batch-458c0c3da4144e9d8c151d7f",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138090,
+      "completed_at": 1796138175,
+      "validation_seconds": 0,
+      "queue_seconds": 3,
+      "worker_execution_seconds": 82,
+      "server_lifecycle_seconds": 85,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1301,
+        "completion_tokens": 678,
+        "total_tokens": 1979
+      },
+      "input_bytes": 7436,
+      "successful_completions_per_lifecycle_second": 0.07058823529411765
+    },
+    {
+      "stage": "candidate_2",
+      "batch_id": "batch-9aae13fdfcb94025b9112b8f",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138181,
+      "completed_at": 1796138284,
+      "validation_seconds": 0,
+      "queue_seconds": 0,
+      "worker_execution_seconds": 103,
+      "server_lifecycle_seconds": 103,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1267,
+        "completion_tokens": 635,
+        "total_tokens": 1902
+      },
+      "input_bytes": 7160,
+      "successful_completions_per_lifecycle_second": 0.05825242718446602
+    },
+    {
+      "stage": "candidate_3",
+      "batch_id": "batch-478c4b2469464457a0949881",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138287,
+      "completed_at": 1796138409,
+      "validation_seconds": 0,
+      "queue_seconds": 2,
+      "worker_execution_seconds": 120,
+      "server_lifecycle_seconds": 122,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1281,
+        "completion_tokens": 754,
+        "total_tokens": 2035
+      },
+      "input_bytes": 7315,
+      "successful_completions_per_lifecycle_second": 0.04918032786885246
+    },
+    {
+      "stage": "candidate_4",
+      "batch_id": "batch-83cd6354306a4e1a8cbe798d",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138424,
+      "completed_at": 1796138466,
+      "validation_seconds": 0,
+      "queue_seconds": 2,
+      "worker_execution_seconds": 40,
+      "server_lifecycle_seconds": 42,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1231,
+        "completion_tokens": 312,
+        "total_tokens": 1543
+      },
+      "input_bytes": 7112,
+      "successful_completions_per_lifecycle_second": 0.14285714285714285
+    },
+    {
+      "stage": "candidate_5",
+      "batch_id": "batch-09155e92ea3f4c38b157f50b",
+      "logical_requests": 2,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 2,
+        "failed": 0,
+        "missing": 0,
+        "successful": 2,
+        "unexpected": 0
+      },
+      "created_at": 1796138470,
+      "completed_at": 1796138479,
+      "validation_seconds": 0,
+      "queue_seconds": 1,
+      "worker_execution_seconds": 8,
+      "server_lifecycle_seconds": 9,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 408,
+        "completion_tokens": 57,
+        "total_tokens": 465
+      },
+      "input_bytes": 2416,
+      "successful_completions_per_lifecycle_second": 0.2222222222222222
+    },
+    {
+      "stage": "judge_0",
+      "batch_id": "batch-7cc08ea0da8240ed8c54349c",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138486,
+      "completed_at": 1796138659,
+      "validation_seconds": 0,
+      "queue_seconds": 2,
+      "worker_execution_seconds": 171,
+      "server_lifecycle_seconds": 173,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 4129,
+        "completion_tokens": 974,
+        "total_tokens": 5103
+      },
+      "input_bytes": 24853,
+      "successful_completions_per_lifecycle_second": 0.03468208092485549
+    },
+    {
+      "stage": "judge_1",
+      "batch_id": "batch-ed203152efd545d6bf785130",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138667,
+      "completed_at": 1796138829,
+      "validation_seconds": 0,
+      "queue_seconds": 1,
+      "worker_execution_seconds": 161,
+      "server_lifecycle_seconds": 162,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 4026,
+        "completion_tokens": 911,
+        "total_tokens": 4937
+      },
+      "input_bytes": 24187,
+      "successful_completions_per_lifecycle_second": 0.037037037037037035
+    },
+    {
+      "stage": "judge_2",
+      "batch_id": "batch-7e3d4d74e10044b699ba75a5",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796138834,
+      "completed_at": 1796138999,
+      "validation_seconds": 0,
+      "queue_seconds": 0,
+      "worker_execution_seconds": 165,
+      "server_lifecycle_seconds": 165,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 3896,
+        "completion_tokens": 971,
+        "total_tokens": 4867
+      },
+      "input_bytes": 23417,
+      "successful_completions_per_lifecycle_second": 0.03636363636363636
+    },
+    {
+      "stage": "judge_3",
+      "batch_id": "batch-041cfed75a4e444dbd72bb7f",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796139001,
+      "completed_at": 1796139140,
+      "validation_seconds": 0,
+      "queue_seconds": 1,
+      "worker_execution_seconds": 138,
+      "server_lifecycle_seconds": 139,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 4057,
+        "completion_tokens": 783,
+        "total_tokens": 4840
+      },
+      "input_bytes": 24125,
+      "successful_completions_per_lifecycle_second": 0.04316546762589928
+    },
+    {
+      "stage": "judge_4",
+      "batch_id": "batch-b8787aedd59d4f0fa92b0a3b",
+      "logical_requests": 6,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 6,
+        "failed": 0,
+        "missing": 0,
+        "successful": 6,
+        "unexpected": 0
+      },
+      "created_at": 1796139153,
+      "completed_at": 1796139279,
+      "validation_seconds": 0,
+      "queue_seconds": 0,
+      "worker_execution_seconds": 126,
+      "server_lifecycle_seconds": 126,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 3544,
+        "completion_tokens": 986,
+        "total_tokens": 4530
+      },
+      "input_bytes": 22237,
+      "successful_completions_per_lifecycle_second": 0.047619047619047616
+    },
+    {
+      "stage": "judge_5",
+      "batch_id": "batch-30e038d3a109451c9347e3b7",
+      "logical_requests": 2,
+      "reconciliation": {
+        "duplicate": 0,
+        "expected": 2,
+        "failed": 0,
+        "missing": 0,
+        "successful": 2,
+        "unexpected": 0
+      },
+      "created_at": 1796139289,
+      "completed_at": 1796139343,
+      "validation_seconds": 0,
+      "queue_seconds": 4,
+      "worker_execution_seconds": 50,
+      "server_lifecycle_seconds": 54,
+      "upstream_attempts": null,
+      "timestamp_basis": "requested_at is set on successful validation in reviewed upstream validator; installed revision not attested",
+      "usage": {
+        "prompt_tokens": 1124,
+        "completion_tokens": 301,
+        "total_tokens": 1425
+      },
+      "input_bytes": 7197,
+      "successful_completions_per_lifecycle_second": 0.037037037037037035
+    }
+  ],
+  "dashboard": {
+    "stage_b_id": "sheshnag_4df736c2a1584b07",
+    "cumulative_id": "sheshnag_ca1240b4c660c109",
+    "overlapping_snapshots_do_not_sum": true
+  },
+  "quota": "UNKNOWN_SERVER_ENFORCED",
+  "worker_retry_actual_count": "UNAVAILABLE unless provider exposes an attempt count; no fabricated zero",
+  "stage_c_started": false,
+  "TASK15A_started": false,
+  "actual_wire_token_estimates": {
+    "candidate": 49785,
+    "judge": 150534
+  },
+  "budget_interpretation": "35713 is successful provider-reported usage; 756459 is the approved conservative three-worker-attempt estimate, not observed usage or a verified institutional allocation."
+}

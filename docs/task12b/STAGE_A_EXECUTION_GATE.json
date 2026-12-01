@@ -1,0 +1,184 @@
+{
+  "schema": "jbp-stage-execution-gate-v1",
+  "stage": "A",
+  "config_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed",
+  "decision": "COMPLETED_ACTUAL_STAGE_A",
+  "owner_authorization": true,
+  "owner_scope": {
+    "case_count": 15,
+    "candidate_generations": 15,
+    "judge_evaluations": 15,
+    "nominal_successes": 30,
+    "semantic_comparisons": 15,
+    "merged_records": 15,
+    "upstream_attempt_cap": 90,
+    "estimated_token_cap": 344208,
+    "application_retries": 0,
+    "financial_charge_cap": 0
+  },
+  "manifest_unchanged": true,
+  "original_manifest_execution_authorized_flag": "Historical preparation flag remains false in immutable approved manifest; current owner approval is this separate status layer plus private owner receipt.",
+  "institutional_stage_allowance": "Documented ordinary personal-key batch workflow with actual server admission; no numerical allocation/admin attestation claimed",
+  "remaining_quota": "UNKNOWN",
+  "active_worker_batch_limit": "Original six-row batches admitted and completed; no larger limit inferred",
+  "capacity": {
+    "workers_online": 4,
+    "workers_idle": 4,
+    "as_of": 1796133207,
+    "loaded": [
+      "llama3-2-3b-q4km",
+      "qwen3-8b-q4km"
+    ]
+  },
+  "authenticated_catalogue_ids": 35,
+  "read_only_evidence": [
+    {
+      "url": "https://sheshnag-api.dau.ac.in/v1/pool/capacity",
+      "http_status": 200,
+      "sha256": "c8cadad00ce342e05eebcb16cc1f9ddd212feac0f3058e34169e2f83e7bc3040",
+      "observed_at": "2026-12-01T13:53:27.555399+00:00"
+    },
+    {
+      "url": "https://sheshnag-api.dau.ac.in/openapi.json",
+      "http_status": 200,
+      "sha256": "4fc5ecb7fc69c6d62c32fb0a327f4cab156bebb12581c6f3258907b60d911a74",
+      "observed_at": "2026-12-01T13:53:27.831784+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/",
+      "http_status": 200,
+      "sha256": "9f7a81238ea8927008da327619e90d802c53d22adb0b0e29913337f384f9c792",
+      "observed_at": "2026-12-01T13:53:28.066551+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/api/",
+      "http_status": 200,
+      "sha256": "734dba598aea266478e14f6b1b9678db8c6774d24cbd24f90f1f950272f11402",
+      "observed_at": "2026-12-01T13:53:28.125312+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/provider/",
+      "http_status": 200,
+      "sha256": "a6508d29c645887e309db31ee8139e63feda128c9b086f34379f1ef576b445ac",
+      "observed_at": "2026-12-01T13:53:28.187303+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/configuration/",
+      "http_status": 200,
+      "sha256": "ea7f82a95a68cc799fac19ddfe6e86f9aa69635e9c6a3d9ef22261975a97332c",
+      "observed_at": "2026-12-01T13:53:28.252604+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/",
+      "http_status": 200,
+      "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+      "observed_at": "2026-12-01T13:53:28.302145+00:00"
+    }
+  ],
+  "ordinary_usage_interpretation": "Official DAU-hosted documentation describes personal-key batch submission and no-cloud-bill access, but does not grant a quantitative stage allowance. Availability/authentication are not entitlement for the approved resource envelope.",
+  "smaller_workload_review": "No explicit smaller per-student resource grant was found in reviewed DAU documentation. Generic single-prompt/JSONL examples illustrate usage, not a numerical entitlement; no smaller workload inferred.",
+  "not_a_denial_of_service_permission": "Allowance is unverified; no finding that DAU prohibits the workload is asserted.",
+  "new_inference_calls": 30,
+  "new_prompt_uploads": 6,
+  "new_batches": 6,
+  "new_semantic_encoding": 15,
+  "new_failures": 0,
+  "new_unknown_outcomes": 0,
+  "fallback_taken": "TASK12B reopened, actual exact Stage A executed; no TASK15A or later stage",
+  "automatic_expansion_authorized": false,
+  "recorded_at": "2026-12-01T14:31:42.486801+00:00",
+  "prior_decision": {
+    "schema": "jbp-stage-execution-gate-v1",
+    "stage": "A",
+    "config_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed",
+    "decision": "OWNER_APPROVED_PREPARED_BUT_INSTITUTIONALLY_BLOCKED",
+    "owner_authorization": true,
+    "owner_scope": {
+      "case_count": 15,
+      "candidate_generations": 15,
+      "judge_evaluations": 15,
+      "nominal_successes": 30,
+      "semantic_comparisons": 15,
+      "merged_records": 15,
+      "upstream_attempt_cap": 90,
+      "estimated_token_cap": 344208,
+      "application_retries": 0,
+      "financial_charge_cap": 0
+    },
+    "manifest_unchanged": true,
+    "original_manifest_execution_authorized_flag": "Historical preparation flag remains false in immutable approved manifest; current owner approval is this separate status layer plus private owner receipt.",
+    "institutional_stage_allowance": "NOT_ESTABLISHED",
+    "remaining_quota": "UNKNOWN",
+    "active_worker_batch_limit": "NOT_EXPOSED",
+    "capacity": {
+      "workers_online": 4,
+      "workers_idle": 4,
+      "as_of": 1796133207,
+      "loaded": [
+        "llama3-2-3b-q4km",
+        "qwen3-8b-q4km"
+      ]
+    },
+    "authenticated_catalogue_ids": 35,
+    "read_only_evidence": [
+      {
+        "url": "https://sheshnag-api.dau.ac.in/v1/pool/capacity",
+        "http_status": 200,
+        "sha256": "c8cadad00ce342e05eebcb16cc1f9ddd212feac0f3058e34169e2f83e7bc3040",
+        "observed_at": "2026-12-01T13:53:27.555399+00:00"
+      },
+      {
+        "url": "https://sheshnag-api.dau.ac.in/openapi.json",
+        "http_status": 200,
+        "sha256": "4fc5ecb7fc69c6d62c32fb0a327f4cab156bebb12581c6f3258907b60d911a74",
+        "observed_at": "2026-12-01T13:53:27.831784+00:00"
+      },
+      {
+        "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/",
+        "http_status": 200,
+        "sha256": "9f7a81238ea8927008da327619e90d802c53d22adb0b0e29913337f384f9c792",
+        "observed_at": "2026-12-01T13:53:28.066551+00:00"
+      },
+      {
+        "url": "https://sheshnag.dau.ac.in/docs/reference/api/",
+        "http_status": 200,
+        "sha256": "734dba598aea266478e14f6b1b9678db8c6774d24cbd24f90f1f950272f11402",
+        "observed_at": "2026-12-01T13:53:28.125312+00:00"
+      },
+      {
+        "url": "https://sheshnag.dau.ac.in/docs/provider/",
+        "http_status": 200,
+        "sha256": "a6508d29c645887e309db31ee8139e63feda128c9b086f34379f1ef576b445ac",
+        "observed_at": "2026-12-01T13:53:28.187303+00:00"
+      },
+      {
+        "url": "https://sheshnag.dau.ac.in/docs/reference/configuration/",
+        "http_status": 200,
+        "sha256": "ea7f82a95a68cc799fac19ddfe6e86f9aa69635e9c6a3d9ef22261975a97332c",
+        "observed_at": "2026-12-01T13:53:28.252604+00:00"
+      },
+      {
+        "url": "https://sheshnag.dau.ac.in/",
+        "http_status": 200,
+        "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+        "observed_at": "2026-12-01T13:53:28.302145+00:00"
+      }
+    ],
+    "ordinary_usage_interpretation": "Official DAU-hosted documentation describes personal-key batch submission and no-cloud-bill access, but does not grant a quantitative stage allowance. Availability/authentication are not entitlement for the approved resource envelope.",
+    "smaller_workload_review": "No explicit smaller per-student resource grant was found in reviewed DAU documentation. Generic single-prompt/JSONL examples illustrate usage, not a numerical entitlement; no smaller workload inferred.",
+    "not_a_denial_of_service_permission": "Allowance is unverified; no finding that DAU prohibits the workload is asserted.",
+    "new_inference_calls": 0,
+    "new_prompt_uploads": 0,
+    "new_batches": 0,
+    "new_semantic_encoding": 0,
+    "new_failures": 0,
+    "new_unknown_outcomes": 0,
+    "fallback_taken": "TASK14B local release integration and research documentation",
+    "automatic_expansion_authorized": false,
+    "recorded_at": "2026-12-01T13:57:28.751352+00:00"
+  },
+  "numeric_quota_balance": "UNKNOWN_SERVER_ENFORCED",
+  "reassessment": "Previous numerical-allocation evidence threshold was an internal assumption, not a discovered institutional restriction; see docs/task12br/BLOCKER_REASSESSMENT.json",
+  "experiment_id": "sheshnag_64244cf7a526d1fd",
+  "actual_result": "docs/task12br/ACTUAL_STAGE_A_RESULTS.json"
+}

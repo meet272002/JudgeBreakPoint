@@ -1,0 +1,44 @@
+{
+  "task": "TASK12B-R",
+  "status": "EXACT_STAGE_A_COMPLETED_ALTERNATIVES_ASSESSED",
+  "backend": {
+    "passed": 486,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "all_480_prior_passing_IDs_preserved": true,
+    "new_cases": 6
+  },
+  "targeted": {
+    "passed": 62,
+    "failures": 0
+  },
+  "original_owner_manifest_unchanged": true,
+  "API_registration": "PASS_15_ACTUAL_READ_ONLY_RESULTS",
+  "stage_formula_and_output_hashes": "PASS",
+  "completed_resume_zero_network_and_encoding": "PASS",
+  "old_smoke_output_hashes": "UNCHANGED",
+  "prior_review_archive_hashes": "UNCHANGED",
+  "new_actual_completions": 30,
+  "new_semantic_records": 15,
+  "new_merged_records": 15,
+  "new_failed_or_unknown": 0,
+  "model_downloads": 0,
+  "infrastructure_installs": 0,
+  "local_LLM_benchmarks": 0,
+  "Stage_B_or_larger_started": false,
+  "TASK15A_started": false,
+  "source_sha256": {
+    "Scripts/sheshnag_stage_a.py": "3c448347081ce523fa9316b384792894179f7e6a673d5c09bba699bcf842dc8d",
+    "Scripts/sheshnag_experiment.py": "9301e0ab8705b9cf520e78b00dbc43ef105716f9df7ea761cfafad4b9cca8bf1",
+    "tests/test_sheshnag_stage_task12br.py": "48f7747aefeed423ff98730d7214cab1325630e37c32acbce80dbaa40cb3fe33"
+  },
+  "observed_at": "2026-12-01T14:35:45.943309+00:00",
+  "final_targeted_stage_guards": {
+    "passed": 6,
+    "failed": 0
+  },
+  "exact_approved_manifest_bytes_match_original_archive": true,
+  "provider_batch_usage_matches_response_usage": true,
+  "owner_approval_bound_to_one_runtime": true
+}

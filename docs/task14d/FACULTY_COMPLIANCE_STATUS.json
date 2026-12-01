@@ -1,0 +1,192 @@
+{
+  "categories": {
+    "Conceptual understanding30%": "PARTIALLY_FULFILLED: materials prepared; individual viva performance unverified",
+    "Experimental rigour35%": "PARTIALLY_FULFILLED: genuine human comparison now available; six disputes, limited serial repeats and authored sampling remain",
+    "Reproducibility and report15%": "PARTIALLY_FULFILLED: local regeneration verified; final GitHub/Form actions pending",
+    "Results and insight20%": "FULFILLED within explicit sample/observational limits"
+  },
+  "predicted_marks": null,
+  "requirements": [
+    {
+      "category": "Results and insight",
+      "evidence_path": "VIVA_PRESENTATION_PLAN.md",
+      "exact_requirement": "Briefly explain context/problem",
+      "remaining_limitation": "Delivery remains a human activity",
+      "requirement_id": "F01",
+      "status": "FULFILLED",
+      "verification": "Problem/question and main finding lead the plan",
+      "weight_percent": 20
+    },
+    {
+      "category": "Experimental rigour",
+      "evidence_path": "EXPERIMENTAL_DESIGN.md",
+      "exact_requirement": "Baseline, what varied, held fixed, how measured",
+      "remaining_limitation": "Retrospective design reconstruction, not retroactive preregistration",
+      "requirement_id": "F02",
+      "status": "FULFILLED",
+      "verification": "12 experiment cards with22 fields and raw paths",
+      "weight_percent": 35
+    },
+    {
+      "category": "Experimental rigour",
+      "evidence_path": "STATISTICAL_VERIFICATION.json",
+      "exact_requirement": "Enough runs for error bars",
+      "remaining_limitation": "Large historic sizes/stages single observations; no fabricated bars",
+      "requirement_id": "F03",
+      "status": "PARTIALLY_FULFILLED",
+      "verification": "Five primary GPU/CPU/precision/checkpoint repeats;15 warm SQL samples",
+      "weight_percent": 35
+    },
+    {
+      "category": "Experimental rigour",
+      "evidence_path": "STATISTICAL_METHODS.md",
+      "exact_requirement": "Metrics defined and measured properly",
+      "remaining_limitation": "Proxy scales are not calibrated factual probabilities",
+      "requirement_id": "F04",
+      "status": "FULFILLED",
+      "verification": "Exact C/J/S/D/d/H/E definitions, units, boundaries and deduplication",
+      "weight_percent": 35
+    },
+    {
+      "category": "Experimental rigour",
+      "evidence_path": "HUMAN_VALIDATION/HUMAN_VALIDATION_REPORT.md",
+      "exact_requirement": "Automatic scores checked against hand-labelled examples",
+      "remaining_limitation": "Six total disputes pending, selective missingness and small authored sample",
+      "requirement_id": "F05",
+      "status": "FULFILLED",
+      "verification": "96 genuine assessments;35 representative resolved items compared",
+      "weight_percent": 35
+    },
+    {
+      "category": "Experimental rigour",
+      "evidence_path": "HUMAN_VALIDATION/ADJUDICATION_REQUIRED.csv",
+      "exact_requirement": "Independent human review/adjudication completeness",
+      "remaining_limitation": "Owner directed closure with six pending; no adjudication fabricated",
+      "requirement_id": "F06",
+      "status": "PARTIALLY_FULFILLED",
+      "verification": "Two genuine anonymous roles; six-item adjudication list",
+      "weight_percent": 35
+    },
+    {
+      "category": "Results and insight",
+      "evidence_path": "FIGURE_EVIDENCE_INDEX.json",
+      "exact_requirement": "Key findings and trade-off curves",
+      "remaining_limitation": "Descriptive remote stages are not causal batch-size experiments",
+      "requirement_id": "F07",
+      "status": "FULFILLED",
+      "verification": "18 regenerated PNG/SVG pairs and machine-readable source tables",
+      "weight_percent": 20
+    },
+    {
+      "category": "Results and insight",
+      "evidence_path": "FAILURE_MODE_ANALYSIS.md",
+      "exact_requirement": "Where things break and why",
+      "remaining_limitation": "No unsupported exact breakpoint or self-preference cause",
+      "requirement_id": "F08",
+      "status": "FULFILLED",
+      "verification": "Observed failures separated from alternative explanations",
+      "weight_percent": 20
+    },
+    {
+      "category": "Reproducibility and report",
+      "evidence_path": "REPRODUCIBILITY_REPORT.md",
+      "exact_requirement": "One command regenerates main result",
+      "remaining_limitation": "Not hosted replay or independent embedding regeneration",
+      "requirement_id": "F09",
+      "status": "FULFILLED",
+      "verification": "Actual credential-free downstream regeneration includes genuine reviews",
+      "weight_percent": 15
+    },
+    {
+      "category": "Reproducibility and report",
+      "evidence_path": "RECOMMENDATIONS.md",
+      "exact_requirement": "Clear recommendations and honest limitations",
+      "remaining_limitation": "No population accuracy/50000 actual inference claim",
+      "requirement_id": "F10",
+      "status": "FULFILLED",
+      "verification": "Conditional recommendations, explicit accounting and threats",
+      "weight_percent": 15
+    },
+    {
+      "category": "Presentation instruction",
+      "evidence_path": "VIVA_PRESENTATION_PLAN.md",
+      "exact_requirement": "15-minute presentation and5-minute Q&A",
+      "remaining_limitation": "Final PPT deferred by owner until TASK14D review",
+      "requirement_id": "F11",
+      "status": "FULFILLED",
+      "verification": "12-slide plan totals900s plus300s Q&A",
+      "weight_percent": null
+    },
+    {
+      "category": "Conceptual understanding",
+      "evidence_path": "VIVA_QUESTIONS_AND_ANSWERS.md",
+      "exact_requirement": "Each member explains concepts and limits individually",
+      "remaining_limitation": "Individual competence/rehearsal cannot be certified by software",
+      "requirement_id": "F12",
+      "status": "PARTIALLY_FULFILLED",
+      "verification": "60 project-specific questions and follow-ups; whole-system coverage",
+      "weight_percent": 30
+    },
+    {
+      "category": "Submission instruction",
+      "evidence_path": "GITHUB_READINESS.md",
+      "exact_requirement": "Code pushed to GitHub beforehand",
+      "remaining_limitation": "Exact final push requires repository-owner authorization and verification",
+      "requirement_id": "F13",
+      "status": "MANUAL_OWNER_ACTION_REQUIRED",
+      "verification": "Configured repository verified anonymously readable; prepared academic snapshot",
+      "weight_percent": null
+    },
+    {
+      "category": "Submission instruction",
+      "evidence_path": "GITHUB_SUBMISSION_CHECKLIST.md",
+      "exact_requirement": "Share GitHub link in Google Form",
+      "remaining_limitation": "Form URL/submission evidence unavailable",
+      "requirement_id": "F14",
+      "status": "MANUAL_OWNER_ACTION_REQUIRED",
+      "verification": "Repository URL and precise owner checklist provided",
+      "weight_percent": null
+    },
+    {
+      "category": "Presentation instruction",
+      "evidence_path": "FACULTY_DEMO_GUIDE.md",
+      "exact_requirement": "Keep code and presentation setup ready",
+      "remaining_limitation": "Final deck awaits TASK15A approval; rehearse personally",
+      "requirement_id": "F15",
+      "status": "PARTIALLY_FULFILLED",
+      "verification": "Saved-result demo and reproduction verified; backup figures/screenshots",
+      "weight_percent": null
+    },
+    {
+      "category": "Presentation instruction",
+      "evidence_path": "VIVA_PRESENTATION_PLAN.md",
+      "exact_requirement": "Be crisp, precise and breadth first",
+      "remaining_limitation": "Actual speaking discipline requires rehearsal",
+      "requirement_id": "F16",
+      "status": "FULFILLED",
+      "verification": "Main findings first; derivations moved to backup",
+      "weight_percent": null
+    },
+    {
+      "category": "Presentation instruction",
+      "evidence_path": "GITHUB_SUBMISSION_CHECKLIST.md",
+      "exact_requirement": "Even offline join Gmeet and screenshare",
+      "remaining_limitation": "Meeting link/account/event participation not supplied",
+      "requirement_id": "F17",
+      "status": "MANUAL_OWNER_ACTION_REQUIRED",
+      "verification": "Explicit viva-day action in checklist",
+      "weight_percent": null
+    },
+    {
+      "category": "Conceptual understanding",
+      "evidence_path": "VIVA_QUESTIONS_AND_ANSWERS.md",
+      "exact_requirement": "Prepare for Q&A and conceptual what-if questions",
+      "remaining_limitation": "Materials do not establish every member has learned them",
+      "requirement_id": "F18",
+      "status": "FULFILLED",
+      "verification": "Math, systems, critique and numerical follow-ups",
+      "weight_percent": 30
+    }
+  ],
+  "status": "COMPLETED_WITH_EXPLICIT_PENDING_OWNER_ACTIONS"
+}

@@ -1,0 +1,73 @@
+{
+  "task": "TASK10B-B",
+  "status": "COMPLETED_ACTUAL_CAMPUS_SMOKE",
+  "observed_at": "2026-12-01T13:26:34.022268+00:00",
+  "endpoint": "https://sheshnag-api.dau.ac.in/v1",
+  "actual_catalogue_count": 35,
+  "authenticated_catalogue_preflight": "PASS",
+  "owner_scope": "Explicit revised TASK10B-B directive authorized minimal inference within published institutional usage and zero cost, then conditional three-case expansion.",
+  "institutional_permission": "Published ordinary personal-key workflow, owner authorized account/network; no administrator-only gate found",
+  "applicable_cost_usd": 0,
+  "cost_basis": "Published DAU-hosted homepage no-card/no-cloud-bill statement, not a metered billing receipt",
+  "remaining_institutional_quota": "UNKNOWN_SERVER_ENFORCED",
+  "model": "llama3-2-3b-q4km",
+  "catalogue_status": "unverified",
+  "actual_runtime": "llamacpp",
+  "strict_judge_schema": "PASS_ACTUAL_AND_LOCAL_VALIDATION",
+  "minimal_smoke": "COMPLETED",
+  "three_case_smoke": "COMPLETED",
+  "experiment_id": "sheshnag_08e8275bdf41eacb",
+  "config_sha256": "08e8275bdf41eacb8198aa4d9ffeb0d0bcd9bf1dffcfbed65fff692e4bdcd46b",
+  "catalogue_sha256": "e9727be91f41fcc04467f5095ae7d954c925097b2da131e65593197846b9445a",
+  "unique_successful_provider_completions": 6,
+  "failed_gemma_load_requests": 1,
+  "total_logical_requests_submitted": 7,
+  "remote_batches_created": 5,
+  "application_retries": 0,
+  "expansion_reused_first_case_candidate_judge_and_semantic": true,
+  "actual_local_semantic_comparisons": 3,
+  "merged_records": 3,
+  "reference_generations": 0,
+  "provider_reported_successful_usage": {
+    "prompt_tokens": 2551,
+    "completion_tokens": 701,
+    "total_tokens": 3252
+  },
+  "failed_gemma_usage": "NOT_REPORTED",
+  "completed_resume_zero_remote_or_encoding": "PASS",
+  "actual_local_API_registration": "PASS",
+  "credentials_exposed": false,
+  "dependency_installs": 0,
+  "model_downloads": 0,
+  "large_scale_workload_started": false,
+  "scientific_validation": false,
+  "source_sha256": {
+    "Scripts/sheshnag.py": "36d2158ab615e7ea788478650d2fd2ccdab4bd8fc278448bafa70a863048e9bd",
+    "Scripts/sheshnag_cli.py": "da3377e465da8a87988077567d2ae8b36515126187940420d00a97d49017205e",
+    "Scripts/sheshnag_experiment.py": "80d0862d6593a44d1932d1df3160fab0604a824335ab437d150f7a2de29559fc",
+    "Scripts/sheshnag_budget.py": "50bd09505e308bd9c3f62c8d86f799667985ab17dfbea6763388542cb5018880",
+    "backend/main.py": "a383251817950479a8eeb0b93e71c2209b9bb71233a748849467bff387be1c31",
+    "deployment/sheshnag.env.example": "37adcf1794722ea48094b7f2b159067529542d92a0c0c7081b2a3f3efb95990d",
+    "tests/test_sheshnag_task10b.py": "a76be4a9b79c0c305f29204779a7a364de1c4c59616d22948edeec80a9775240"
+  },
+  "targeted_tests": {
+    "passed": 54,
+    "failures": 0,
+    "errors": 0
+  },
+  "full_final_source_regression": {
+    "passed": 472,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "xml": "regression_preserved.xml"
+  },
+  "final_historical_ID_preservation": {
+    "status": "PASS",
+    "baseline_passed_IDs": 452,
+    "preserved": 452,
+    "new_passed_IDs": 20
+  },
+  "historical_evidence_unchanged": true,
+  "completed_at": "2026-12-01T13:28:57.324330+00:00"
+}

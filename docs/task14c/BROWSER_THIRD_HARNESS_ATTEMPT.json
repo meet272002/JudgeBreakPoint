@@ -1,0 +1,98 @@
+{
+  "status": "FAIL",
+  "hosted_LLM_calls": 0,
+  "semantic_encodings": 0,
+  "benchmark_reruns": 0,
+  "credential_free_release_copy": true,
+  "checks": [
+    {
+      "name": "Snapshot task05 has 200 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04b has 198 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04a has 10 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task12 has 205 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task13 has 217 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_e0c1518f713965fe has 1 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_08e8275bdf41eacb has 3 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_64244cf7a526d1fd has 15 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_4df736c2a1584b07 has 32 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_ca1240b4c660c109 has 50 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Final view displays 50 cases and actual records",
+      "passed": true
+    },
+    {
+      "name": "Sheshnag reliability retains unvalidated-breakpoint and no-human-label statements",
+      "passed": true
+    },
+    {
+      "name": "Controlled scientific status explicitly marks E unavailable and breakpoint NOT_ESTABLISHED",
+      "passed": true
+    },
+    {
+      "name": "Frozen 50-case dataset accessible",
+      "passed": true
+    },
+    {
+      "name": "Actual response explorer accessible",
+      "passed": true
+    },
+    {
+      "name": "Stored hardware benchmark evidence accessible",
+      "passed": true
+    },
+    {
+      "name": "System data and LIVE-disabled state accessible",
+      "passed": true
+    }
+  ],
+  "pages": [
+    "overview",
+    "reliability",
+    "overview",
+    "reliability",
+    "dataset",
+    "responses",
+    "performance",
+    "system",
+    "artifacts"
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "blocked_external_requests": [],
+  "screenshots": [
+    "FINAL_SHESHNAG_50_OVERVIEW.png",
+    "FINAL_SHESHNAG_RELIABILITY.png",
+    "FINAL_SCIENTIFIC_LIMITATIONS.png"
+  ],
+  "failure": "Timeout stored analysis report",
+  "context": "iB\n05_recovery_matched_penalties.svg\nresearch.analysis/figures/05_recovery_matched_penalties.svg\nDownload · 21.6 KiB\n02_proxy_examples.svg\nresearch.analysis/figures/02_proxy_examples.svg\nDownload · 15.9 KiB\n07_semantic_categories_reused.png\nresearch.analysis/figures/07_semantic_categories_reused.png\nDownload · 117.5 KiB\n03_scientific_eligibility.png\nresearch.analysis/figures/03_scientific_eligibility.png\nDownload · 154.1 KiB\n04_recovery_category_scores.png\nresearch.analysis/figures/04_recovery_category_scores.png\nDownload · 138.7 KiB\n02_proxy_examples.png\nresearch.analysis/figures/02_proxy_examples.png\nDownload · 101.5 KiB\n05_recovery_matched_penalties.png\nresearch.analysis/figures/05_recovery_matched_penalties.png\nDownload · 135.9 KiB\n06_recovery_cross_judge.png\nresearch.analysis/figures/06_recovery_cross_judge.png\nDownload · 115.1 KiB\n01_threshold_sensitivity.png\nresearch.analysis/figures/01_threshold_sensitivity.png\nDownload · 242.0 KiB\n07_semantic_categories_reused.svg\nresearch.analysis/figures/07_semantic_categories_reused.svg\nDownload · 26.5 KiB\n1–12 of 15 records\nLocal-only workspace · No hosted completions\nC = cosine · S = (C + 1) / 2 · D = |J − S| · d = J − S\nblocking_fifo"
+}

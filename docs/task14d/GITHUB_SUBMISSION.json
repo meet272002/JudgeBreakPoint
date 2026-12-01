@@ -1,0 +1,10 @@
+{
+  "status": "PREPARED_NOT_PUSHED",
+  "remote": "https://github.com/meet272002/JudgeBreakPoint",
+  "branch": "faculty-task14d-final",
+  "publication_authorized": false,
+  "reason": "Configured public remote is verified, but authorization to publish this final academic snapshot is not established.",
+  "owner_action": "Authorize and push the prepared academic snapshot to a new branch; verify remote commit and submit its link through the faculty Google Form. No force-push or implicit main overwrite.",
+  "snapshot_commit_receipt": "External archive verification receipt records prepared commit SHA; this avoids self-referential commit hashes.",
+  "original_worktree_preserved": true
+}

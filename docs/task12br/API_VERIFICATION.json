@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "experiment_id": "sheshnag_64244cf7a526d1fd",
+  "actual_read_only_records": 15,
+  "remote_network_called_by_dashboard": false,
+  "foreground_active": false
+}

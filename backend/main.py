@@ -142,8 +142,10 @@ def create_app(settings=None):
     @app.get(prefix+'/providers/sheshnag',tags=['system'])
     def sheshnag_provider():
         # Local configuration/registration only. No campus network request.
-        return dict(provider='SHESHNAG',endpoint='https://sheshnag.dau.ac.in/v1',integration='OFFLINE_IMPLEMENTED',remote_verification='DEFERRED_CAMPUS_ACCESS_REQUIRED',network_called=False,
-            registered_experiments=repo.sheshnag_ids(),foreground_command='Start-Sheshnag-Experiment.cmd',live_submission='Explicit campus command, genuine quota/cost evidence and owner confirmation required')
+        identifiers=repo.sheshnag_ids()
+        actual=[identifier for identifier in identifiers if (repo.files.read(repo.sheshnag_run(identifier)/'registration.json') or {}).get('metadata',{}).get('provenance',{}).get('synthetic') is False]
+        return dict(provider='SHESHNAG',endpoint='https://sheshnag-api.dau.ac.in/v1',integration='BATCH_IMPLEMENTED',remote_verification='ACTUAL_COMPLETED_REGISTRATIONS_PRESENT' if actual else 'NO_ACTUAL_RUN_REGISTRATION',network_called=False,
+            registered_experiments=identifiers,registered_actual_experiments=actual,current_remote_capacity='NOT_CHECKED_BY_DASHBOARD',foreground_command='Start-Sheshnag-Experiment.cmd',live_submission='Exact stage authorization and current institutional resource/cost checks required; registrations do not authorize further inference')
 
     @app.get(prefix+'/database',tags=['system'])
     def database():

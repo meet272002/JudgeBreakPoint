@@ -1,0 +1,461 @@
+{
+  "observed_at": "2026-12-01T13:04:19.199910+00:00",
+  "authenticated": true,
+  "models": [
+    {
+      "id": "gemma3-12b-it-q4km",
+      "status": "unverified",
+      "runtime": "llamacpp",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "gemma3-12b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "gemma3-27b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "gemma3-4b-q4km",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "gemma4-12b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "gemma4-26b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "gemma4-latest-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": true
+      }
+    },
+    {
+      "id": "glm-4-7-flash-latest-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 202752,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "gpt-oss-20b-mxfp4",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "MXFP4",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-iq1-m-iq1m",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "IQ1_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-iq2-xxs-iq2xxs",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "IQ2_XXS",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q2-k-xl-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q3-k-xl-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q4-k-m-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q5-k-m-q5km",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q5_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q6-k-q6k",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q6_K",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8-27b-gguf-ud-q8-k-xl-q4km",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8b-gguf-q2-k-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 40960,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8b-gguf-q4-k-m-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 40960,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "hf-co-unsloth-qwen3-8b-gguf-q8-0-unknown",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 40960,
+      "quantization": "unknown",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "llama31-8b-q4km",
+      "status": "unverified",
+      "runtime": "llamacpp",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "llama3-2-3b-q4km",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 131072,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "ministral-3-3b",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "nomic-embed-text-f16",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "embedding",
+      "context_length": 8192,
+      "quantization": "F16",
+      "capabilities": {
+        "embeddings": true,
+        "json_mode": false,
+        "vision": false
+      }
+    },
+    {
+      "id": "nuextract-3-8b-q40",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 4096,
+      "quantization": "Q4_0",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen25-14b-q4km",
+      "status": "unverified",
+      "runtime": "llamacpp",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen2-5-coder-32b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 32768,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-32b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 40960,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-5-4b",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-6-27b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen36-27b-q4kxl",
+      "status": "active",
+      "runtime": "llamacpp",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_XL",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-8b-q4km",
+      "status": "unverified",
+      "runtime": "llamacpp",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-8-latest",
+      "status": "unverified",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": null,
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen3-coder-30b-q4km",
+      "status": "active",
+      "runtime": "ollama",
+      "task_type": "chat",
+      "context_length": 262144,
+      "quantization": "Q4_K_M",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    },
+    {
+      "id": "qwen-qwen3-8-27b-fp8-fp8",
+      "status": "unverified",
+      "runtime": "vllm",
+      "task_type": "chat",
+      "context_length": null,
+      "quantization": "fp8",
+      "capabilities": {
+        "embeddings": false,
+        "json_mode": true,
+        "vision": false
+      }
+    }
+  ]
+}

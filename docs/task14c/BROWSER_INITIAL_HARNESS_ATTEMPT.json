@@ -1,0 +1,15 @@
+{
+  "status": "FAIL",
+  "hosted_LLM_calls": 0,
+  "semantic_encodings": 0,
+  "benchmark_reruns": 0,
+  "credential_free_release_copy": true,
+  "checks": [],
+  "pages": [],
+  "console_errors": [],
+  "exceptions": [],
+  "blocked_external_requests": [],
+  "screenshots": [],
+  "failure": "Object reference chain is too long",
+  "context": "antic similarity · S\n0\n0.25\n0.5\n0.75\n1\nJudge profiles, side by side\n\nDescriptive means within this snapshot\n\nDisagreement DJudge JSemantic S\ngpt-oss-120b\nqwen3.8-27b\n0\n0.25\n0.5\n0.75\n1\nSemantic similarity measures alignment to a draft reference, not independently measured correctness.\nMean judge score · J\n0.980\nn = 200 judge evaluations\nMean semantic similarity · S\n0.800\nn = 100 distinct responses\nCross-judge Pearson r\n0.738\n100 matched responses\nPerfect-score saturation\n80.0%\nJ = 1 · inspect each judge separately\nCoverage across domains\n\n50 distinct cases · counts shown as evaluations\n\nEvaluations\ntechnology\neducation\ncareer\ngeneral_reasoning\nconsumer_decisions\n0\n15\n30\n45\n60\nSystems intelligence\n\nAccepted TASK06 hardware measurements\n\nFP32\nBest measured GPU throughput\n37.95 pairs / second\n\nBatch 64 · 2.64 s warm median · 3 repetitions\n\nHardware benchmarks are separate from scientific evaluation records.\nOpen performance lab\nExperiment coverage\n\nSelected snapshot only; no cross-snapshot pooling\n\n100 candidate responses\n100 semantic comparisons\n200 linked judge evaluations\nCOMPLETED\nLocal-only workspace · No hosted completions\nC = cosine · S = (C + 1) / 2 · D = |J − S| · d = J − S\n15"
+}

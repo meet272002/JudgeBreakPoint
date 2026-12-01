@@ -1,0 +1,38 @@
+{
+  "task": "TASK14B",
+  "status": "LOCAL_RELEASE_AND_RESEARCH_DOCUMENTATION_COMPLETE_STAGE_A_BLOCKED",
+  "observed_at": "2026-12-01T14:00:29.879569+00:00",
+  "stage_a": {
+    "owner_approved": true,
+    "manifest_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed",
+    "manifest_unchanged": true,
+    "institutional_allowance_verified": false,
+    "worker_batch_limit_verified": false,
+    "smaller_explicit_allowance_found": false,
+    "new_inference": 0
+  },
+  "backend": {
+    "passed": 480,
+    "skipped": 1,
+    "failed": 0,
+    "errors": 0,
+    "prior_IDs_preserved": 476,
+    "new_checks_passed": 4
+  },
+  "release_payload": "PASS_NO_CREDENTIALS_NO_PRIVATE_DATABASE_NO_NETWORK_NO_MODEL_INITIALIZATION",
+  "frontend": "UNCHANGED_SOURCE_AND_BUILD_PRIOR_CHECKS_REUSED",
+  "preserved_public_scientific_members": 674,
+  "baseline_completed_output_hashes": "PASS",
+  "previous_review_archives": "UNCHANGED",
+  "dependency_installs": 0,
+  "model_downloads": 0,
+  "new_remote_batches": 0,
+  "new_semantic_encoding": 0,
+  "publication_or_deployment": false,
+  "source_sha256": {
+    "Scripts/import_sheshnag_release.py": "1b99fc63ae93e52168884251408d8983d8fc3def0514a85ad8362024cdb3acc6",
+    "Scripts/verify_task14b_release.py": "cc450fd5ce68d735bc4c6fcccccdcd5c9322110c8b806495eb3aefbdc72ecead",
+    "tests/test_sheshnag_release_task14b.py": "a7b4c67cb518caf446dd038c735e6d90b363da05fff7d76ec123b676ffd5df0a",
+    "backend/main.py": "464cf2554c46055b1f67afdba13088b8d6bf4bf31b8f9f1cfa8dca6582769714"
+  }
+}

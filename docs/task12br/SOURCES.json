@@ -1,0 +1,127 @@
+{
+  "reviewed_at": "2026-12-01T14:28:56.516756+00:00",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/batches.py",
+      "error": "ConnectTimeout"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/files.py",
+      "status": 200,
+      "sha256": "f6bfc7bc8b504b6ea1b6d926af6116dc9e609e73ddb293be34f48b9ca19ef8de",
+      "observed_at": "2026-12-01T14:11:53.496324+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/auth.py",
+      "status": 200,
+      "sha256": "4475fbd08cd69ff5af36d4511cb6616904a3ca32696fe3aaaa83aa2b6362c108",
+      "observed_at": "2026-12-01T14:11:53.900289+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/users.py",
+      "status": 200,
+      "sha256": "bc3b97ef925eadac4f62cd7f63c4c7bf4df2c14efe8c80e7c11436829a0d4032",
+      "observed_at": "2026-12-01T14:11:54.369059+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/scheduler.py",
+      "status": 200,
+      "sha256": "474b8913aae20c908109e3544f0dbedc5cf9b74300d6d5bdef5a18f1c4c37956",
+      "observed_at": "2026-12-01T14:11:54.903689+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/services/batch_validator.py",
+      "status": 200,
+      "sha256": "c6d8ed91ca14ef9ed3f448313639502149070b26d513c8dfecb552fda846ff2c",
+      "observed_at": "2026-12-01T14:11:55.309740+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/daemon/daemon/hardware.py",
+      "status": 200,
+      "sha256": "0e28478ce12ee0fb66c752aa3b5c23fa6a67fb6b419845ed8242c7f9e0267506",
+      "observed_at": "2026-12-01T14:11:55.711108+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/daemon/daemon/executors/llamacpp.py",
+      "status": 200,
+      "sha256": "9495a3b47f42a48200a13f37b8f5b63534c4b42e98a3c535a59d86fae7fa1b33",
+      "observed_at": "2026-12-01T14:11:56.153732+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/requirements.txt",
+      "status": 200,
+      "sha256": "8143b0a6ced1169dc95f57be4c580690ae368bdf1e4a57913213033d05fb36f7",
+      "observed_at": "2026-12-01T14:11:56.578354+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/package.json",
+      "status": 200,
+      "sha256": "7c79e26b899ffe02c3fcf99cf77b1995c5214d30c02b8a46f4f615e3c3c3c622",
+      "observed_at": "2026-12-01T14:11:56.959828+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/server/README.md",
+      "status": 200,
+      "sha256": "81cd323e5f7f02d22961a715145c59dfe518233da438d2972b990f9a30cae6c5",
+      "observed_at": "2026-12-01T14:11:57.399618+00:00"
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/raw/main/config.json",
+      "status": 200,
+      "sha256": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+      "observed_at": "2026-12-01T14:11:58.015628+00:00"
+    },
+    {
+      "url": "https://huggingface.co/unsloth/Llama-3.2-3B-Instruct/raw/main/config.json",
+      "status": 200,
+      "sha256": "eadff796b79b82cefa0537004668d70a1dd099fd4986b91ef88398ed91b26311",
+      "observed_at": "2026-12-01T14:11:58.357294+00:00"
+    },
+    {
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/batches.py",
+      "sha256": "c5a9377b5c896a5bf7cc7135bf697ee9d3eec1e1489e28bf505da6ad79329138",
+      "evidence": "Reused retained pinned source with hash matching original contract receipt; installed DAU revision not claimed"
+    },
+    {
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/routers/files.py",
+      "sha256": "f6bfc7bc8b504b6ea1b6d926af6116dc9e609e73ddb293be34f48b9ca19ef8de",
+      "evidence": "Reused retained pinned source with hash matching original contract receipt; installed DAU revision not claimed"
+    },
+    {
+      "url": "https://github.com/gamekeepers/sheshnag/blob/c9fde6eec4492f834c131c4e2bda619576557314/backend/services/batch_validator.py",
+      "sha256": "c6d8ed91ca14ef9ed3f448313639502149070b26d513c8dfecb552fda846ff2c",
+      "evidence": "Reused retained pinned source with hash matching original contract receipt; installed DAU revision not claimed"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/",
+      "sha256": "9f7a81238ea8927008da327619e90d802c53d22adb0b0e29913337f384f9c792",
+      "evidence": "Successful public HTTPS GET during TASK12B-R; retained document bytes"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/api/",
+      "sha256": "734dba598aea266478e14f6b1b9678db8c6774d24cbd24f90f1f950272f11402",
+      "evidence": "Successful public HTTPS GET during TASK12B-R; retained document bytes"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/",
+      "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+      "evidence": "Successful public HTTPS GET during TASK12B-R; retained document bytes"
+    },
+    {
+      "url": "https://sheshnag.io/self-host/",
+      "sha256": "e961b4b70ec60a330505163826d7f483d932a424f005a988bcb1ee00bf13a9c3",
+      "evidence": "Successful public HTTPS GET during TASK12B-R; retained document bytes"
+    },
+    {
+      "url": "https://sheshnag.io/reference/configuration/",
+      "sha256": "6030944efb3e3aaeb71d23c7120a956539fc0a6b99150e2caed4e9f0b7ac9dc8",
+      "evidence": "Successful public HTTPS GET during TASK12B-R; retained document bytes"
+    }
+  ],
+  "notes": [
+    "Only primary documentation, pinned source and model publisher/quantizer metadata used.",
+    "A missing quota implementation in pinned reference source is not proof of no gateway/account quota on DAU.",
+    "Documented ordinary personal-key workflow plus exact bounded owner scope and actual authoritative server admission is the execution basis. No administrator attestation or unlimited allowance was fabricated.",
+    "Only metadata/configuration/documentation were transferred; no model weights or infrastructure installed."
+  ]
+}

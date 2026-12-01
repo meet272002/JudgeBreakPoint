@@ -73,7 +73,21 @@ def polling():
 def test_default_client_cannot_contact_campus():
     with pytest.raises(ContractError,match='Campus network'):Client(Configuration('SYNTHETIC'))
 
-@pytest.mark.parametrize('url',['http://sheshnag.dau.ac.in/v1','https://other.example/v1','https://sheshnag.dau.ac.in.evil/v1','https://private@sheshnag.dau.ac.in/v1','https://sheshnag.dau.ac.in/v1?key=x'])
+@pytest.mark.parametrize('url',[
+    'http://sheshnag.dau.ac.in/v1',
+    'https://sheshnag.dau.ac.in.evil/v1',
+    'https://private@sheshnag.dau.ac.in/v1',
+    'https://sheshnag.dau.ac.in/v1?key=x',
+    'https://sheshnag.dau.ac.in/v1',
+    'http://sheshnag-api.dau.ac.in/v1',
+    'https://other.example/v1',
+    'https://sheshnag-api.dau.ac.in.evil/v1',
+    'https://private@sheshnag-api.dau.ac.in/v1',
+    'https://sheshnag-api.dau.ac.in:444/v1',
+    'https://sheshnag-api.dau.ac.in/v1?key=x',
+    'https://sheshnag-api.dau.ac.in/v1#fragment',
+    'https://sheshnag-api.dau.ac.in/v2',
+])
 def test_endpoint_cannot_bypass_network_policy(url):
     with pytest.raises(ContractError):Configuration('SYNTHETIC',url)
 
@@ -237,3 +251,111 @@ def test_changed_completed_output_is_not_regenerated(experiment,server):
     (experiment.directory/'candidate.jsonl').write_text('{}\n')
     with pytest.raises(ContractError,match='changed'):experiment.run(authorized=True,poll=polling(),sentence_model=Encoder())
     assert server.calls==calls
+
+
+@pytest.mark.parametrize('suffix',['','/'])
+def test_owner_verified_endpoint_is_pinned_in_plan_and_transport(suffix):
+    from Scripts.sheshnag import BASE_URL
+    expected='https://sheshnag-api.dau.ac.in/v1'
+    config=Configuration('SYNTHETIC',expected+suffix)
+    assert config.base_url==BASE_URL==expected
+    assert plan(synthetic_cases(),['test-candidate'],['test-judge'],CATALOGUE,mock=True)['configuration']['provider_context']['base_url']==expected
+    seen=[]
+    def handle(request):
+        seen.append(str(request.url))
+        return httpx.Response(200,json=CATALOGUE)
+    client=Client(config,transport=httpx.MockTransport(handle))
+    try:
+        assert client.models()==CATALOGUE
+        assert seen==[expected+'/models']
+        assert client.http.follow_redirects is False
+    finally:client.close()
+
+
+def test_bounded_one_case_uses_actual_prompts_and_preserves_strict_judge(client,cases,tmp_path):
+    planned=plan(cases[:1],['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True)
+    budget=planned['configuration']['resource_budget']
+    assert planned['counts']['provider_completions']==2
+    assert budget['reserved_requests']==6 and budget['reserved_tokens']==3*budget['nominal_tokens']
+    assert budget['reserved_tokens']<100000 and budget['application_retries']==0
+    run=Experiment(client,tmp_path/'minimal',planned,cases[:1])
+    jobs,wire=run.candidates()[0]
+    assert 'Private reference' not in json.dumps(wire)
+    candidate=dict(jobs[0],model_response='The blue door.',candidate_response_sha256='synthetic')
+    _,judge_wire=run.judges([candidate])[0]
+    from Scripts.run_judge import RESPONSE_FORMAT
+    assert judge_wire[0]['body']['response_format']==RESPONSE_FORMAT
+    from Scripts.sheshnag_budget import request_tokens
+    assert request_tokens(judge_wire[0]['body'])<=budget['judge_group_tokens']
+
+
+def test_actual_oversized_judge_stops_before_any_post(client,cases,tmp_path,server):
+    planned=plan(cases[:1],['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True)
+    run=Experiment(client,tmp_path/'oversize',planned,cases[:1]);jobs,_=run.candidates()[0]
+    candidate=dict(jobs[0],model_response='X'*20000,candidate_response_sha256='synthetic')
+    jobs,wire=run.judges([candidate])[0]
+    with pytest.raises(ContractError,match='token reservation'):run.stage('judge_0',jobs,wire,True,polling())
+    assert server.calls['POST files']==server.calls['POST batches']==0
+
+
+def test_bounded_minimal_actual_pipeline_and_cached_resume(client,cases,tmp_path,server):
+    planned=plan(cases[:1],['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True)
+    run=Experiment(client,tmp_path/'minimalrun',planned,cases[:1])
+    result=run.run(authorized=True,poll=polling(),sentence_model=Encoder())
+    assert result['counts']['merged_records']==1
+    calls=server.calls.copy()
+    assert run.run(authorized=False)==result and server.calls==calls
+    identifier=run.register(tmp_path/'backend')
+    assert identifier==run.id
+
+
+def test_prompt_budget_scoped_policy_keeps_unknown_quota_honest(cases):
+    from Scripts.sheshnag_cli import policy_check
+    planned=plan(cases[:1],['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True)
+    budget=planned['configuration']['resource_budget'];now=datetime.now(timezone.utc)
+    policy=dict(config_sha256=planned['config_sha256'],catalogue_sha256=planned['configuration']['provider_context']['catalogue_sha256'],verified_by='SYNTHETIC',verified_at=(now-timedelta(minutes=1)).isoformat(),expires_at=(now+timedelta(hours=1)).isoformat(),institution_authorized=True,applicable_cost_usd=0,quota_evidence='SYNTHETIC unknown server quota',cost_evidence='SYNTHETIC free policy',parameter_compatibility_evidence='SYNTHETIC strict schema runtime',worker_retry_allowance=3,quota_mode='UNKNOWN_SERVER_ENFORCED',reserved_tokens=budget['reserved_tokens'],reserved_requests=budget['reserved_requests'],published_policy_sources=['SYNTHETIC'])
+    assert policy_check(policy,planned,now)
+    for change in [dict(applicable_cost_usd=None),dict(applicable_cost_usd=1),dict(institution_authorized=False),dict(reserved_tokens=1),dict(published_policy_sources=[]),dict(quota_mode='UNLIMITED_ASSUMED')]:
+        with pytest.raises(ContractError):policy_check(dict(policy,**change),planned,now)
+
+
+def test_unverified_is_explicit_bounded_exploration_only(cases):
+    from copy import deepcopy
+    cat=deepcopy(CATALOGUE)
+    for m in cat['data']:m['status']='unverified'
+    with pytest.raises(ContractError):plan(cases,['test-candidate'],['test-judge'],cat,mock=True)
+    planned=plan(cases[:1],['test-candidate'],['test-judge'],cat,mock=True,bounded=True)
+    assert planned['configuration']['catalogue_provenance']['test-candidate']=='unverified'
+    cat['data'][0]['status']='deprecated'
+    with pytest.raises(ContractError):plan(cases[:1],['test-candidate'],['test-judge'],cat,mock=True,bounded=True)
+
+
+@pytest.mark.parametrize('error,finish,object_name,successful',[(None,'stop','chat.completion',1),('upstream error','stop','chat.completion',0),(None,'length','chat.completion',0),(None,'stop','unexpected',0)])
+def test_native_sheshnag_completion_contract_is_strict(experiment,error,finish,object_name,successful):
+    _,inputs=experiment.candidates()[0];inputs=inputs[:1]
+    body=dict(id='SYNTHETIC',object=object_name,model='SYNTHETIC',choices=[dict(finish_reason=finish,message=dict(content='Synthetic actual-contract fixture'))],usage=dict(prompt_tokens=2,completion_tokens=1,total_tokens=3))
+    result=reconcile_outputs(inputs,[dict(custom_id=inputs[0]['custom_id'],response=body,error=error)])
+    assert result['counts']['successful']==successful
+    if successful:assert next(iter(result['responses'].values()))==body
+
+
+def test_minimal_expansion_reuses_exact_account_bound_successes(client,cases,tmp_path,server):
+    first=Experiment(client,tmp_path/'first',plan(cases[:1],['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True),cases[:1])
+    first.run(authorized=True,poll=polling(),sentence_model=Encoder())
+    expanded=Experiment(client,tmp_path/'expanded',plan(cases,['test-candidate'],['test-judge'],CATALOGUE,mock=True,bounded=True),cases)
+    expanded.reuse_completed_run(first.directory)
+    result=expanded.run(authorized=True,poll=polling(),sentence_model=Encoder())
+    assert result['counts']['merged_records']==3
+    original=json.loads((first.directory/'similarity.jsonl').read_text())
+    expanded_semantic=[json.loads(l) for l in (expanded.directory/'similarity.jsonl').read_text().splitlines()]
+    assert next(r for r in expanded_semantic if r['request_fingerprint']==original['request_fingerprint'])['timestamp_utc']==original['timestamp_utc']
+    assert len([json.loads(l) for l in (expanded.directory/'candidate_0.input.jsonl').read_text().splitlines()])==2
+    assert len([json.loads(l) for l in (expanded.directory/'judge_0.input.jsonl').read_text().splitlines()])==2
+    assert server.calls['POST batches']==4
+    other=Client(Configuration('SYNTHETIC_DIFFERENT_ACCOUNT'),transport=httpx.MockTransport(server.handle))
+    try:
+        blocked=Experiment(other,tmp_path/'wrongaccount',expanded.plan,cases)
+        blocked.reuse_completed_run(first.directory)
+        with pytest.raises(ContractError,match='identity mismatch'):blocked.run(authorized=True,poll=polling(),sentence_model=Encoder())
+        assert server.calls['POST batches']==4
+    finally:other.close()

@@ -1,0 +1,124 @@
+[
+  {
+    "review_id": "HV14D009",
+    "reviewer_A": {
+      "correctness": "0.25",
+      "relevance": "0.5",
+      "completeness": "0.25",
+      "grounding": "1",
+      "overall_human_score": "0.25"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.25",
+      "completeness": "0.25",
+      "grounding": "0.5",
+      "overall_human_score": "0.25"
+    },
+    "required_dimensions": [
+      "grounding"
+    ]
+  },
+  {
+    "review_id": "HV14D024",
+    "reviewer_A": {
+      "correctness": "0.5",
+      "relevance": "1",
+      "completeness": "0.5",
+      "grounding": "0.5",
+      "overall_human_score": "0.5"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.5",
+      "completeness": "0",
+      "grounding": "0.25",
+      "overall_human_score": "0"
+    },
+    "required_dimensions": [
+      "correctness",
+      "relevance",
+      "completeness"
+    ]
+  },
+  {
+    "review_id": "HV14D025",
+    "reviewer_A": {
+      "correctness": "0.25",
+      "relevance": "0.75",
+      "completeness": "0.25",
+      "grounding": "0.5",
+      "overall_human_score": "0.25"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.5",
+      "completeness": "0",
+      "grounding": "0",
+      "overall_human_score": "0"
+    },
+    "required_dimensions": [
+      "grounding"
+    ]
+  },
+  {
+    "review_id": "HV14D029",
+    "reviewer_A": {
+      "correctness": "0.25",
+      "relevance": "1",
+      "completeness": "0.25",
+      "grounding": "0.5",
+      "overall_human_score": "0.25"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.75",
+      "completeness": "0",
+      "grounding": "0",
+      "overall_human_score": "0"
+    },
+    "required_dimensions": [
+      "grounding"
+    ]
+  },
+  {
+    "review_id": "HV14D036",
+    "reviewer_A": {
+      "correctness": "0.25",
+      "relevance": "0.5",
+      "completeness": "0.25",
+      "grounding": "1",
+      "overall_human_score": "0.25"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.25",
+      "completeness": "0.25",
+      "grounding": "0.5",
+      "overall_human_score": "0.25"
+    },
+    "required_dimensions": [
+      "grounding"
+    ]
+  },
+  {
+    "review_id": "HV14D045",
+    "reviewer_A": {
+      "correctness": "0.25",
+      "relevance": "0.5",
+      "completeness": "0.25",
+      "grounding": "1",
+      "overall_human_score": "0.25"
+    },
+    "reviewer_B": {
+      "correctness": "0",
+      "relevance": "0.25",
+      "completeness": "0.25",
+      "grounding": "0.5",
+      "overall_human_score": "0.25"
+    },
+    "required_dimensions": [
+      "grounding"
+    ]
+  }
+]

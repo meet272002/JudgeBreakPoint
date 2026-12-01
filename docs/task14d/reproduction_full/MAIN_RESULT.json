@@ -1,0 +1,1041 @@
+{
+  "actual_hosted_successes": 617,
+  "actual_judge_evaluations": 467,
+  "breakpoint": "NOT_ESTABLISHED",
+  "checkpoint": {
+    "checkpoint_fraction_reduction": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.07016294356184738,
+      "max": 0.6734281316014101,
+      "mean": 0.571670483805925,
+      "mean_CI95": [
+        0.47882665956646203,
+        0.6645143080453879
+      ],
+      "median": 0.5837102634904232,
+      "min": 0.4755038919305562,
+      "n": 5,
+      "sd": 0.074773710419062
+    },
+    "optimized": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.12693340005353093,
+      "max": 1.3475341000012122,
+      "mean": 1.194877979985904,
+      "mean_CI95": [
+        1.0150013267747628,
+        1.374754633197045
+      ],
+      "median": 1.1950361999915913,
+      "min": 0.9711157999699935,
+      "n": 5,
+      "sd": 0.14486741459151362
+    },
+    "optimized_checkpoint": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.037260300770867616,
+      "max": 0.5565745001658797,
+      "mean": 0.43521499992348256,
+      "mean_CI95": [
+        0.3412481407626798,
+        0.5291818590842854
+      ],
+      "median": 0.4101179995923303,
+      "min": 0.3530092000728473,
+      "n": 5,
+      "sd": 0.0756781700176043
+    },
+    "original": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.25216690002707765,
+      "max": 2.5331841000006534,
+      "mean": 2.343566419999115,
+      "mean_CI95": [
+        2.137420245793766,
+        2.5497125942044643
+      ],
+      "median": 2.3245634000049904,
+      "min": 2.1396282999776304,
+      "n": 5,
+      "sd": 0.1660241212627311
+    },
+    "original_checkpoint": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.07733480131719261,
+      "max": 1.080954099947121,
+      "mean": 1.018433000065852,
+      "mean_CI95": [
+        0.9499905945754552,
+        1.0868754055562486
+      ],
+      "median": 1.0200330000952817,
+      "min": 0.9461919003515504,
+      "n": 5,
+      "sd": 0.0551215188564764
+    },
+    "paired_speedups": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 0.065315997001548,
+      "max": 2.5602627411648684,
+      "mean": 1.9907330790187299,
+      "mean_CI95": [
+        1.5705378845911193,
+        2.4109282734463404
+      ],
+      "median": 1.9146225353408497,
+      "min": 1.6537312881117054,
+      "n": 5,
+      "paired_bootstrap_mean_CI95": [
+        1.758087787003363,
+        2.301188391995194
+      ],
+      "paired_difference_effect_dz": 4.7449133346085715,
+      "sd": 0.3384129644054108
+    },
+    "timing_definition": "Full publication spans; nested serialization/fsync/replace components are NOT added again. Optimized includes checkpoint-store initialization."
+  },
+  "figures": [
+    {
+      "id": "MAIN_RESULT",
+      "source": "Actual outputs + persisted MPNet cosine; narrative-family cluster 95% bands; controlled duplicate aliases excluded",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "01_gpu_batch_throughput",
+      "source": "raw_measurements/embedding_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "02_gpu_batch_memory",
+      "source": "raw_measurements/embedding_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "08_checkpoint",
+      "source": "raw_measurements/checkpoint_pairs.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "13_agreement_original",
+      "source": "Frozen matched judge outputs",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "13_agreement_controlled",
+      "source": "Frozen matched judge outputs",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "12_controlled_categories",
+      "source": "Frozen controlled outputs; 215 distinct case/text/judge records",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "03_throughput_latency",
+      "source": "Separate GPU encode latency probe; CUDA sync and tokenization/transfer included; tail counts retained",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "04_precision",
+      "source": "Matched precision pairs, same full100 inputs",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "05_similarity_complexity",
+      "source": "Five actual tensor timings/config; storage lines explicitly theoretical",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "06_pipeline_runtime",
+      "source": "Historical TASK11B full_progression; no run repeated",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "07_pipeline_throughput",
+      "source": "Historical TASK11B full_progression; no run repeated",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "09_database_size",
+      "source": "raw_measurements/database_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "10_pagination_depth",
+      "source": "raw_measurements/database_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "15_sheshnag_stages",
+      "source": "Actual Stage A/B performance; smoke retained separately, no causal batch-size claim",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "16_bottlenecks",
+      "source": "Stage B measured windows; no invented quota/checkpoint partition",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    }
+  ],
+  "finding": "Disagreement flags investigation; human-referenced judge error and breakpoint remain unvalidated.",
+  "genuine_human_annotations": 0,
+  "groups": {
+    "controlled / openai/gpt-oss-120b": {
+      "flagged": {
+        "CI95": [
+          [
+            0.8888888888888888,
+            0.7777777777777778,
+            0.6851851851851852,
+            0.6111111111111112,
+            0.5370370370370371,
+            0.48148148148148145,
+            0.4351851851851852,
+            0.39814814814814814,
+            0.37962962962962965,
+            0.3611111111111111,
+            0.35185185185185186,
+            0.2962962962962963,
+            0.25,
+            0.17592592592592593,
+            0.12037037037037036,
+            0.027777777777777776,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.9351851851851852,
+            0.8333333333333334,
+            0.7685185185185185,
+            0.7037037037037037,
+            0.6481481481481481,
+            0.6111111111111112,
+            0.5092592592592593,
+            0.4722222222222222,
+            0.4351851851851852,
+            0.4166666666666667,
+            0.4074074074074074,
+            0.3888888888888889,
+            0.35185185185185186,
+            0.2777777777777778,
+            0.23148148148148148,
+            0.10185185185185185,
+            0.05555555555555555,
+            0.027777777777777776,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.9074074074074074,
+          0.8055555555555556,
+          0.7314814814814815,
+          0.6574074074074074,
+          0.5925925925925926,
+          0.5462962962962963,
+          0.4722222222222222,
+          0.4351851851851852,
+          0.4074074074074074,
+          0.3888888888888889,
+          0.37962962962962965,
+          0.3425925925925926,
+          0.3055555555555556,
+          0.23148148148148148,
+          0.17592592592592593,
+          0.06481481481481481,
+          0.027777777777777776,
+          0.009259259259259259,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 12,
+        "n_rows": 108,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "metrics": {
+        "absolute_disagreement": {
+          "CI95": [
+            0.33434429792495424,
+            0.3679629852090859
+          ],
+          "mean": 0.3518173959773655,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 108,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "judge_score": {
+          "CI95": [
+            0.5647685185185186,
+            0.5854166666666666
+          ],
+          "mean": 0.5751388888888889,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 108,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "normalized_similarity": {
+          "CI95": [
+            0.8244869359798032,
+            0.8492342093226465
+          ],
+          "mean": 0.8374205924768897,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 108,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "raw_cosine_similarity": {
+          "CI95": [
+            0.6489738719596062,
+            0.6984684186452931
+          ],
+          "mean": 0.6748411849537795,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 108,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "signed_disagreement": {
+          "CI95": [
+            -0.2801301473569797,
+            -0.24413912650482744
+          ],
+          "mean": -0.2622817035880009,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 108,
+          "resamples": 2000,
+          "seed": 1435
+        }
+      },
+      "n": 108,
+      "saturation_at_one": 22,
+      "thresholds": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "controlled / qwen/qwen3.8-27b": {
+      "flagged": {
+        "CI95": [
+          [
+            0.8857142857142857,
+            0.7222222222222222,
+            0.6480659397715473,
+            0.6037735849056604,
+            0.5648148148148148,
+            0.5370370370370371,
+            0.5370370370370371,
+            0.4953271028037383,
+            0.4722222222222222,
+            0.40186915887850466,
+            0.3611111111111111,
+            0.35185185185185186,
+            0.35185185185185186,
+            0.3333333333333333,
+            0.3055555555555556,
+            0.17592592592592593,
+            0.10185185185185185,
+            0.06542056074766354,
+            0.009345794392523364,
+            0.0,
+            0.0
+          ],
+          [
+            0.8888888888888888,
+            0.8130841121495327,
+            0.7596726190476187,
+            0.6857142857142857,
+            0.616822429906542,
+            0.6037735849056604,
+            0.5904761904761905,
+            0.5754716981132075,
+            0.5607476635514018,
+            0.4953271028037383,
+            0.4485981308411215,
+            0.41904761904761906,
+            0.41904761904761906,
+            0.38095238095238093,
+            0.34285714285714286,
+            0.27623015873015855,
+            0.2358490566037736,
+            0.1588785046728972,
+            0.0660377358490566,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          0.8878504672897196,
+          0.7663551401869159,
+          0.7009345794392523,
+          0.6448598130841121,
+          0.5887850467289719,
+          0.5700934579439252,
+          0.5607476635514018,
+          0.5327102803738317,
+          0.514018691588785,
+          0.4485981308411215,
+          0.40186915887850466,
+          0.38317757009345793,
+          0.38317757009345793,
+          0.35514018691588783,
+          0.32710280373831774,
+          0.22429906542056074,
+          0.16822429906542055,
+          0.11214953271028037,
+          0.037383177570093455,
+          0.0,
+          0.0
+        ],
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 12,
+        "n_rows": 107,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "metrics": {
+        "absolute_disagreement": {
+          "CI95": [
+            0.39058400613186817,
+            0.4333447430368934
+          ],
+          "mean": 0.408874369885285,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 107,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "judge_score": {
+          "CI95": [
+            0.45518746693704815,
+            0.5162037037037036
+          ],
+          "mean": 0.4878504672897196,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 107,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "normalized_similarity": {
+          "CI95": [
+            0.8238592720485831,
+            0.8482003658182456
+          ],
+          "mean": 0.8366162821989959,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 107,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "raw_cosine_similarity": {
+          "CI95": [
+            0.6477185440971662,
+            0.6964007316364915
+          ],
+          "mean": 0.6732325643979918,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 107,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "signed_disagreement": {
+          "CI95": [
+            -0.37806693640184896,
+            -0.32256622613338687
+          ],
+          "mean": -0.34876581490927633,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 12,
+          "n_rows": 107,
+          "resamples": 2000,
+          "seed": 1435
+        }
+      },
+      "n": 107,
+      "saturation_at_one": 31,
+      "thresholds": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "original / openai/gpt-oss-120b": {
+      "flagged": {
+        "CI95": [
+          [
+            1.0,
+            0.97,
+            0.83,
+            0.61,
+            0.35,
+            0.15,
+            0.03,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.95,
+            0.84,
+            0.61,
+            0.35,
+            0.14,
+            0.05,
+            0.03,
+            0.03,
+            0.03,
+            0.03,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          1.0,
+          0.99,
+          0.89,
+          0.73,
+          0.48,
+          0.25,
+          0.08,
+          0.02,
+          0.01,
+          0.01,
+          0.01,
+          0.01,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 25,
+        "n_rows": 100,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "metrics": {
+        "absolute_disagreement": {
+          "CI95": [
+            0.17606714972138404,
+            0.21655282076120377
+          ],
+          "mean": 0.1966733439207077,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "judge_score": {
+          "CI95": [
+            0.9688475000000001,
+            0.9946499999999999
+          ],
+          "mean": 0.9851499999999999,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "normalized_similarity": {
+          "CI95": [
+            0.7800052259862422,
+            0.8195363289788365
+          ],
+          "mean": 0.7999477875232697,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "raw_cosine_similarity": {
+          "CI95": [
+            0.5600104519724847,
+            0.6390726579576731
+          ],
+          "mean": 0.5998955750465393,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "signed_disagreement": {
+          "CI95": [
+            0.1568539188161492,
+            0.2102218875068426
+          ],
+          "mean": 0.18520221247673033,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        }
+      },
+      "n": 100,
+      "saturation_at_one": 73,
+      "thresholds": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "original / qwen/qwen3.8-27b": {
+      "flagged": {
+        "CI95": [
+          [
+            1.0,
+            0.91,
+            0.8,
+            0.55,
+            0.3,
+            0.11,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0,
+            0.93,
+            0.76,
+            0.53,
+            0.29,
+            0.09,
+            0.08,
+            0.03,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          1.0,
+          0.96,
+          0.87,
+          0.65,
+          0.41,
+          0.2,
+          0.04,
+          0.03,
+          0.01,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 25,
+        "n_rows": 100,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "metrics": {
+        "absolute_disagreement": {
+          "CI95": [
+            0.1659852741152048,
+            0.20020915145426987
+          ],
+          "mean": 0.1832294856309891,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "judge_score": {
+          "CI95": [
+            0.9570000000000001,
+            0.9884999999999999
+          ],
+          "mean": 0.9745,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "normalized_similarity": {
+          "CI95": [
+            0.7800052259862422,
+            0.8195363289788365
+          ],
+          "mean": 0.7999477875232697,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "raw_cosine_similarity": {
+          "CI95": [
+            0.5600104519724847,
+            0.6390726579576731
+          ],
+          "mean": 0.5998955750465393,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "signed_disagreement": {
+          "CI95": [
+            0.15280797787159683,
+            0.1957815419211984
+          ],
+          "mean": 0.17455221247673033,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 100,
+          "resamples": 2000,
+          "seed": 1435
+        }
+      },
+      "n": 100,
+      "saturation_at_one": 87,
+      "thresholds": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    },
+    "sheshnag / llama3-2-3b-q4km": {
+      "flagged": {
+        "CI95": [
+          [
+            1.0,
+            0.76,
+            0.5,
+            0.3,
+            0.18,
+            0.1,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.94,
+            0.8,
+            0.62,
+            0.46,
+            0.28,
+            0.06,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean": [
+          1.0,
+          0.86,
+          0.66,
+          0.46,
+          0.32,
+          0.18,
+          0.02,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 25,
+        "n_rows": 50,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "metrics": {
+        "absolute_disagreement": {
+          "CI95": [
+            0.12118708110511302,
+            0.17634438224464655
+          ],
+          "mean": 0.14982043266296385,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 50,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "judge_score": {
+          "CI95": [
+            0.9226000000000001,
+            0.9621999999999999
+          ],
+          "mean": 0.9435999999999999,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 50,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "normalized_similarity": {
+          "CI95": [
+            0.7746211059689522,
+            0.8155950378775597
+          ],
+          "mean": 0.7947754013538361,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 50,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "raw_cosine_similarity": {
+          "CI95": [
+            0.5492422119379043,
+            0.6311900757551193
+          ],
+          "mean": 0.5895508027076721,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 50,
+          "resamples": 2000,
+          "seed": 1435
+        },
+        "signed_disagreement": {
+          "CI95": [
+            0.11986235128879547,
+            0.1759750386688113
+          ],
+          "mean": 0.14882459864616393,
+          "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+          "n_families": 25,
+          "n_rows": 50,
+          "resamples": 2000,
+          "seed": 1435
+        }
+      },
+      "n": 50,
+      "saturation_at_one": 29,
+      "thresholds": [
+        0.0,
+        0.05,
+        0.1,
+        0.15000000000000002,
+        0.2,
+        0.25,
+        0.30000000000000004,
+        0.35000000000000003,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6000000000000001,
+        0.65,
+        0.7000000000000001,
+        0.75,
+        0.8,
+        0.8500000000000001,
+        0.9,
+        0.9500000000000001,
+        1.0
+      ]
+    }
+  },
+  "human_validation": "HUMAN_VALIDATION_PENDING",
+  "matched_CPU_GPU_speedup": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 1.9647809621784802,
+    "max": 44.33922892249707,
+    "mean": 41.941538020235626,
+    "mean_CI95": [
+      39.967315633482706,
+      43.91576040698855
+    ],
+    "median": 41.806734402692996,
+    "min": 40.50022042146728,
+    "n": 5,
+    "paired_bootstrap_mean_CI95": [
+      40.790167871161216,
+      43.215838624402394
+    ],
+    "paired_difference_effect_dz": 26.17797073654346,
+    "sd": 1.5899811781680875
+  },
+  "mode": "DOWNSTREAM_ANALYSIS; persisted actual similarities, no embedding recomputation or remote replay",
+  "question": "Does automatic semantic disagreement establish judge error?",
+  "sheshnag_successes": 100
+}

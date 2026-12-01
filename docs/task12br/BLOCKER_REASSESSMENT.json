@@ -1,0 +1,26 @@
+{
+  "task": "TASK12B-R",
+  "observed_at": "2026-12-01T14:20:33.375026+00:00",
+  "previous_blocker": {
+    "actual_institutional_rejection": false,
+    "cause": "Application evidence threshold requiring a published numerical allocation and prior disclosure of worker caps; no Stage A POST had been attempted.",
+    "classification": "INTERNAL_CONSERVATIVE_ASSUMPTION_NOT_A_DISCOVERED_DAU_RULE"
+  },
+  "correction": {
+    "numeric_quota_or_administrator_attestation": "Not a documented prerequisite for ordinary personal-key batch submission. Unknown balance remains unknown, not unlimited.",
+    "batch_limits": "Authoritative server validator/scheduler can admit or reject original chunks before execution; hidden limits are not bypassed.",
+    "scope": "Only exact prior owner-approved Stage A: 30 nominal calls / 90 upstream attempts / 344208 estimated tokens; no Stage B/larger permission.",
+    "failure_policy": "Any server rejection, malformed output or unknown POST outcome stops new dispatch; no retries, re-chunking or aggregate evasion."
+  },
+  "unchanged_guards": [
+    "Exact DAU HTTPS origin and TLS",
+    "Private personal key and no redirects/proxies",
+    "Catalogue/case/prompt identity",
+    "Strict original judge schema and reference isolation",
+    "Durable reservation-before-POST, immutable input/account binding",
+    "Zero application retries; unknown outcomes never auto-resubmitted"
+  ],
+  "installed_server_revision": "NOT_VERIFIED; pinned upstream code and published institutional workflow are evidence of contract, actual admission remains authoritative",
+  "quota_balance": "UNKNOWN_SERVER_ENFORCED",
+  "administrator_approval_fabricated": false
+}

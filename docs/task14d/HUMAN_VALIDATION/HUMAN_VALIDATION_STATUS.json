@@ -1,0 +1,53 @@
+{
+  "status": "HUMAN_REVIEWS_IMPORTED_PENDING_ADJUDICATION",
+  "prepared_items": 48,
+  "genuine_reviewers": 2,
+  "completed_annotations": 96,
+  "pending_adjudication": 6,
+  "reviewer_agreement": {
+    "n_pairs": 48,
+    "quadratic_weighted_kappa": 0.88,
+    "exact_overall_score_agreement": 0.5625,
+    "mean_absolute_H_difference": 0.08984375,
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        18
+      ]
+    ],
+    "kappa_undefined_reason": null
+  },
+  "breakpoint": "NOT_ESTABLISHED",
+  "analysis_directory": "B:\\MLSE\\JudgeBreakPoint\\docs\\task14d\\HUMAN_VALIDATION\\completed_analysis"
+}

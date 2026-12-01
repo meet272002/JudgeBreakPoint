@@ -1,0 +1,9 @@
+# Threats to validity and final limitations
+
+Internal: judge model/reasoning settings differ; one realized hosted response per condition; hardware/load/clock states are not fully isolated; performance CIs use five within-session serial observations; persistence/scheduling optimizations are bundled. Warm database caches and different schemas/page sizes cannot be pooled. Bootstrap resamples are not new inference runs.
+
+Construct: cosine resemblance is not entailment/factual quality; mapping C to S does not calibrate probability of correctness. H is a documented equal-weight rubric assessment, not infallible truth; holistic kappa uses ordinal distance. Same-model Sheshnag judging and score saturation permit bias but do not prove it. Catalogue provenance remains unverified.
+
+Sampling/external: authored50 case/question pairs form25 source groups. Controlled109 variants include108 unique case/text pairs, with217 operational/215 canonical judge records. The small category-balanced human panel and enriched diagnostics are different frames. Six disputes are excluded from consensus error analysis; the hardest cases may be selectively missing. All48 reviewers' reference assessments are supported, but references for the full corpus are not universally validated. Independence is owner-attested; personal identities are undisclosed.
+
+Conclusion: family-cluster intervals are conditional sample uncertainty, not population accuracy. Few positive error events/validation families prevent a robust learned cutoff. No validated ordering or scientifically established breakpoint exists. One historical Qwen outcome remains unknown and one Gemma failure remains recorded. Actual50000 inference was not achieved; actual617/100 Sheshnag, fully completed simulated9999, synthetic DB50000 remain separate. No TASK15A, final PPT, new hosted call, installation, model download or new benchmark occurred during fast resume.

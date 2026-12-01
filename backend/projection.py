@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 from threading import RLock
 from Scripts.common import ROOT, ContractError, result_contract
-from Scripts.identity import fingerprint
+from Scripts.identity import fingerprint, registered_text_fingerprint
 from .repository import HISTORICAL, shared_bytes
 
 
@@ -70,9 +70,15 @@ class Projection:
         catalog=self.catalog();registered=self.repo.registered_run(identifier);actual=identifier in HISTORICAL or bool(registered);meta=catalog.experiment(identifier)
         if registered:
             marker=self.repo.files.read(root/'registration.json')
+            encodings=marker.get('release_text_hash_encodings',{});raw_hashes=marker.get('release_raw_sha256',{})
+            if (encodings or raw_hashes) and (set(encodings)!=set(marker['files']) or set(raw_hashes)!=set(marker['files'])):raise ContractError('Incomplete release encoding/raw hash manifest')
             for name,expected in marker['files'].items():
                 path=(root/name).resolve()
-                if not path.is_relative_to(root.resolve()) or fingerprint(path.read_text())!=expected:raise ContractError('Registered provider files changed')
+                if not path.is_relative_to(root.resolve()):raise ContractError('Registered provider files changed')
+                if encodings:
+                    raw=shared_bytes(path)
+                    if hashlib.sha256(raw).hexdigest()!=raw_hashes[name] or registered_text_fingerprint(raw,encodings[name])!=expected:raise ContractError('Registered provider files changed')
+                elif fingerprint(path.read_text())!=expected:raise ContractError('Registered provider files changed')
         configuration=self.repo.files.read(root/'run_context.json') if actual else self.repo.definition(identifier)
         conf=fingerprint(configuration) if actual else configuration['config_fingerprint']
         kind=('MOCK' if meta['provenance']['synthetic'] else 'ACTUAL') if registered else 'ACTUAL' if actual else configuration['configuration']['spec']['execution_kind']

@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "verified_at": "2026-12-01T15:36:51.991625+00:00",
+  "previous_18_exact_cache_compatibility": "PASS",
+  "previous_outputs_preserved": true,
+  "unique_frozen_narrative_question_pairs": 50,
+  "source_groups": 25,
+  "completed_resume": {
+    "network_calls": 0,
+    "inference_calls": 0,
+    "semantic_encodings": 0,
+    "output_bytes_unchanged": true
+  },
+  "api": {
+    "sheshnag_4df736c2a1584b07": {
+      "records": 32,
+      "read_only": true,
+      "synthetic": false,
+      "foreground_active": false
+    },
+    "sheshnag_ca1240b4c660c109": {
+      "records": 50,
+      "read_only": true,
+      "synthetic": false,
+      "foreground_active": false
+    }
+  },
+  "dashboard_remote_network_calls": 0,
+  "database_integrity": {
+    "integrity_check": "ok",
+    "foreign_key_errors": [],
+    "schema_version": 1,
+    "journal_mode": "wal",
+    "counts": {
+      "datasets": 1,
+      "cases": 50,
+      "experiments": 13,
+      "candidate_outputs": 528,
+      "judge_evaluations": 931,
+      "semantic_comparisons": 528,
+      "evaluations": 934,
+      "jobs": 639,
+      "attempts": 763,
+      "metrics": 13,
+      "artifacts": 476,
+      "benchmarks": 1
+    }
+  },
+  "formula_check": "50 rows: S=(cosine+1)/2; D=abs(J-S); d=J-S; tolerance 1e-6",
+  "full_regression": {
+    "passed": 493,
+    "skipped": 1,
+    "prior_486_passing_ids_retained": true
+  },
+  "no_stage_c": true,
+  "no_TASK15A": true,
+  "owner_confirmation": {
+    "status": "EXPLICIT_CURRENT_SESSION_CONFIRMATION_RECORDED",
+    "manifest_sha256": "a6705cd5a834a5e5a6f5cf4eee92ec169e95d80e8b6e403ea9f65da835d6349f",
+    "new_completions": 64,
+    "new_cases": 32,
+    "upstream_attempt_cap": 192,
+    "estimated_token_cap": 756459,
+    "application_retries": 0,
+    "financial_charge_cap": 0,
+    "private_receipt_included": false
+  }
+}

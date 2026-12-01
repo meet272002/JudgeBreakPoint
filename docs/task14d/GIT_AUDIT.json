@@ -1,0 +1,12 @@
+{
+  "status": "NO_SECRET_PATTERN_FOUND",
+  "blob_count": 1175,
+  "findings": [],
+  "secret_values_printed": false,
+  "history_rewritten": false,
+  "force_push": false,
+  "branch": "keyurpandya",
+  "local_commit": "4ad7622d3dac56c7e68c8145605b22a434aaa855",
+  "remote": "https://github.com/meet272002/JudgeBreakPoint",
+  "push_performed": false
+}

@@ -1,0 +1,3 @@
+# Offline fallback
+
+If the dashboard is unavailable, run Reproduce-Main-Results.cmd in the prepared checkout and open MAIN_RESULT.png plus figures/04_precision.png and08_checkpoint.png. Read counts/status from MAIN_RESULT.json and REPRODUCTION_VERIFICATION.json. These are real regenerated outputs, not a video pretending to rerun remote inference. Use saved TASK14C screenshots only as historical UI evidence; new human figures/reports supply the current validation subset. Keep the existing interpreter and dependency lockfiles ready, projector resolution tested and the Google Meet screenshare active. No API key or model download is needed.

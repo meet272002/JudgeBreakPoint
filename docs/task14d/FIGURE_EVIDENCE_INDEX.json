@@ -1,0 +1,98 @@
+{
+  "PNG": 18,
+  "SVG": 18,
+  "figures": [
+    {
+      "id": "11_disagreement_flags",
+      "source": "Actual outputs + persisted MPNet cosine; narrative-family cluster 95% bands; controlled duplicate aliases excluded",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "01_gpu_batch_throughput",
+      "source": "raw_measurements/embedding_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "02_gpu_batch_memory",
+      "source": "raw_measurements/embedding_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "08_checkpoint",
+      "source": "raw_measurements/checkpoint_pairs.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "14_human_validation",
+      "source": "Genuine imported reviewer assessments only; diagnostic examples excluded; small authored sample",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "13_agreement_original",
+      "source": "Frozen matched judge outputs",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "13_agreement_controlled",
+      "source": "Frozen matched judge outputs",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "12_controlled_categories",
+      "source": "Frozen controlled outputs; 215 distinct case/text/judge records",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "03_throughput_latency",
+      "source": "Separate GPU encode latency probe; CUDA sync and tokenization/transfer included; tail counts retained",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "04_precision",
+      "source": "Matched precision pairs, same full100 inputs; reserved bytes retained in source, allocator history matters",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "05_similarity_complexity",
+      "source": "Five actual tensor timings/config; storage lines explicitly theoretical",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "06_pipeline_runtime",
+      "source": "Historical TASK11B full_progression; no run repeated",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "07_pipeline_throughput",
+      "source": "Historical TASK11B full_progression; no run repeated",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "09_database_size",
+      "source": "raw_measurements/database_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "10_pagination_depth",
+      "source": "raw_measurements/database_repetitions.json",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "15_sheshnag_stages",
+      "source": "Actual smoke/A/B artifacts; uninstrumented intervals omitted; no causal batch-size claim",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "16_bottlenecks",
+      "source": "Stage B measured windows; no invented quota/checkpoint partition",
+      "uncertainty": "See axis/caption and statistical methods; error bars SD or explicitly family-cluster 95% CI"
+    },
+    {
+      "id": "MAIN_RESULT",
+      "source": "Preserved genuine A/B assessments; consensus means explicitly not adjudication",
+      "uncertainty": "Exploratory stratified subset; reference-supported and consensus-resolved items only"
+    }
+  ],
+  "human_curve": "Available for genuine resolved representative subset; no population cutoff claim",
+  "source_tables": "reproduction_final/scientific_statistics.json and benchmark_statistics.json; statistical_tables/*.csv"
+}

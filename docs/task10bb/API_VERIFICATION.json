@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "transport": "Local TestClient, no campus request",
+  "registrations": [
+    {
+      "experiment_id": "sheshnag_e0c1518f713965fe",
+      "actual_records": 1,
+      "separate_read_only_registration": true,
+      "foreground_active": false
+    },
+    {
+      "experiment_id": "sheshnag_08e8275bdf41eacb",
+      "actual_records": 3,
+      "separate_read_only_registration": true,
+      "foreground_active": false
+    }
+  ],
+  "provider_endpoint_correct": true,
+  "note": "Provider integration/remote_verification strings remain static release descriptors; actual completed registrations and run evidence establish live outcome."
+}

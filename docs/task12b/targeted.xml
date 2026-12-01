@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="62" time="22.949" timestamp="2026-12-01T19:08:22.080252+05:30" hostname="Keyur-Pandya"><testcase classname="tests.test_sheshnag_scale_task12b" name="test_stage_a_exact_new_scope_and_no_reference_leak" time="0.396" /><testcase classname="tests.test_sheshnag_scale_task12b" name="test_controlled_duplicate_is_not_an_independent_input" time="0.180" /><testcase classname="tests.test_sheshnag_scale_task12b" name="test_changed_catalogue_or_completed_identity_blocks_reuse" time="0.345" /><testcase classname="tests.test_sheshnag_scale_task12b" name="test_dashboard_does_not_infer_live_capacity_from_registrations" time="0.214"><failure message="AssertionError: network forbidden in regression tests">tmp_path = WindowsPath('B:/MLSE/JudgeBreakPoint/.local-tmp/task12b-targeted/test_dashboard_does_not_infer_0')
+
+    def test_dashboard_does_not_infer_live_capacity_from_registrations(tmp_path):
+        from fastapi.testclient import TestClient
+        from backend.config import Settings
+        from backend.main import create_app
+&gt;       with TestClient(create_app(Settings(state_dir=tmp_path/'api'))) as api:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_sheshnag_scale_task12b.py:60: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.venv\Lib\site-packages\starlette\testclient.py:559: in __enter__
+    self.portal = portal = stack.enter_context(anyio.from_thread.start_blocking_portal(**self.async_backend))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\contextlib.py:526: in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+.venv\Lib\site-packages\anyio\from_thread.py:655: in start_blocking_portal
+    portal = future.result()
+             ^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py:456: in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py:401: in __get_result
+    raise self._exception
+.venv\Lib\site-packages\anyio\from_thread.py:639: in run_blocking_portal
+    run_eventloop(
+.venv\Lib\site-packages\anyio\_core\_eventloop.py:83: in run
+    return async_backend.run(func, args, {}, backend_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\anyio\_backends\_asyncio.py:2620: in run
+    with Runner(debug=debug, loop_factory=loop_factory) as runner:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:58: in __enter__
+    self._lazy_init()
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py:137: in _lazy_init
+    self._loop = events.new_event_loop()
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py:823: in new_event_loop
+    return get_event_loop_policy().new_event_loop()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\events.py:720: in new_event_loop
+    return self._loop_factory()
+           ^^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\windows_events.py:316: in __init__
+    super().__init__(proactor)
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py:640: in __init__
+    self._make_self_pipe()
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\asyncio\proactor_events.py:787: in _make_self_pipe
+    self._ssock, self._csock = socket.socketpair()
+                               ^^^^^^^^^^^^^^^^^^^
+C:\Users\Keyur\AppData\Local\Programs\Python\Python312\Lib\socket.py:623: in _fallback_socketpair
+    csock.connect((addr, port))
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = (&lt;socket.socket [closed] fd=-1, family=2, type=1, proto=0&gt;, ('127.0.0.1', 57314))
+kwargs = {}
+
+    def blocked(*args, **kwargs):
+&gt;       raise AssertionError('network forbidden in regression tests')
+E       AssertionError: network forbidden in regression tests
+
+tests\conftest.py:11: AssertionError</failure></testcase><testcase classname="tests.test_sheshnag_task10b" name="test_default_client_cannot_contact_campus" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[http://sheshnag.dau.ac.in/v1]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag.dau.ac.in.evil/v1]" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://private@sheshnag.dau.ac.in/v1]" time="0.005" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag.dau.ac.in/v1?key=x]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag.dau.ac.in/v1]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[http://sheshnag-api.dau.ac.in/v1]" time="0.002" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://other.example/v1]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag-api.dau.ac.in.evil/v1]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://private@sheshnag-api.dau.ac.in/v1]" time="0.006" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag-api.dau.ac.in:444/v1]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag-api.dau.ac.in/v1?key=x]" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag-api.dau.ac.in/v1#fragment]" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_endpoint_cannot_bypass_network_policy[https://sheshnag-api.dau.ac.in/v2]" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_private_configuration_repr_never_contains_key" time="0.003" /><testcase classname="tests.test_sheshnag_task10b" name="test_no_submission_without_explicit_authorization" time="0.046" /><testcase classname="tests.test_sheshnag_task10b" name="test_contract_upload_poll_unordered_outputs_and_resume" time="0.152" /><testcase classname="tests.test_sheshnag_task10b" name="test_unknown_post_blocks_duplicate_and_can_reconcile_positive_identity[upload]" time="0.177" /><testcase classname="tests.test_sheshnag_task10b" name="test_unknown_post_blocks_duplicate_and_can_reconcile_positive_identity[create]" time="0.161" /><testcase classname="tests.test_sheshnag_task10b" name="test_empty_batch_list_is_not_proof_of_no_submission" time="0.080" /><testcase classname="tests.test_sheshnag_task10b" name="test_duplicate_remote_matches_are_blocked" time="0.080" /><testcase classname="tests.test_sheshnag_task10b" name="test_bounded_poll_preserves_known_id_without_resubmitting" time="0.117" /><testcase classname="tests.test_sheshnag_task10b" name="test_input_or_account_change_cannot_reuse_checkpoint" time="0.094" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;0]" time="0.023" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;1]" time="0.020" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;2]" time="0.021" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;3]" time="0.084" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;4]" time="0.076" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;5]" time="0.063" /><testcase classname="tests.test_sheshnag_task10b" name="test_invalid_jsonl_or_unsupported_parameters_rejected[&lt;lambda&gt;6]" time="0.028" /><testcase classname="tests.test_sheshnag_task10b" name="test_output_coverage_failures_are_exactly_accounted[duplicate]" time="0.026" /><testcase classname="tests.test_sheshnag_task10b" name="test_output_coverage_failures_are_exactly_accounted[missing]" time="0.026" /><testcase classname="tests.test_sheshnag_task10b" name="test_output_coverage_failures_are_exactly_accounted[unexpected]" time="0.031" /><testcase classname="tests.test_sheshnag_task10b" name="test_output_coverage_failures_are_exactly_accounted[failed]" time="0.023" /><testcase classname="tests.test_sheshnag_task10b" name="test_output_coverage_failures_are_exactly_accounted[truncated]" time="0.021" /><testcase classname="tests.test_sheshnag_task10b" name="test_candidates_never_receive_reference_or_judge_schema" time="0.025" /><testcase classname="tests.test_sheshnag_task10b" name="test_end_to_end_dependency_semantics_merge_and_completed_resume" time="11.153" /><testcase classname="tests.test_sheshnag_task10b" name="test_failed_candidate_prevents_judge_submission" time="0.118" /><testcase classname="tests.test_sheshnag_task10b" name="test_registered_run_appears_in_real_api_as_separate_read_only_mock" time="1.913" /><testcase classname="tests.test_sheshnag_task10b" name="test_policy_requires_genuine_scoped_zero_cost_current_evidence" time="0.061" /><testcase classname="tests.test_sheshnag_task10b" name="test_cli_default_and_missing_campus_flag_make_no_network" time="0.013" /><testcase classname="tests.test_sheshnag_task10b" name="test_stale_in_memory_batch_cannot_submit_twice" time="0.103" /><testcase classname="tests.test_sheshnag_task10b" name="test_process_interruption_before_id_save_requires_positive_reconciliation" time="0.158" /><testcase classname="tests.test_sheshnag_task10b" name="test_concurrent_submission_is_rejected_without_duplicate" time="0.328" /><testcase classname="tests.test_sheshnag_task10b" name="test_authored_live_request_preparation_is_offline_and_preserves_mode" time="0.064" /><testcase classname="tests.test_sheshnag_task10b" name="test_changed_completed_output_is_not_regenerated" time="0.527" /><testcase classname="tests.test_sheshnag_task10b" name="test_owner_verified_endpoint_is_pinned_in_plan_and_transport[]" time="0.005" /><testcase classname="tests.test_sheshnag_task10b" name="test_owner_verified_endpoint_is_pinned_in_plan_and_transport[/]" time="0.005" /><testcase classname="tests.test_sheshnag_task10b" name="test_bounded_one_case_uses_actual_prompts_and_preserves_strict_judge" time="0.024" /><testcase classname="tests.test_sheshnag_task10b" name="test_actual_oversized_judge_stops_before_any_post" time="0.031" /><testcase classname="tests.test_sheshnag_task10b" name="test_bounded_minimal_actual_pipeline_and_cached_resume" time="0.649" /><testcase classname="tests.test_sheshnag_task10b" name="test_prompt_budget_scoped_policy_keeps_unknown_quota_honest" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_unverified_is_explicit_bounded_exploration_only" time="0.004" /><testcase classname="tests.test_sheshnag_task10b" name="test_native_sheshnag_completion_contract_is_strict[None-stop-chat.completion-1]" time="0.018" /><testcase classname="tests.test_sheshnag_task10b" name="test_native_sheshnag_completion_contract_is_strict[upstream error-stop-chat.completion-0]" time="0.017" /><testcase classname="tests.test_sheshnag_task10b" name="test_native_sheshnag_completion_contract_is_strict[None-length-chat.completion-0]" time="0.021" /><testcase classname="tests.test_sheshnag_task10b" name="test_native_sheshnag_completion_contract_is_strict[None-stop-unexpected-0]" time="0.021" /><testcase classname="tests.test_sheshnag_task10b" name="test_minimal_expansion_reuses_exact_account_bound_successes" time="0.961" /></testsuite></testsuites>

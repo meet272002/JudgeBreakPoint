@@ -1,0 +1,92 @@
+{
+  "checkpoint_fraction_reduction": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.07016294356184738,
+    "max": 0.6734281316014101,
+    "mean": 0.571670483805925,
+    "mean_CI95": [
+      0.47882665956646203,
+      0.6645143080453879
+    ],
+    "median": 0.5837102634904232,
+    "min": 0.4755038919305562,
+    "n": 5,
+    "sd": 0.074773710419062
+  },
+  "optimized": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.12693340005353093,
+    "max": 1.3475341000012122,
+    "mean": 1.194877979985904,
+    "mean_CI95": [
+      1.0150013267747628,
+      1.374754633197045
+    ],
+    "median": 1.1950361999915913,
+    "min": 0.9711157999699935,
+    "n": 5,
+    "sd": 0.14486741459151362
+  },
+  "optimized_checkpoint": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.037260300770867616,
+    "max": 0.5565745001658797,
+    "mean": 0.43521499992348256,
+    "mean_CI95": [
+      0.3412481407626798,
+      0.5291818590842854
+    ],
+    "median": 0.4101179995923303,
+    "min": 0.3530092000728473,
+    "n": 5,
+    "sd": 0.0756781700176043
+  },
+  "original": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.25216690002707765,
+    "max": 2.5331841000006534,
+    "mean": 2.343566419999115,
+    "mean_CI95": [
+      2.137420245793766,
+      2.5497125942044643
+    ],
+    "median": 2.3245634000049904,
+    "min": 2.1396282999776304,
+    "n": 5,
+    "sd": 0.1660241212627311
+  },
+  "original_checkpoint": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.07733480131719261,
+    "max": 1.080954099947121,
+    "mean": 1.018433000065852,
+    "mean_CI95": [
+      0.9499905945754552,
+      1.0868754055562486
+    ],
+    "median": 1.0200330000952817,
+    "min": 0.9461919003515504,
+    "n": 5,
+    "sd": 0.0551215188564764
+  },
+  "paired_speedups": {
+    "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+    "IQR": 0.065315997001548,
+    "max": 2.5602627411648684,
+    "mean": 1.9907330790187299,
+    "mean_CI95": [
+      1.5705378845911193,
+      2.4109282734463404
+    ],
+    "median": 1.9146225353408497,
+    "min": 1.6537312881117054,
+    "n": 5,
+    "paired_bootstrap_mean_CI95": [
+      1.758087787003363,
+      2.301188391995194
+    ],
+    "paired_difference_effect_dz": 4.7449133346085715,
+    "sd": 0.3384129644054108
+  },
+  "timing_definition": "Full publication spans; nested serialization/fsync/replace components are NOT added again. Optimized includes checkpoint-store initialization."
+}
