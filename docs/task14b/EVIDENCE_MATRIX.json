@@ -1,0 +1,60 @@
+{
+  "task": "TASK14B",
+  "scope": "Local release integration and research documentation only",
+  "evidence": [
+    {
+      "path": "docs/task10bb/LIVE_SMOKE.json",
+      "sha256": "19ab42fa99a4613ae08202a16be260b496e704d4613e2d6b5dbe2eeeb0035c28"
+    },
+    {
+      "path": "docs/task10bb/VERIFICATION.json",
+      "sha256": "2dc566634dd6125803adf514ed256d502ebd767de6835f2316ec85b031ea94d2"
+    },
+    {
+      "path": "docs/task12b/STAGE_A_MANIFEST.json",
+      "sha256": "c164b3e289ae467e394fcef07a76917261176eb18b46371c96a508453eae43a2"
+    },
+    {
+      "path": "docs/task12b/STAGE_A_EXECUTION_GATE.json",
+      "sha256": "e5f2567a018ba932fb4e52abd9840819c4def947317591bc84dfdf93de01235c"
+    },
+    {
+      "path": "docs/task12b/SHESHNAG_SCALE_RESULTS.json",
+      "sha256": "dcb92abd178ba62da0483470133c372d034f52b3032e16231a63f7c2a75381f5"
+    },
+    {
+      "path": "docs/task12b/BASELINE_PERFORMANCE.json",
+      "sha256": "84065edea8f15cb53f61ee7cd5d6ff932f2ec08555c0e6ada97d84a5d64e805d"
+    },
+    {
+      "path": "docs/task13/SCIENTIFIC_FINDINGS.json",
+      "sha256": "c2373b95545551cc906d559455b38b27d93c466bea7ad7733b5cef48e60d031f"
+    },
+    {
+      "path": "docs/task13/REMAINING_UNKNOWN.json",
+      "sha256": "ebf8ffb7de008c1b333012aa8bbbddd5e71f0fc95c7230785dc8390570c95b31"
+    },
+    {
+      "path": "benchmarks/authored_v1/dataset_manifest.json",
+      "sha256": "f5525e64ccbab55814ad5836e747c800b8842add195eeb0df88bc5f5bea6858c"
+    },
+    {
+      "path": "benchmarks/authored_v1/controlled_responses/author_key.jsonl",
+      "sha256": "d8f0c9b5d6a1cc1219fc4650b98c872bba18602184d42373fd51236558ae6c1a"
+    }
+  ],
+  "counts": {
+    "groq_original": 200,
+    "groq_controlled_current": 217,
+    "groq_controlled_overlapping_history": 205,
+    "sheshnag_final_records": 3,
+    "sheshnag_minimal_overlapping_records": 1,
+    "unique_sheshnag_successes": 6,
+    "reported_successful_tokens": 3252,
+    "failed_gemma_requests": 1,
+    "new_TASK12B_or_TASK14B_inference": 0,
+    "independent_human_labels": 0
+  },
+  "repeated_or_simulated_measurements_are_not_unique_samples": true,
+  "validated_breakpoint": false
+}

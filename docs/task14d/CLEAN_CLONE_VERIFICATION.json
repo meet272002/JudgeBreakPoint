@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "counts": {
+    "task04a": 10,
+    "task04b": 198,
+    "task05": 200,
+    "task12": 205,
+    "task13": 217,
+    "sheshnag_e0c1518f713965fe": 1,
+    "sheshnag_08e8275bdf41eacb": 3,
+    "sheshnag_64244cf7a526d1fd": 15,
+    "sheshnag_4df736c2a1584b07": 32,
+    "sheshnag_ca1240b4c660c109": 50
+  },
+  "root_env_present": false,
+  "provider_credentials_required": false,
+  "private_input_databases_required": false,
+  "rebuilt_projection_integrity": "ok",
+  "network_attempts": 0,
+  "hosted_calls": 0,
+  "semantic_encodings": 0,
+  "transformer_imported": false,
+  "execution_authority_restored": false,
+  "static_frontend_served": true,
+  "registered_sheshnag_views": 5,
+  "isolated_export_without_git_or_credentials": true,
+  "existing_dependencies_reused": true,
+  "clean_command": "Reproduce-Main-Results.cmd --output docs/task14d/clean_reproduction",
+  "clean_reproduction": {
+    "credentials_required": false,
+    "embedding_recomputations": 0,
+    "hosted_calls": 0,
+    "input_artifacts": 31,
+    "mode": "quick",
+    "output_files": 17,
+    "seconds": 7.474465899984352,
+    "status": "PASS"
+  },
+  "all_deterministic_output_hashes_match": true,
+  "limitations": "Isolated release-copy verification using existing dependency environment; not a new dependency installation or remote clone.",
+  "frontend_build_byte_verified": true,
+  "frontend_verification_reused": "15 tests/typecheck/build and 26 browser checks/eight pages from TASK14C; no changed dashboard source"
+}

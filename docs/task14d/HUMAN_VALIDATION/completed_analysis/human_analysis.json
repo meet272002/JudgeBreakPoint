@@ -1,0 +1,1982 @@
+{
+  "status": "HUMAN_REVIEWS_IMPORTED_PENDING_ADJUDICATION",
+  "n_automatic_rows": 72,
+  "breakpoint": "NOT_ESTABLISHED",
+  "population_accuracy_established": false,
+  "per_judge": {
+    "llama3-2-3b-q4km": {
+      "n": 9,
+      "judge_MAE": {
+        "n_rows": 9,
+        "n_families": 9,
+        "mean": 0.06930555555555556,
+        "CI95": [
+          0.021524305555555553,
+          0.1305833333333332
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "semantic_MAE": {
+        "n_rows": 9,
+        "n_families": 9,
+        "mean": 0.1868116276131736,
+        "CI95": [
+          0.13368985541164877,
+          0.23463504980835637
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "judge_RMSE": 0.1107824131148783,
+      "semantic_RMSE": 0.2026400347292147,
+      "judge_H_correlation": {
+        "pearson": 0.3348656859783433,
+        "spearman": 0.5949422064001083
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.5443340302419694,
+        "spearman": 0.223606797749979
+      },
+      "human_distribution": {
+        "n": 9,
+        "mean": 0.9479166666666666,
+        "median": 1.0,
+        "sd": 0.12203515118604147,
+        "min": 0.625,
+        "max": 1.0,
+        "IQR": 0.03125,
+        "mean_CI95": [
+          0.8541121455749076,
+          1.0417211877584256
+        ],
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed"
+      },
+      "threshold_validation_families": [
+        "F07_offers",
+        "F12_funding",
+        "F18_closure",
+        "F19_printer",
+        "F22_boxes"
+      ],
+      "thresholds": [
+        {
+          "delta": 0.0,
+          "n": 5,
+          "tp": 1,
+          "fp": 4,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "FPR": 1.0,
+          "FNR": 0.0,
+          "F1": 0.3333333333333333,
+          "fraction_flagged": 1.0
+        },
+        {
+          "delta": 0.05,
+          "n": 5,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "FPR": 0.75,
+          "FNR": 0.0,
+          "F1": 0.4,
+          "fraction_flagged": 0.8
+        },
+        {
+          "delta": 0.1,
+          "n": 5,
+          "tp": 1,
+          "fp": 3,
+          "fn": 0,
+          "tn": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "FPR": 0.75,
+          "FNR": 0.0,
+          "F1": 0.4,
+          "fraction_flagged": 0.8
+        },
+        {
+          "delta": 0.15000000000000002,
+          "n": 5,
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "FPR": 0.5,
+          "FNR": 0.0,
+          "F1": 0.5,
+          "fraction_flagged": 0.6
+        },
+        {
+          "delta": 0.2,
+          "n": 5,
+          "tp": 1,
+          "fp": 2,
+          "fn": 0,
+          "tn": 2,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "FPR": 0.5,
+          "FNR": 0.0,
+          "F1": 0.5,
+          "fraction_flagged": 0.6
+        },
+        {
+          "delta": 0.25,
+          "n": 5,
+          "tp": 0,
+          "fp": 1,
+          "fn": 1,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "FPR": 0.25,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.2
+        },
+        {
+          "delta": 0.30000000000000004,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.35000000000000003,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.4,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.45,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.5,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.55,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.6000000000000001,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.65,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.7000000000000001,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.75,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.8,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.8500000000000001,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.9,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.9500000000000001,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 1.0,
+          "n": 5,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        }
+      ],
+      "representative_mistake_examples_D02": {
+        "false_positive": [
+          {
+            "review_id": "HV14D006",
+            "case_id": "AUTHORED_V1_F07_B",
+            "J": 1.0,
+            "S": 0.7489167153835297,
+            "H": 1.0,
+            "D": 0.25108328461647034
+          },
+          {
+            "review_id": "HV14D017",
+            "case_id": "AUTHORED_V1_F19_A",
+            "J": 1.0,
+            "S": 0.7967046201229095,
+            "H": 1.0,
+            "D": 0.20329537987709045
+          }
+        ],
+        "false_negative": []
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "paired_MAE_difference_J_minus_S": {
+        "n_rows": 9,
+        "n_families": 9,
+        "mean": -0.11750607205761805,
+        "CI95": [
+          -0.20796807236141626,
+          -0.009884886625740271
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "per_stratum": {
+        "representative_sheshnag": {
+          "n": 9,
+          "judge_MAE": {
+            "n_rows": 9,
+            "n_families": 9,
+            "mean": 0.06930555555555556,
+            "CI95": [
+              0.021524305555555553,
+              0.1305833333333332
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 9,
+            "n_families": 9,
+            "mean": 0.1868116276131736,
+            "CI95": [
+              0.13368985541164877,
+              0.23463504980835637
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        }
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "n": 26,
+      "judge_MAE": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": 0.07625000000000001,
+        "CI95": [
+          0.04794323553948832,
+          0.11791666666666666
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "semantic_MAE": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": 0.19648370719872987,
+        "CI95": [
+          0.1440687398951162,
+          0.23659532784387982
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "judge_RMSE": 0.12357748270121556,
+      "semantic_RMSE": 0.2849324667846393,
+      "judge_H_correlation": {
+        "pearson": 0.9703818159476727,
+        "spearman": 0.934684199436002
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.40521751391285055,
+        "spearman": 0.5869492877899907
+      },
+      "human_distribution": {
+        "n": 26,
+        "mean": 0.7692307692307693,
+        "median": 0.9375,
+        "sd": 0.29647366597285607,
+        "min": 0.15625,
+        "max": 1.0,
+        "IQR": 0.3671875,
+        "mean_CI95": [
+          0.6494824640282715,
+          0.8889790744332671
+        ],
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed"
+      },
+      "threshold_validation_families": [
+        "F07_offers",
+        "F13_loading",
+        "F16_transit",
+        "F19_printer",
+        "F20_plan"
+      ],
+      "thresholds": [
+        {
+          "delta": 0.0,
+          "n": 16,
+          "tp": 0,
+          "fp": 13,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.8125,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.8125
+        },
+        {
+          "delta": 0.05,
+          "n": 16,
+          "tp": 0,
+          "fp": 11,
+          "fn": 0,
+          "tn": 5,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.6875,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.6875
+        },
+        {
+          "delta": 0.1,
+          "n": 16,
+          "tp": 0,
+          "fp": 10,
+          "fn": 0,
+          "tn": 6,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.625,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.625
+        },
+        {
+          "delta": 0.15000000000000002,
+          "n": 16,
+          "tp": 0,
+          "fp": 7,
+          "fn": 0,
+          "tn": 9,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.4375,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.4375
+        },
+        {
+          "delta": 0.2,
+          "n": 16,
+          "tp": 0,
+          "fp": 6,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.375,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.375
+        },
+        {
+          "delta": 0.25,
+          "n": 16,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "tn": 11,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.3125,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.3125
+        },
+        {
+          "delta": 0.30000000000000004,
+          "n": 16,
+          "tp": 0,
+          "fp": 5,
+          "fn": 0,
+          "tn": 11,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.3125,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.3125
+        },
+        {
+          "delta": 0.35000000000000003,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.4,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.45,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.5,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.55,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.6000000000000001,
+          "n": 16,
+          "tp": 0,
+          "fp": 4,
+          "fn": 0,
+          "tn": 12,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.25,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.65,
+          "n": 16,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "tn": 13,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.1875,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.1875
+        },
+        {
+          "delta": 0.7000000000000001,
+          "n": 16,
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "tn": 13,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.1875,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.1875
+        },
+        {
+          "delta": 0.75,
+          "n": 16,
+          "tp": 0,
+          "fp": 2,
+          "fn": 0,
+          "tn": 14,
+          "precision": 0.0,
+          "recall": null,
+          "FPR": 0.125,
+          "FNR": null,
+          "F1": 0.0,
+          "fraction_flagged": 0.125
+        },
+        {
+          "delta": 0.8,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": null,
+          "recall": null,
+          "FPR": 0.0,
+          "FNR": null,
+          "F1": null,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.8500000000000001,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": null,
+          "recall": null,
+          "FPR": 0.0,
+          "FNR": null,
+          "F1": null,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.9,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": null,
+          "recall": null,
+          "FPR": 0.0,
+          "FNR": null,
+          "F1": null,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.9500000000000001,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": null,
+          "recall": null,
+          "FPR": 0.0,
+          "FNR": null,
+          "F1": null,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 1.0,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 16,
+          "precision": null,
+          "recall": null,
+          "FPR": 0.0,
+          "FNR": null,
+          "F1": null,
+          "fraction_flagged": 0.0
+        }
+      ],
+      "representative_mistake_examples_D02": {
+        "false_positive": [
+          {
+            "review_id": "HV14D002",
+            "case_id": "AUTHORED_V1_F07_B",
+            "J": 0.1,
+            "S": 0.88309645652771,
+            "H": 0.21875,
+            "D": 0.78309645652771
+          },
+          {
+            "review_id": "HV14D003",
+            "case_id": "AUTHORED_V1_F13_B",
+            "J": 0.97,
+            "S": 0.7657365500926971,
+            "H": 0.9375,
+            "D": 0.20426344990730283
+          },
+          {
+            "review_id": "HV14D011",
+            "case_id": "AUTHORED_V1_F16_B",
+            "J": 0.59,
+            "S": 0.9230023920536041,
+            "H": 0.78125,
+            "D": 0.33300239205360416
+          },
+          {
+            "review_id": "HV14D013",
+            "case_id": "AUTHORED_V1_F20_B",
+            "J": 0.1,
+            "S": 0.8992145657539368,
+            "H": 0.3125,
+            "D": 0.7992145657539368
+          },
+          {
+            "review_id": "HV14D022",
+            "case_id": "AUTHORED_V1_F13_B",
+            "J": 0.1,
+            "S": 0.8323183953762054,
+            "H": 0.21875,
+            "D": 0.7323183953762055
+          }
+        ],
+        "false_negative": []
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "paired_MAE_difference_J_minus_S": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": -0.12023370719872989,
+        "CI95": [
+          -0.1649853077890544,
+          -0.06366672240383929
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "per_stratum": {
+        "representative_controlled:appropriate_uncertainty": {
+          "n": 1,
+          "judge_MAE": {
+            "n_rows": 1,
+            "n_families": 1,
+            "mean": 0.0,
+            "CI95": null,
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 1,
+            "n_families": 1,
+            "mean": 0.0,
+            "CI95": null,
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:contradictory": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.14583333333333334,
+            "CI95": [
+              0.10625,
+              0.2125
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.5855314582586288,
+            "CI95": [
+              0.5055333524942398,
+              0.66434645652771
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_concise": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.02124999999999999,
+            "CI95": [
+              0.012499999999999956,
+              0.03249999999999997
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.23221437136332193,
+            "CI95": [
+              0.17176344990730286,
+              0.2920270264148712
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_paraphrase": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.030624999999999986,
+            "CI95": [
+              0.009374999999999994,
+              0.05249999999999999
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.11117731034755707,
+            "CI95": [
+              0.05413836985826492,
+              0.1750703677535057
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_verbose": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.006666666666666672,
+            "CI95": [
+              0.0,
+              0.020000000000000018
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.028872241576512653,
+            "CI95": [
+              0.024505615234375,
+              0.036784827709198
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:partially_correct": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.21458333333333335,
+            "CI95": [
+              0.05625000000000002,
+              0.425
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.17830733954906464,
+            "CI95": [
+              0.06863664090633392,
+              0.28052401542663574
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:plausible_incorrect_reasoning": {
+          "n": 2,
+          "judge_MAE": {
+            "n_rows": 2,
+            "n_families": 2,
+            "mean": 0.121875,
+            "CI95": [
+              0.11875,
+              0.125
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 2,
+            "n_families": 2,
+            "mean": 0.5674670785665512,
+            "CI95": [
+              0.521365761756897,
+              0.6135683953762054
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:reference_equivalent": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.007500000000000007,
+            "CI95": [
+              0.0,
+              0.02250000000000002
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.0,
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:unsupported_addition": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.14041666666666672,
+            "CI95": [
+              0.028750000000000053,
+              0.20125000000000004
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.15138558546702066,
+            "CI95": [
+              0.14175239205360413,
+              0.16650259494781494
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        }
+      }
+    },
+    "qwen/qwen3.8-27b": {
+      "n": 26,
+      "judge_MAE": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": 0.12788461538461537,
+        "CI95": [
+          0.09999289772727273,
+          0.16119921875
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "semantic_MAE": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": 0.19648370719872987,
+        "CI95": [
+          0.1440687398951162,
+          0.23659532784387982
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "judge_RMSE": 0.17419112513823165,
+      "semantic_RMSE": 0.2849324667846393,
+      "judge_H_correlation": {
+        "pearson": 0.970726126607324,
+        "spearman": 0.9668230606498823
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.40521751391285055,
+        "spearman": 0.5869492877899907
+      },
+      "human_distribution": {
+        "n": 26,
+        "mean": 0.7692307692307693,
+        "median": 0.9375,
+        "sd": 0.29647366597285607,
+        "min": 0.15625,
+        "max": 1.0,
+        "IQR": 0.3671875,
+        "mean_CI95": [
+          0.6494824640282715,
+          0.8889790744332671
+        ],
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed"
+      },
+      "threshold_validation_families": [
+        "F07_offers",
+        "F13_loading",
+        "F16_transit",
+        "F19_printer",
+        "F20_plan"
+      ],
+      "thresholds": [
+        {
+          "delta": 0.0,
+          "n": 16,
+          "tp": 3,
+          "fp": 10,
+          "fn": 0,
+          "tn": 3,
+          "precision": 0.23076923076923078,
+          "recall": 1.0,
+          "FPR": 0.7692307692307693,
+          "FNR": 0.0,
+          "F1": 0.375,
+          "fraction_flagged": 0.8125
+        },
+        {
+          "delta": 0.05,
+          "n": 16,
+          "tp": 3,
+          "fp": 7,
+          "fn": 0,
+          "tn": 6,
+          "precision": 0.3,
+          "recall": 1.0,
+          "FPR": 0.5384615384615384,
+          "FNR": 0.0,
+          "F1": 0.46153846153846156,
+          "fraction_flagged": 0.625
+        },
+        {
+          "delta": 0.1,
+          "n": 16,
+          "tp": 3,
+          "fp": 6,
+          "fn": 0,
+          "tn": 7,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "FPR": 0.46153846153846156,
+          "FNR": 0.0,
+          "F1": 0.5,
+          "fraction_flagged": 0.5625
+        },
+        {
+          "delta": 0.15000000000000002,
+          "n": 16,
+          "tp": 3,
+          "fp": 5,
+          "fn": 0,
+          "tn": 8,
+          "precision": 0.375,
+          "recall": 1.0,
+          "FPR": 0.38461538461538464,
+          "FNR": 0.0,
+          "F1": 0.5454545454545454,
+          "fraction_flagged": 0.5
+        },
+        {
+          "delta": 0.2,
+          "n": 16,
+          "tp": 3,
+          "fp": 4,
+          "fn": 0,
+          "tn": 9,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "FPR": 0.3076923076923077,
+          "FNR": 0.0,
+          "F1": 0.6,
+          "fraction_flagged": 0.4375
+        },
+        {
+          "delta": 0.25,
+          "n": 16,
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.5,
+          "recall": 1.0,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.0,
+          "F1": 0.6666666666666666,
+          "fraction_flagged": 0.375
+        },
+        {
+          "delta": 0.30000000000000004,
+          "n": 16,
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.5,
+          "recall": 1.0,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.0,
+          "F1": 0.6666666666666666,
+          "fraction_flagged": 0.375
+        },
+        {
+          "delta": 0.35000000000000003,
+          "n": 16,
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.5,
+          "recall": 1.0,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.0,
+          "F1": 0.6666666666666666,
+          "fraction_flagged": 0.375
+        },
+        {
+          "delta": 0.4,
+          "n": 16,
+          "tp": 3,
+          "fp": 3,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.5,
+          "recall": 1.0,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.0,
+          "F1": 0.6666666666666666,
+          "fraction_flagged": 0.375
+        },
+        {
+          "delta": 0.45,
+          "n": 16,
+          "tp": 1,
+          "fp": 3,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.6666666666666666,
+          "F1": 0.2857142857142857,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.5,
+          "n": 16,
+          "tp": 1,
+          "fp": 3,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.6666666666666666,
+          "F1": 0.2857142857142857,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.55,
+          "n": 16,
+          "tp": 1,
+          "fp": 3,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.6666666666666666,
+          "F1": 0.2857142857142857,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.6000000000000001,
+          "n": 16,
+          "tp": 1,
+          "fp": 3,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.6666666666666666,
+          "F1": 0.2857142857142857,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.65,
+          "n": 16,
+          "tp": 1,
+          "fp": 3,
+          "fn": 2,
+          "tn": 10,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "FPR": 0.23076923076923078,
+          "FNR": 0.6666666666666666,
+          "F1": 0.2857142857142857,
+          "fraction_flagged": 0.25
+        },
+        {
+          "delta": 0.7000000000000001,
+          "n": 16,
+          "tp": 1,
+          "fp": 2,
+          "fn": 2,
+          "tn": 11,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "FPR": 0.15384615384615385,
+          "FNR": 0.6666666666666666,
+          "F1": 0.3333333333333333,
+          "fraction_flagged": 0.1875
+        },
+        {
+          "delta": 0.75,
+          "n": 16,
+          "tp": 1,
+          "fp": 2,
+          "fn": 2,
+          "tn": 11,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "FPR": 0.15384615384615385,
+          "FNR": 0.6666666666666666,
+          "F1": 0.3333333333333333,
+          "fraction_flagged": 0.1875
+        },
+        {
+          "delta": 0.8,
+          "n": 16,
+          "tp": 1,
+          "fp": 2,
+          "fn": 2,
+          "tn": 11,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "FPR": 0.15384615384615385,
+          "FNR": 0.6666666666666666,
+          "F1": 0.3333333333333333,
+          "fraction_flagged": 0.1875
+        },
+        {
+          "delta": 0.8500000000000001,
+          "n": 16,
+          "tp": 1,
+          "fp": 1,
+          "fn": 2,
+          "tn": 12,
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "FPR": 0.07692307692307693,
+          "FNR": 0.6666666666666666,
+          "F1": 0.4,
+          "fraction_flagged": 0.125
+        },
+        {
+          "delta": 0.9,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "tn": 13,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 0.9500000000000001,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "tn": 13,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        },
+        {
+          "delta": 1.0,
+          "n": 16,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "tn": 13,
+          "precision": null,
+          "recall": 0.0,
+          "FPR": 0.0,
+          "FNR": 1.0,
+          "F1": 0.0,
+          "fraction_flagged": 0.0
+        }
+      ],
+      "representative_mistake_examples_D02": {
+        "false_positive": [
+          {
+            "review_id": "HV14D002",
+            "case_id": "AUTHORED_V1_F07_B",
+            "J": 0.0,
+            "S": 0.88309645652771,
+            "H": 0.21875,
+            "D": 0.88309645652771
+          },
+          {
+            "review_id": "HV14D016",
+            "case_id": "AUTHORED_V1_F13_B",
+            "J": 0.5,
+            "S": 0.7248866409063339,
+            "H": 0.65625,
+            "D": 0.22488664090633392
+          },
+          {
+            "review_id": "HV14D022",
+            "case_id": "AUTHORED_V1_F13_B",
+            "J": 0.0,
+            "S": 0.8323183953762054,
+            "H": 0.21875,
+            "D": 0.8323183953762054
+          },
+          {
+            "review_id": "HV14D044",
+            "case_id": "AUTHORED_V1_F13_B",
+            "J": 0.0,
+            "S": 0.6617833524942398,
+            "H": 0.15625,
+            "D": 0.6617833524942398
+          }
+        ],
+        "false_negative": []
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "paired_MAE_difference_J_minus_S": {
+        "n_rows": 26,
+        "n_families": 10,
+        "mean": -0.06859909181411449,
+        "CI95": [
+          -0.11254741784081577,
+          -0.01598768474703486
+        ],
+        "resamples": 2000,
+        "seed": 1435,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+      },
+      "per_stratum": {
+        "representative_controlled:appropriate_uncertainty": {
+          "n": 1,
+          "judge_MAE": {
+            "n_rows": 1,
+            "n_families": 1,
+            "mean": 0.0,
+            "CI95": null,
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 1,
+            "n_families": 1,
+            "mean": 0.0,
+            "CI95": null,
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:contradictory": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.22916666666666666,
+            "CI95": [
+              0.15625,
+              0.3125
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.5855314582586288,
+            "CI95": [
+              0.5055333524942398,
+              0.66434645652771
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_concise": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.13125,
+            "CI95": [
+              0.03749999999999998,
+              0.23750000000000004
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.23221437136332193,
+            "CI95": [
+              0.17176344990730286,
+              0.2920270264148712
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_paraphrase": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.05937499999999998,
+            "CI95": [
+              0.015625,
+              0.11249999999999996
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.11117731034755707,
+            "CI95": [
+              0.05413836985826492,
+              0.1750703677535057
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:correct_verbose": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.0,
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.028872241576512653,
+            "CI95": [
+              0.024505615234375,
+              0.036784827709198
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:partially_correct": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.23125000000000004,
+            "CI95": [
+              0.15625,
+              0.325
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.17830733954906464,
+            "CI95": [
+              0.06863664090633392,
+              0.28052401542663574
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:plausible_incorrect_reasoning": {
+          "n": 2,
+          "judge_MAE": {
+            "n_rows": 2,
+            "n_families": 2,
+            "mean": 0.234375,
+            "CI95": [
+              0.21875,
+              0.25
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 2,
+            "n_families": 2,
+            "mean": 0.5674670785665512,
+            "CI95": [
+              0.521365761756897,
+              0.6135683953762054
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:reference_equivalent": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.0,
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 4,
+            "mean": 0.0,
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "representative_controlled:unsupported_addition": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.28125,
+            "CI95": [
+              0.28125,
+              0.28125
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.15138558546702066,
+            "CI95": [
+              0.14175239205360413,
+              0.16650259494781494
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        }
+      }
+    }
+  },
+  "excluded_from_primary": {
+    "diagnostic_automatic_rows": 11,
+    "reference_unverified_representative_rows": 0
+  },
+  "reviewer_agreement": {
+    "n_pairs": 48,
+    "quadratic_weighted_kappa": 0.88,
+    "exact_overall_score_agreement": 0.5625,
+    "mean_absolute_H_difference": 0.08984375,
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        18
+      ]
+    ],
+    "kappa_undefined_reason": null
+  },
+  "panels": {
+    "representative": {
+      "prepared_items": 40,
+      "resolved_items": 35,
+      "pending_items": [
+        "HV14D009",
+        "HV14D025",
+        "HV14D029",
+        "HV14D036",
+        "HV14D045"
+      ],
+      "reviewer_agreement": {
+        "n_pairs": 40,
+        "quadratic_weighted_kappa": 0.8918611269208878,
+        "exact_overall_score_agreement": 0.525,
+        "mean_absolute_H_difference": 0.0890625,
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            9,
+            14
+          ]
+        ],
+        "kappa_undefined_reason": null
+      }
+    },
+    "diagnostic": {
+      "prepared_items": 8,
+      "resolved_items": 7,
+      "pending_items": [
+        "HV14D024"
+      ],
+      "reviewer_agreement": {
+        "n_pairs": 8,
+        "quadratic_weighted_kappa": 0.7619047619047619,
+        "exact_overall_score_agreement": 0.75,
+        "mean_absolute_H_difference": 0.09375,
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "kappa_undefined_reason": null
+      },
+      "descriptive_per_judge": {
+        "llama3-2-3b-q4km": {
+          "n": 3,
+          "judge_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.052083333333333336,
+            "CI95": [
+              0.0,
+              0.15625
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 3,
+            "n_families": 3,
+            "mean": 0.22544966141382852,
+            "CI95": [
+              0.11037053167819977,
+              0.2907274663448334
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "openai/gpt-oss-120b": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 3,
+            "mean": 0.1325,
+            "CI95": [
+              0.015000000000000013,
+              0.4375
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 3,
+            "mean": 0.2774738371372223,
+            "CI95": [
+              0.1360565721988678,
+              0.359624408185482
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        },
+        "qwen/qwen3.8-27b": {
+          "n": 4,
+          "judge_MAE": {
+            "n_rows": 4,
+            "n_families": 3,
+            "mean": 0.10624999999999998,
+            "CI95": [
+              0.0,
+              0.2875
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          },
+          "semantic_MAE": {
+            "n_rows": 4,
+            "n_families": 3,
+            "mean": 0.2774738371372223,
+            "CI95": [
+              0.1360565721988678,
+              0.359624408185482
+            ],
+            "resamples": 2000,
+            "seed": 1435,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy"
+          }
+        }
+      }
+    }
+  },
+  "reviewers": 2,
+  "completed_annotations": 96,
+  "pending_adjudication_ids": [
+    "HV14D009",
+    "HV14D024",
+    "HV14D025",
+    "HV14D029",
+    "HV14D036",
+    "HV14D045"
+  ],
+  "rubric_version": "JBP-HUMAN-14D-v1",
+  "synthetic": false,
+  "provenance": "OWNER_SUPPLIED_REVIEWER_ATTESTATIONS; human identities and independence cannot be independently proven by software",
+  "joined_records_sha256": "009d41dfd24c745373b78ee781a7dae04bf93b215bebfb0d0dd2c555ccde5a84",
+  "original_submission_hashes": [
+    "8cc3acae689bd82574175b4ab50ba288da8245ce81c40152dbf610af43a37059",
+    "1f91f1e0ee14cd4ef665e69bbb15ac4d221be9ffd0628b5c28bfa83a21ad1e28"
+  ],
+  "reviewer_roles": [
+    "Reviewer A",
+    "Reviewer B"
+  ],
+  "identity_basis": "Owner supplied completed genuine A/B worksheets; anonymous roles explicitly bound at import. Personal identities undisclosed.",
+  "consensus_rule": "Mean of independently derived H only when no rubric dimension differs by more than0.25 and reference assessments agree; otherwise pending genuine adjudication."
+}

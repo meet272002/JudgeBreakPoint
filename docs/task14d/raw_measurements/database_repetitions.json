@@ -1,0 +1,689 @@
+{
+  "protocol": "fixed synthetic payload/query/50rowpage; no concurrent benchmark; SQLite local warm-cache timings; illustrative isolated retrieval, separate from historical application schema",
+  "samples": [
+    {
+      "n": 200,
+      "variant": "unindexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.12390001211315393,
+        0.12019998393952847,
+        0.10629999451339245,
+        0.1029000268317759,
+        0.10229996405541897,
+        0.10170001769438386,
+        0.10260002454742789,
+        0.11329998960718513,
+        0.10559998918324709,
+        0.10130001464858651,
+        0.10179996024817228,
+        0.10150001617148519,
+        0.10130001464858651,
+        0.10149995796382427,
+        0.10210002074018121
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 200,
+      "variant": "unindexed",
+      "offset": 100,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.19179994706064463,
+        0.1832999987527728,
+        0.1781000173650682,
+        0.1784000196494162,
+        0.1773000112734735,
+        0.18470000941306353,
+        0.18239999189972878,
+        0.17590000061318278,
+        0.18960004672408104,
+        0.23570004850625992,
+        0.2307999529875815,
+        0.23100001271814108,
+        0.23150001652538776,
+        0.23279996821656823,
+        0.24040002608671784
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 200,
+      "variant": "unindexed",
+      "offset": 150,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.271800032351166,
+        0.21959998412057757,
+        0.1900999923236668,
+        0.18759997328743339,
+        0.18510001245886087,
+        0.18319999799132347,
+        0.18239999189972878,
+        0.1841000048443675,
+        0.29719999292865396,
+        0.1973999897018075,
+        0.19019999308511615,
+        0.1900000497698784,
+        0.1916999462991953,
+        0.1968000433407724,
+        0.21039997227489948
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 200,
+      "variant": "indexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.08420000085607171,
+        0.076299998909235,
+        0.07539999205619097,
+        0.08299999171867967,
+        0.08249998791143298,
+        0.09950000094249845,
+        0.08530000923201442,
+        0.08249998791143298,
+        0.08229998638853431,
+        0.0838999985717237,
+        0.08160003926604986,
+        0.08289999095723033,
+        0.08129997877404094,
+        0.0811999780125916,
+        0.083099992480129
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 200,
+      "variant": "indexed",
+      "offset": 100,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.10280002607032657,
+        0.09409995982423425,
+        0.09049999061971903,
+        0.08920003892853856,
+        0.09159999899566174,
+        0.08979998528957367,
+        0.09079999290406704,
+        0.089599983766675,
+        0.08969998452812433,
+        0.09779998799785972,
+        0.09030004730448127,
+        0.10779994772747159,
+        0.09180000051856041,
+        0.08980004349723458,
+        0.09099999442696571
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 200,
+      "variant": "indexed",
+      "offset": 150,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.09590003173798323,
+        0.09529996896162629,
+        0.09889999637380242,
+        0.0953000271692872,
+        0.09430001955479383,
+        0.15100004384294152,
+        0.10000000474974513,
+        0.09599997429177165,
+        0.09370001498609781,
+        0.09349995525553823,
+        0.09490002412348986,
+        0.09400001727044582,
+        0.09469996439293027,
+        0.09330001194030046,
+        0.0942000187933445
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "unindexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        2.864500042051077,
+        2.377199998591095,
+        2.3164000012911856,
+        2.300599997397512,
+        2.293199999257922,
+        2.646000008098781,
+        2.5590999866835773,
+        2.3721999605186284,
+        2.310600015334785,
+        2.326799964066595,
+        2.3096000077202916,
+        2.307699993252754,
+        2.477400004863739,
+        2.3349999682977796,
+        2.2910000407136977
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "unindexed",
+      "offset": 2500,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        10.453399969264865,
+        8.659599989186972,
+        8.671200019307435,
+        8.607300056610256,
+        8.460300043225288,
+        8.441199955996126,
+        8.638200000859797,
+        8.617900020908564,
+        8.546500001102686,
+        8.511600026395172,
+        9.063199977390468,
+        8.663699962198734,
+        8.597100037150085,
+        9.942200034856796,
+        9.590100031346083
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "unindexed",
+      "offset": 4950,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        16.341099981218576,
+        18.679199973121285,
+        16.712200012989342,
+        15.653699985705316,
+        14.852599997539073,
+        19.263399997726083,
+        16.07380004134029,
+        16.22819999465719,
+        15.06479998352006,
+        14.541800017468631,
+        14.812299981713295,
+        19.39880003919825,
+        14.801000012084842,
+        17.597500002011657,
+        15.114300011191517
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "indexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.05849997978657484,
+        0.05069997860118747,
+        0.04810001701116562,
+        0.0475000124424696,
+        0.04650000482797623,
+        0.047399953473359346,
+        0.04710000939667225,
+        0.04710000939667225,
+        0.04700000863522291,
+        0.04710000939667225,
+        0.046600005589425564,
+        0.04669994814321399,
+        0.04610000178217888,
+        0.0589000410400331,
+        0.04919996717944741
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "indexed",
+      "offset": 2500,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.1689000055193901,
+        0.1419999753125012,
+        0.14050002209842205,
+        0.14899997040629387,
+        0.1506999833509326,
+        0.14350004494190216,
+        0.1398000167682767,
+        0.13940001372247934,
+        0.13810000382363796,
+        0.13990001752972603,
+        0.14049996389076114,
+        0.14680001186206937,
+        0.14099996769800782,
+        0.14110002666711807,
+        0.13990001752972603
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 5000,
+      "variant": "indexed",
+      "offset": 4950,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.23250002413988113,
+        0.23790000705048442,
+        0.23110001347959042,
+        0.2319000195711851,
+        0.23229996440932155,
+        0.24690001737326384,
+        0.23290002718567848,
+        0.2307999529875815,
+        0.22980000358074903,
+        0.23659999715164304,
+        0.23530004546046257,
+        0.23600005079060793,
+        0.235699990298599,
+        0.2391999587416649,
+        0.2346000401303172
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "unindexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        23.534499981906265,
+        29.38739996170625,
+        23.29959999769926,
+        23.930399969685823,
+        23.921700019855052,
+        23.03780004149303,
+        23.39000004576519,
+        23.472800035960972,
+        22.92630000738427,
+        24.406999989878386,
+        27.812299958895892,
+        23.710999987088144,
+        24.6284999884665,
+        23.73809996061027,
+        23.638600017875433
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "unindexed",
+      "offset": 25000,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        246.01390003226697,
+        251.3345000334084,
+        413.81510003702715,
+        323.62099998863414,
+        261.13769999938086,
+        259.42850002320483,
+        250.17099996330217,
+        257.09379999898374,
+        262.2769000008702,
+        257.04290001885965,
+        273.26350001385435,
+        252.66629998805,
+        249.05470001976937,
+        268.1231999886222,
+        297.47150000184774
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "unindexed",
+      "offset": 49950,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        617.1420000027865,
+        469.166100025177,
+        432.1843000361696,
+        466.78900002734736,
+        421.93110001971945,
+        439.3918000278063,
+        429.1756000020541,
+        458.3081000018865,
+        533.7638999917544,
+        462.3970999964513,
+        423.1895999982953,
+        654.2873000144027,
+        406.86280000954866,
+        442.6435999921523,
+        516.9059000327252
+      ],
+      "query_plan": [
+        [
+          7,
+          0,
+          216,
+          "SCAN rows"
+        ],
+        [
+          23,
+          0,
+          0,
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "indexed",
+      "offset": 0,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        0.08099997648969293,
+        0.05770003190264106,
+        0.0523999915458262,
+        0.06079999729990959,
+        0.053099996875971556,
+        0.05289999535307288,
+        0.056999968364834785,
+        0.052099989261478186,
+        0.05240004975348711,
+        0.05390000296756625,
+        0.05200004670768976,
+        0.053099996875971556,
+        0.05289999535307288,
+        0.19559997599571943,
+        0.11259998427703977
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "indexed",
+      "offset": 25000,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        1.443499990273267,
+        1.094500010367483,
+        1.1119000264443457,
+        1.0047999676316977,
+        0.9632000001147389,
+        1.0325000039301813,
+        1.0600000387057662,
+        1.2123000342398882,
+        1.2157000019215047,
+        1.420699991285801,
+        1.5645999810658395,
+        1.6487999819219112,
+        1.7330000409856439,
+        1.5599000034853816,
+        1.4470000169239938
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    },
+    {
+      "n": 50000,
+      "variant": "indexed",
+      "offset": 49950,
+      "measured_repetitions": 15,
+      "warmup": 1,
+      "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+      "samples_ms": [
+        2.216199995018542,
+        1.977300038561225,
+        1.9343000021763146,
+        1.890899962745607,
+        1.9990000291727483,
+        3.154900041408837,
+        2.137000032234937,
+        2.022499975282699,
+        1.9469999824650586,
+        1.9734000088647008,
+        1.9823000184260309,
+        2.0607999758794904,
+        2.3018000065349042,
+        2.2727999603375793,
+        2.0502000115811825
+      ],
+      "query_plan": [
+        [
+          8,
+          0,
+          62,
+          "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+        ]
+      ],
+      "synthetic": true,
+      "hosted_calls": 0
+    }
+  ]
+}

@@ -1,13 +1,29 @@
 # Sheshnag campus smoke execution
 
-**TASK10B-A COMPLETED. TASK10B-B DEFERRED — CAMPUS ACCESS REQUIRED.** No institutional request or authentication has been attempted. The owner identified `https://sheshnag.dau.ac.in`; use the real DAU campus network only. No VPN, proxy bypass, self-hosting, paid service, TLS-verification bypass or model download is provided.
+**TASK10B-A and TASK10B-B COMPLETED.** Actual minimal and three-case campus smoke passed on 1 December 2026; see [current outcome and limits](../task10bb/TASK10BB_REPORT.md). Further inference requires new owner scope. The owner confirmed authorized DAU campus access and the official key interface catalogue URL `https://sheshnag-api.dau.ac.in/v1/models`. The adapter pins `https://sheshnag-api.dau.ac.in/v1`; use the real campus network and normal TLS verification. Historical TASK10B-A evidence retains its original endpoint.
 
-## Configure privately, without editing application source
+## Current bounded smoke path (TASK10B-B)
+
+The owner-authorized one-case and original three-case flow now supports prompt-derived budgets:
+
+```bat
+Start-Sheshnag-Experiment.cmd prepare --bounded-smoke --case-count 1
+Start-Sheshnag-Experiment.cmd campus --campus --bounded-smoke --case-count 1
+Start-Sheshnag-Experiment.cmd resume --campus --bounded-smoke --case-count 1
+```
+
+Use `--case-count 3` for the original matrix only within its approved scope. Existing v1 commands/checkpoints retain their original strict policy contract. The private policy must bind the exact plan/catalogue. For v2, genuine published institutional usage/cost evidence can establish ordinary permission without separate administrator confirmation. Unknown quota remains unknown and server-enforced; never write an invented remainder or claim unlimited quota. The resource envelope reserves actual rendered prompt bytes, explicit outputs and three upstream attempts, with zero application retries. The judge wire is rechecked using the actual candidate answer before submission; excess reservation stops safely.
+
+An enabled/selectable `unverified` model is permitted only in explicit bounded mode and its provenance status is retained in configuration. Models still require known sufficient context and supported chat runtime. Live pool runtime and catalogue legacy runtime are recorded separately. Original strict JSON schema and local field/score validation remain enabled. Native Sheshnag `CompletionResult.response` and OpenAI Batch envelopes are separately validated; errors and truncated answers remain failures.
+
+`Experiment.reuse_completed_run(source_directory)` allows exact, immutable, same-account successful responses and local semantic scores from the minimal run to feed the expansion. It validates completed output hashes, payload bytes, batch/account binding and response cache before dispatch; only missing rows are submitted. Resume the same expanded run rather than creating it again. See [current evidence, outcomes and limits](../task10bb/TASK10BB_REPORT.md) and [gate review](../task10bb/POLICY_GATE_REVIEW.json).
+
+## Legacy configuration and v1 policy contract
 
 Merge the names in [sheshnag.env.example](../../deployment/sheshnag.env.example) into the ignored root `.env`; retain the existing Groq settings. Supply:
 
 - `SHESHNAG_API_KEY`: the owner's **personal** API key, created in the institutional dashboard. A worker/org key is inappropriate. Never paste the key into chat, command arguments, screenshots or version control.
-- `SHESHNAG_BASE_URL=https://sheshnag.dau.ac.in/v1` (fixed institutional origin).
+- `SHESHNAG_BASE_URL=https://sheshnag-api.dau.ac.in/v1` (fixed institutional origin).
 - `SHESHNAG_CANDIDATE_MODELS` and `SHESHNAG_JUDGE_MODELS`: one or two comma-separated **actual catalogue IDs per role**, obtained below. No model availability is preconfigured or assumed.
 - `SHESHNAG_POLICY_FILE=.local-tmp/sheshnag/policy.json`; use the existing private `JBP_STATE_DIR` if different from `.local-tmp/backend`.
 

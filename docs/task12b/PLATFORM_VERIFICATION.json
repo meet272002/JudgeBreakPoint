@@ -1,0 +1,173 @@
+{
+  "authenticated_catalogue": "PASS",
+  "catalogue_count": 35,
+  "observed_at": "2026-12-01T13:41:54.508812+00:00",
+  "capacity_as_of_utc": "2026-12-01T13:34:42+00:00",
+  "capacity_response": {
+    "object": "pool.capacity",
+    "workers_online": 4,
+    "workers_idle": 4,
+    "workers_busy": 0,
+    "models_servable": [
+      {
+        "id": "gemma3-12b-it-q4km",
+        "display_name": "gemma3-12b-it-q4km",
+        "parameter_size": null,
+        "loaded": false,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "gemma4-26b-q4km",
+        "display_name": "gemma4:26b",
+        "parameter_size": "25.8B",
+        "loaded": false,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "llama31-8b-q4km",
+        "display_name": "llama31-8b-q4km",
+        "parameter_size": null,
+        "loaded": false,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "llama3-2-3b-q4km",
+        "display_name": "Llama 3.2 3B (Q4_K_M)",
+        "parameter_size": "3.2B",
+        "loaded": true,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "nomic-embed-text-f16",
+        "display_name": "nomic-embed-text",
+        "parameter_size": "137M",
+        "loaded": false,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "qwen25-14b-q4km",
+        "display_name": "qwen25-14b-q4km",
+        "parameter_size": null,
+        "loaded": false,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      },
+      {
+        "id": "qwen3-8b-q4km",
+        "display_name": "qwen3-8b-q4km",
+        "parameter_size": null,
+        "loaded": true,
+        "capabilities": {
+          "logprobs": true,
+          "completions": true,
+          "prompt_scoring": false
+        },
+        "runtimes": [
+          "llamacpp"
+        ]
+      }
+    ],
+    "as_of": 1796132082,
+    "vram_total_gb": null,
+    "vram_largest_gpu_gb": null,
+    "ram_total_gb": null,
+    "gpus_online": null
+  },
+  "evidence": [
+    {
+      "url": "https://sheshnag-api.dau.ac.in/v1/pool/capacity",
+      "observed_at": "2026-12-01T13:41:53.955808+00:00",
+      "sha256": "13cf704324d169d213f2394db5df82fa8aff05b52270b16c0541550fc30c47d2",
+      "http_status": 200
+    },
+    {
+      "url": "https://sheshnag-api.dau.ac.in/openapi.json",
+      "observed_at": "2026-12-01T13:41:53.955808+00:00",
+      "sha256": "4fc5ecb7fc69c6d62c32fb0a327f4cab156bebb12581c6f3258907b60d911a74",
+      "http_status": 200
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/",
+      "observed_at": "2026-12-01T13:41:53.990836+00:00",
+      "sha256": "9e62d33d089e7316939be23a65fa3fd25ee7b964bd0af0ec30a19a9649b04bb8",
+      "http_status": 200
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/",
+      "observed_at": "2026-12-01T13:41:54.127280+00:00",
+      "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+      "http_status": 200
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/api/",
+      "observed_at": "2026-12-01T13:41:54.244437+00:00",
+      "sha256": "7e8c317ef86006935ad30bb741e085bc36806b432d6eb42c9abdbe01596a8103",
+      "http_status": 200
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/model-catalogue/",
+      "observed_at": "2026-12-01T13:41:54.375534+00:00",
+      "sha256": "e0517cbc79bee46d741196345550930541414f07ae02475671a888804eb536ed",
+      "http_status": 200
+    }
+  ],
+  "selected_candidate_and_judge": "llama3-2-3b-q4km",
+  "selected_context": 131072,
+  "structured_output": "Original json_schema previously verified by actual smoke; no new compatibility inference submitted",
+  "distinct_judge": "qwen3-8b-q4km loaded but context_length null; no context assumed. Other on-disk models untested; Gemma load failure excluded from probes.",
+  "quota_remaining": "UNKNOWN",
+  "quota_billing_endpoints_advertised": [],
+  "ordinary_usage": "Published personal-key usage workflow and no-cloud-bill homepage refreshed. No published unrestricted bulk entitlement identified.",
+  "applicable_cost": "Published zero-cloud-bill basis; no metered billing receipt or scaled allowance",
+  "batch_limits": {
+    "application_chunk_rows": 6,
+    "application_chunk_bytes": 524288,
+    "public_reviewed_source_file_bytes": 104857600,
+    "institution_installed_file_limit": "UNVERIFIED",
+    "worker_max_batch_prompts": "NOT_EXPOSED_BY_PUBLIC_CAPACITY",
+    "institutional_request_rate_limit": "UNKNOWN",
+    "documented_upstream_attempts": 3,
+    "client_application_retries": 0
+  }
+}

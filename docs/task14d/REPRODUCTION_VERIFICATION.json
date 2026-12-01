@@ -1,0 +1,14 @@
+{
+  "all_deterministic_member_hashes_equal": true,
+  "clean_output_runs": 2,
+  "credentials_required": false,
+  "hosted_calls": 0,
+  "human_annotations_included": 96,
+  "input_hashes_unchanged": true,
+  "new_embeddings": 0,
+  "seconds": [
+    4.101582099974621,
+    4.032241299981251
+  ],
+  "status": "PASS"
+}

@@ -30,6 +30,12 @@ def policy_check(policy,planned,now=None):
         if not isinstance(policy.get(key),str) or not policy[key].strip() or policy[key].startswith(('COPY_','REPLACE_')):raise ContractError('Genuine institutional quota/cost/compatibility evidence required')
     verified=timestamp(policy.get('verified_at'));expires=timestamp(policy.get('expires_at'))
     if not verified<=now<expires or now-verified>timedelta(hours=24) or expires-verified>timedelta(hours=24):raise ContractError('Institution policy evidence is stale or has invalid validity window')
+    if c.get('schema')=='jbp-sheshnag-smoke-v2':
+        budget=c['resource_budget']
+        if c.get('application_retries')!=0 or budget['application_retries']!=0 or policy.get('worker_retry_allowance')!=3:raise ContractError('Bounded smoke permits zero application retries and reserves three upstream attempts')
+        if policy.get('quota_mode')!='UNKNOWN_SERVER_ENFORCED' or policy.get('reserved_tokens')!=budget['reserved_tokens'] or policy.get('reserved_requests')!=budget['reserved_requests']:raise ContractError('Prompt-derived reservation and honest server-enforced unknown quota evidence required')
+        if not isinstance(policy.get('published_policy_sources'),list) or not policy['published_policy_sources']:raise ContractError('Published institutional policy evidence required')
+        return True
     retry=policy.get('worker_retry_allowance')
     if type(retry) is not int or not 3<=retry<=10:raise ContractError('Confirm allowance for upstream worker requeues; at least three prompt attempts per nominal request')
     catalogue={m['id']:m for m in planned['catalogue']['data']};n=3*len(c['candidate_models'])
@@ -40,11 +46,11 @@ def policy_check(policy,planned,now=None):
 def current_plan(config):
     saved=strict_loads((STATE/'catalogue.json').read_text())
     if not saved.get('authenticated_catalogue_get') or datetime.now(timezone.utc)-timestamp(saved['observed_at'])>timedelta(hours=24):raise ContractError('Fresh authenticated campus catalogue preflight required')
-    return plan(selected_cases(),config['candidates'],config['judges'],saved['catalogue'])
+    return plan(selected_cases()[:config.get('case_count',3)],config['candidates'],config['judges'],saved['catalogue'],bounded=config.get('bounded_smoke',False))
 
 def prepare(config):
     planned=current_plan(config);atomic_jsonl(STATE/'plan.json',[planned])
-    print(json.dumps(dict(status='PREPARED_NO_SUBMISSION',config_sha256=planned['config_sha256'],catalogue_sha256=planned['configuration']['provider_context']['catalogue_sha256'],counts=planned['counts'],policy_file=str(config['policy']),account_quota_and_cost_verification='MANUAL_INSTITUTIONAL_EVIDENCE_REQUIRED',next_step='Complete private policy.json from institution evidence, then campus/execute with explicit confirmation.'),indent=2))
+    print(json.dumps(dict(status='PREPARED_NO_SUBMISSION',config_sha256=planned['config_sha256'],catalogue_sha256=planned['configuration']['provider_context']['catalogue_sha256'],counts=planned['counts'],policy_file=str(config['policy']),account_quota_and_cost_verification='PUBLISHED_INSTITUTIONAL_EVIDENCE_OR_VERIFIER_REQUIRED' if config.get('bounded_smoke') else 'MANUAL_INSTITUTIONAL_EVIDENCE_REQUIRED',next_step='Complete private policy.json from institution evidence, then campus/execute with explicit confirmation.'),indent=2))
     return planned
 
 def preflight(client):
@@ -58,7 +64,7 @@ def authorize_and_run(client,config,*,poll_timeout=300):
     from backend.execution import SingleWriter
     planned=prepare(config);policy=strict_loads(config['policy'].read_text());policy_check(policy,planned)
     directory=STATE/'runs'/planned['config_sha256'];receipt=directory/'owner_authorization.json'
-    run=Experiment(client,directory,planned,selected_cases())
+    run=Experiment(client,directory,planned,selected_cases()[:config.get('case_count',3)])
     def authorized():
         policy_check(strict_loads(config['policy'].read_text()),planned)
         if not receipt.exists():return False
@@ -87,10 +93,13 @@ def main(argv=None):
     parser.add_argument('--campus',action='store_true',help='Owner confirms actual DAU campus access; never use VPN/bypass')
     parser.add_argument('--batch-checkpoint',type=Path,help='Private known checkpoint for explicit read-only reconciliation')
     parser.add_argument('--poll-seconds',type=int,default=300)
+    parser.add_argument('--bounded-smoke',action='store_true',help='Owner-authorized prompt-derived v2 smoke budget; zero application retries')
+    parser.add_argument('--case-count',type=int,choices=[1,3],default=3)
     args=parser.parse_args(argv)
+    if args.case_count==1 and not args.bounded_smoke:raise ContractError('One-case smoke requires explicit bounded-smoke scope')
     if args.command=='help':
         print('Offline integration ready. On DAU campus only: Start-Sheshnag-Experiment.cmd preflight --campus, configure catalogue model IDs/private policy, then Start-Sheshnag-Experiment.cmd campus --campus. See docs/task10b/CAMPUS_EXECUTION_GUIDE.md. No remote call made.');return 0
-    config=settings();STATE.mkdir(parents=True,exist_ok=True)
+    config=settings();config.update(case_count=args.case_count,bounded_smoke=args.bounded_smoke);STATE.mkdir(parents=True,exist_ok=True)
     if args.command=='prepare':prepare(config);return 0
     if not args.campus:raise ContractError('Campus access is intentionally deferred; --campus is required on the actual DAU network. No network call made.')
     client=Client(Configuration(config['api_key'],config['base_url']),allow_network=True)

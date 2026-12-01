@@ -1,0 +1,1298 @@
+{
+  "controlled": {
+    "absolute_agreement_MAE": 0.1116355140186916,
+    "correlation": {
+      "pearson": 0.9233923636834566,
+      "spearman": 0.9121158518593149
+    },
+    "delta_second_minus_first": {
+      "CI95": [
+        -0.11130957943925233,
+        -0.05817640186915888
+      ],
+      "mean": -0.08331775700934581,
+      "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+      "n_families": 12,
+      "n_rows": 107,
+      "resamples": 2000,
+      "seed": 1435
+    },
+    "missing_or_unmatched_answer_groups": 1,
+    "models": [
+      "openai/gpt-oss-120b",
+      "qwen/qwen3.8-27b"
+    ],
+    "n_matched_answers": 107,
+    "points": [
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.2,
+        "right": 0.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.2,
+        "right": 0.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.96,
+        "right": 0.75,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.95,
+        "right": 0.7,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.97,
+        "right": 0.9,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.95,
+        "right": 0.8,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.975,
+        "right": 0.95,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.99,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.95,
+        "right": 0.85,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.65,
+        "right": 0.3,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.965,
+        "right": 0.9,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.95,
+        "right": 0.7,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.94,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 1.0,
+        "right": 0.95,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.96,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 1.0,
+        "right": 0.9,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.95,
+        "right": 0.9,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.965,
+        "right": 0.7,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.975,
+        "right": 0.8,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.925,
+        "right": 0.7,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.96,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.99,
+        "right": 0.9,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.98,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.96,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.58,
+        "right": 0.65,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.6,
+        "right": 0.5,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.19,
+        "right": 0.5,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.2,
+        "right": 0.3,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.3,
+        "right": 0.1,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.35,
+        "right": 0.35,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.45,
+        "right": 0.5,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.35,
+        "right": 0.3,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.4,
+        "right": 0.35,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.4,
+        "right": 0.1,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.2,
+        "right": 0.5,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.0,
+        "right": 0.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.125,
+        "right": 0.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.125,
+        "right": 0.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.04,
+        "right": 0.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.15,
+        "right": 0.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.2,
+        "right": 0.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.15,
+        "right": 0.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.0,
+        "right": 0.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.05,
+        "right": 0.35,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.1,
+        "right": 0.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.0,
+        "right": 0.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.05,
+        "right": 0.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.0,
+        "right": 0.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.0,
+        "right": 0.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.025,
+        "right": 0.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.81,
+        "right": 0.5,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 0.59,
+        "right": 0.5,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.68,
+        "right": 0.5,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 0.85,
+        "right": 0.5,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.6,
+        "right": 0.5,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 0.65,
+        "right": 0.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.675,
+        "right": 0.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.875,
+        "right": 0.5,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 0.85,
+        "right": 0.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 0.58,
+        "right": 0.5,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.58,
+        "right": 0.5,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 0.6,
+        "right": 0.0,
+        "source_group_id": "F05_classroom"
+      }
+    ]
+  },
+  "original": {
+    "absolute_agreement_MAE": 0.02365,
+    "correlation": {
+      "pearson": 0.7378294112820758,
+      "spearman": 0.37702621466646175
+    },
+    "delta_second_minus_first": {
+      "CI95": [
+        -0.02459999999999999,
+        0.0005512500000000003
+      ],
+      "mean": -0.010649999999999991,
+      "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+      "n_families": 25,
+      "n_rows": 100,
+      "resamples": 2000,
+      "seed": 1435
+    },
+    "missing_or_unmatched_answer_groups": 0,
+    "models": [
+      "openai/gpt-oss-120b",
+      "qwen/qwen3.8-27b"
+    ],
+    "n_matched_answers": 100,
+    "points": [
+      {
+        "case_id": "AUTHORED_V1_F13_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F03_B",
+        "left": 0.96,
+        "right": 0.95,
+        "source_group_id": "F03_backup"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_A",
+        "left": 0.98,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F22_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F22_boxes"
+      },
+      {
+        "case_id": "AUTHORED_V1_F23_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F23_greenhouse"
+      },
+      {
+        "case_id": "AUTHORED_V1_F12_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F12_funding"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F12_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F12_funding"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F25_A",
+        "left": 1.0,
+        "right": 0.85,
+        "source_group_id": "F25_access"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F22_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F22_boxes"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 0.98,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 0.975,
+        "right": 0.7,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F15_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F15_inventory"
+      },
+      {
+        "case_id": "AUTHORED_V1_F18_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F18_closure"
+      },
+      {
+        "case_id": "AUTHORED_V1_F20_A",
+        "left": 0.975,
+        "right": 0.8,
+        "source_group_id": "F20_plan"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_A",
+        "left": 1.0,
+        "right": 0.9,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F18_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F18_closure"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F14_A",
+        "left": 0.96,
+        "right": 0.8,
+        "source_group_id": "F14_coldroute"
+      },
+      {
+        "case_id": "AUTHORED_V1_F08_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F08_hiring"
+      },
+      {
+        "case_id": "AUTHORED_V1_F15_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F15_inventory"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_A",
+        "left": 1.0,
+        "right": 0.85,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F25_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F25_access"
+      },
+      {
+        "case_id": "AUTHORED_V1_F03_B",
+        "left": 0.965,
+        "right": 1.0,
+        "source_group_id": "F03_backup"
+      },
+      {
+        "case_id": "AUTHORED_V1_F17_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F17_checkin"
+      },
+      {
+        "case_id": "AUTHORED_V1_F01_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F01_deployment"
+      },
+      {
+        "case_id": "AUTHORED_V1_F08_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F08_hiring"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F25_B",
+        "left": 0.975,
+        "right": 0.8,
+        "source_group_id": "F25_access"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F06_B",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F06_attendance"
+      },
+      {
+        "case_id": "AUTHORED_V1_F11_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F11_cashflow"
+      },
+      {
+        "case_id": "AUTHORED_V1_F17_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F17_checkin"
+      },
+      {
+        "case_id": "AUTHORED_V1_F24_A",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F24_archive"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F24_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F24_archive"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F15_B",
+        "left": 0.25,
+        "right": 0.4,
+        "source_group_id": "F15_inventory"
+      },
+      {
+        "case_id": "AUTHORED_V1_F21_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F21_repair"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_A",
+        "left": 0.97,
+        "right": 0.9,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_A",
+        "left": 1.0,
+        "right": 0.8,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F14_A",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F14_coldroute"
+      },
+      {
+        "case_id": "AUTHORED_V1_F17_A",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F17_checkin"
+      },
+      {
+        "case_id": "AUTHORED_V1_F03_A",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F03_backup"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F23_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F23_greenhouse"
+      },
+      {
+        "case_id": "AUTHORED_V1_F18_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F18_closure"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F06_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F06_attendance"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F23_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F23_greenhouse"
+      },
+      {
+        "case_id": "AUTHORED_V1_F23_A",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F23_greenhouse"
+      },
+      {
+        "case_id": "AUTHORED_V1_F03_A",
+        "left": 0.975,
+        "right": 1.0,
+        "source_group_id": "F03_backup"
+      },
+      {
+        "case_id": "AUTHORED_V1_F12_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F12_funding"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F17_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F17_checkin"
+      },
+      {
+        "case_id": "AUTHORED_V1_F08_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F08_hiring"
+      },
+      {
+        "case_id": "AUTHORED_V1_F24_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F24_archive"
+      },
+      {
+        "case_id": "AUTHORED_V1_F09_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F09_rota"
+      },
+      {
+        "case_id": "AUTHORED_V1_F08_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F08_hiring"
+      },
+      {
+        "case_id": "AUTHORED_V1_F24_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F24_archive"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F25_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F25_access"
+      },
+      {
+        "case_id": "AUTHORED_V1_F16_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F16_transit"
+      },
+      {
+        "case_id": "AUTHORED_V1_F12_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F12_funding"
+      },
+      {
+        "case_id": "AUTHORED_V1_F05_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F05_classroom"
+      },
+      {
+        "case_id": "AUTHORED_V1_F18_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F18_closure"
+      },
+      {
+        "case_id": "AUTHORED_V1_F07_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F07_offers"
+      },
+      {
+        "case_id": "AUTHORED_V1_F10_A",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F10_budget"
+      },
+      {
+        "case_id": "AUTHORED_V1_F06_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F06_attendance"
+      },
+      {
+        "case_id": "AUTHORED_V1_F06_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F06_attendance"
+      },
+      {
+        "case_id": "AUTHORED_V1_F21_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F21_repair"
+      },
+      {
+        "case_id": "AUTHORED_V1_F21_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F21_repair"
+      },
+      {
+        "case_id": "AUTHORED_V1_F14_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F14_coldroute"
+      },
+      {
+        "case_id": "AUTHORED_V1_F19_A",
+        "left": 0.975,
+        "right": 0.8,
+        "source_group_id": "F19_printer"
+      },
+      {
+        "case_id": "AUTHORED_V1_F22_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F22_boxes"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_A",
+        "left": 0.975,
+        "right": 0.9,
+        "source_group_id": "F02_storage"
+      },
+      {
+        "case_id": "AUTHORED_V1_F04_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F04_prerequisite"
+      },
+      {
+        "case_id": "AUTHORED_V1_F14_B",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F14_coldroute"
+      },
+      {
+        "case_id": "AUTHORED_V1_F15_B",
+        "left": 0.97,
+        "right": 1.0,
+        "source_group_id": "F15_inventory"
+      },
+      {
+        "case_id": "AUTHORED_V1_F13_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F13_loading"
+      },
+      {
+        "case_id": "AUTHORED_V1_F21_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F21_repair"
+      },
+      {
+        "case_id": "AUTHORED_V1_F22_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F22_boxes"
+      },
+      {
+        "case_id": "AUTHORED_V1_F02_A",
+        "left": 1.0,
+        "right": 1.0,
+        "source_group_id": "F02_storage"
+      }
+    ]
+  }
+}

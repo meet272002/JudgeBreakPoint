@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "hosted_LLM_calls": 0,
+  "semantic_encodings": 0,
+  "benchmark_reruns": 0,
+  "credential_free_release_copy": true,
+  "checks": [
+    {
+      "name": "Snapshot task05 has 200 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04b has 198 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task04a has 10 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task12 has 205 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot task13 has 217 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_e0c1518f713965fe has 1 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_08e8275bdf41eacb has 3 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_64244cf7a526d1fd has 15 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_4df736c2a1584b07 has 32 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Snapshot sheshnag_ca1240b4c660c109 has 50 actual evaluations",
+      "passed": true
+    },
+    {
+      "name": "Final view displays 50 cases and actual records",
+      "passed": true
+    },
+    {
+      "name": "Sheshnag reliability retains unvalidated-breakpoint and no-human-label statements",
+      "passed": true
+    },
+    {
+      "name": "Controlled scientific status explicitly marks E unavailable and breakpoint NOT_ESTABLISHED",
+      "passed": true
+    },
+    {
+      "name": "Frozen 50-case dataset accessible",
+      "passed": true
+    },
+    {
+      "name": "Actual response explorer accessible",
+      "passed": true
+    },
+    {
+      "name": "Stored hardware benchmark evidence accessible",
+      "passed": true
+    },
+    {
+      "name": "System data and LIVE-disabled state accessible",
+      "passed": true
+    },
+    {
+      "name": "Stored reports and research figures accessible",
+      "passed": true
+    },
+    {
+      "name": "Read-only snapshot history accessible without credentials",
+      "passed": true
+    },
+    {
+      "name": "Constructed answers clearly separate from hosted candidates",
+      "passed": true
+    },
+    {
+      "name": "390px final overview has no document overflow",
+      "passed": true
+    },
+    {
+      "name": "Hosted execution and automatic model initialization disabled",
+      "passed": true
+    },
+    {
+      "name": "Provider status reads only local evidence",
+      "passed": true
+    },
+    {
+      "name": "Eight pages verified",
+      "passed": true
+    },
+    {
+      "name": "No console errors or browser exceptions",
+      "passed": true
+    },
+    {
+      "name": "No external page requests",
+      "passed": true
+    }
+  ],
+  "pages": [
+    "overview",
+    "reliability",
+    "overview",
+    "reliability",
+    "dataset",
+    "responses",
+    "performance",
+    "system",
+    "artifacts",
+    "experiments",
+    "overview"
+  ],
+  "console_errors": [],
+  "exceptions": [],
+  "blocked_external_requests": [],
+  "screenshots": [
+    "FINAL_SHESHNAG_50_OVERVIEW.png",
+    "FINAL_SHESHNAG_RELIABILITY.png",
+    "FINAL_SCIENTIFIC_LIMITATIONS.png",
+    "FINAL_CONTROLLED_217_OVERVIEW.png",
+    "FINAL_SHESHNAG_50_MOBILE.png"
+  ]
+}

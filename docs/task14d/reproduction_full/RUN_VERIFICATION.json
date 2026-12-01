@@ -1,0 +1,10 @@
+{
+  "credentials_required": false,
+  "embedding_recomputations": 0,
+  "hosted_calls": 0,
+  "input_artifacts": 31,
+  "mode": "full",
+  "output_files": 38,
+  "seconds": 13.519584499998018,
+  "status": "PASS"
+}

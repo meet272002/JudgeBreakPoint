@@ -1,0 +1,7441 @@
+{
+  "protocol": "Separate latency probe: FP32 GPU encode only, same100 pairs, one full warmup then5 measured repeats per size; no cosine operation; per-call CUDA synchronization; model startup excluded",
+  "model": "sentence-transformers/all-mpnet-base-v2",
+  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+  "cpu_threads": 4,
+  "seed": 1435,
+  "samples": [
+    {
+      "batch": 1,
+      "repetition": 0,
+      "wall_seconds": 3.003982000052929,
+      "pairs_per_second": 33.28914753758113,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.0130306999781169,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013776500010862947,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021132500027306378,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02014120004605502,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017656999989412725,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019671000016387552,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017840299988165498,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014582800038624555,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02556349994847551,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01822800002992153,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017084799997974187,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017012799973599613,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01787709997734055,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.023012800025753677,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019455800007563084,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014372300007380545,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013023599982261658,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012755699979607016,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011570999980904162,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01240239996695891,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01315519999479875,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012420000042766333,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011972999956924468,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011759300017729402,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013613099989015609,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011510100041050464,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011727300006896257,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012579599977470934,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012839799979701638,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012463799968827516,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011812399956397712,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013067200023215264,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01194910000776872,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01185439998516813,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013027500011958182,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012327299977187067,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01228239998454228,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012679899984505028,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012553199951071292,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01562050002394244,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013379399955738336,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014295800006948411,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015168900019489229,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012820700008887798,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012011999962851405,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012453400006052107,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012895099993329495,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012143999978434294,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012250399973709136,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012234299967531115,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01196690002689138,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013771199970506132,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013887399982195348,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013237699982710183,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012762199970893562,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011779399996157736,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012363000016193837,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013204299961216748,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012078400002792478,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01203649997478351,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012567800004035234,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018520499987062067,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020144300011452287,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015328099951148033,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013816300022881478,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018350199970882386,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.023895999998785555,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02290860004723072,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01494349999120459,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012961199972778559,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013053299975581467,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02030699996976182,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016469900030642748,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017707799968775362,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015055700030643493,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.033235899987630546,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.029924499976914376,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02517839998472482,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017225500021595508,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015457200002856553,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015493599988985807,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014510700013488531,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014812500041443855,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012845800025388598,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015438200032804161,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013613999995868653,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014691999997012317,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013275599980261177,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01326769997831434,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01611399999819696,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015751899976748973,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.03239820001181215,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022331400017719716,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01959440001519397,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013175800035241991,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01286200003232807,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014212200010661036,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013674299989361316,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015385399980004877,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017064200015738606,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02169779996620491,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015774099971167743,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015740200004074723,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014408299990464002,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017327799985650927,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017451099993195385,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018338299996685237,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017105699982494116,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016783200029749423,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01602049998473376,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017262599954847246,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.025755800015758723,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014803399972151965,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019091499969363213,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017901199986226857,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014890399994328618,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014020200003869832,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017118900024797767,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014179399993736297,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013402400014456362,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01235949998954311,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012745200016070157,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01348550000693649,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013059700024314225,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01393459999235347,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011959300027228892,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013342500024009496,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014756400021724403,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013254899997264147,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014099999971222132,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015079000033438206,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015273600001819432,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014091400022152811,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017009200004395097,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019541500019840896,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015598899975884706,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01981630001682788,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022053299995604903,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013346899999305606,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01557449996471405,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01278459996683523,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011474700004328042,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012284500000532717,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015270300034899265,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011995599954389036,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011215200007427484,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011218499974347651,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015261600026860833,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013086299994029105,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013134900014847517,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02183879999211058,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014354099985212088,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012556999980006367,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011662799981422722,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011846299981698394,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014176700031384826,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01257000002078712,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011735100008081645,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011438700021244586,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010913800040725619,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01161280000815168,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011526099988259375,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011577599972952157,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01236100000096485,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012086100003216416,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01126180001301691,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010820700030308217,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015780000016093254,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012231100001372397,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011730500031262636,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013452400045935065,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020067900011781603,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014714299992192537,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013681699987500906,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017162399948574603,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014711399970110506,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016079499968327582,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012705800007097423,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013176399981603026,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022213199990801513,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013092300039716065,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011490500008221716,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010915999999269843,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015013600001111627,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011926700011827052,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011454499966930598,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013003500003833324,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011267099995166063,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011574100004509091,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012315500003751367,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011991500039584935,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011425799981225282,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012007199984509498,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020630499988328665,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0158602999872528,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01402650005184114,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019556000013835728,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01613000000361353,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020738299994263798,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011452400009147823,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1454960640
+    },
+    {
+      "batch": 1,
+      "repetition": 1,
+      "wall_seconds": 2.740472299978137,
+      "pairs_per_second": 36.49006049095909,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.012579399975948036,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012226599967107177,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012239700008649379,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011872800008859485,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012066399969626218,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013047799991909415,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01184400002239272,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011939499992877245,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012247900012880564,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012679500039666891,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012145100045017898,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012019000016152859,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013161800045054406,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011911200010217726,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012419199978467077,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012009300000499934,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012110100011341274,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012090200034435838,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011637000017799437,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011890200024936348,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012116300000343472,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011871800001244992,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01261890004388988,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012325300020165741,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015049299981910735,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018025999946985394,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01389449997805059,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015487800003029406,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016064800031017512,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022224400017876178,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015677099989261478,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016742799954954535,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01212829997530207,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011956400005146861,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012611699989065528,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016490700014401227,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015920299978461117,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018961899972055107,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01143509999383241,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011253400007262826,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011289999994914979,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012023699993733317,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012492500012740493,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018481100036296993,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0176843999652192,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015547499991953373,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018645100004505366,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01908140000887215,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018015400040894747,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016997600032482296,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021171599975787103,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012769300024956465,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012057499960064888,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011627500003669411,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011431300023104995,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012397100043017417,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014312900020740926,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.025547900004312396,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018842699995730072,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016795900010038167,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014297300018370152,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015630400041118264,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017843400011770427,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012746100022923201,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011924899998120964,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012003100011497736,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012154000054579228,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011951600026804954,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011797100014518946,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014778599957935512,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01254620001418516,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012781400000676513,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012302399962209165,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012389899988193065,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011825299996417016,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011844700027722865,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01184690004447475,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011807099974248558,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011354300018865615,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013772000034805387,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012575500004459172,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011967399972490966,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011933100002352148,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011742700007744133,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012213999987579882,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011814799974672496,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012008099991362542,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011935400019865483,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01203649997478351,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011401499970816076,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014323299983516335,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015940299956128,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014635200030170381,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013741099974140525,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016889199963770807,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013976500020362437,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012107099988497794,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011840499995741993,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011804900015704334,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01200240000616759,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012088799965567887,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011431599967181683,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011683699965942651,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011776299972552806,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014189100009389222,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013961399963591248,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012731700029689819,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011778300045989454,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011622100020758808,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011656399990897626,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01252539997221902,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014119200001005083,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018665799987502396,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021539999986998737,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020407999982126057,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01908469997579232,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01684270001715049,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01410800003213808,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013588499976322055,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017599000013433397,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015202100039459765,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01988620002521202,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02759660000447184,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015174300002399832,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012596799992024899,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01129869994474575,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011985699995420873,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011517699982505292,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01118030003271997,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012474699993617833,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011498900013975799,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01160679996246472,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01335070002824068,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012964499997906387,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011671899992506951,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011442599992733449,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011535099998582155,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011220500047784299,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011537000013049692,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013837399950716645,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012282199983019382,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011749299999792129,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011745200026780367,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013729900005273521,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011819100007414818,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010779800009913743,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011413400003220886,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014868500002194196,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013471100013703108,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013490199984516948,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011418500042054802,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012797800009138882,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01655970001593232,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.030116099980659783,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021125500032212585,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016051299986429513,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013808100018650293,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01150920003419742,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011567800014745444,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011095400026533753,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011966100020799786,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012464999977964908,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012400200008414686,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012907400028780103,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012180500023532659,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011562199972104281,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010995899967383593,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01593190000858158,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01288570003816858,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01168689999030903,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011222500004805624,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013013300020247698,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011880400008521974,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012066500028595328,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01174470002297312,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013337199983652681,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012293200008571148,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01257890003034845,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013971699983812869,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01956889999564737,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01306920003844425,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01178770000115037,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011591799964662641,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014907100005075336,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012256699963472784,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012382599990814924,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011721600021701306,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011383000004570931,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01168980001239106,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01188250002451241,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01191960001597181,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012397099984809756,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015290000010281801,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019869999960064888,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020515299984253943,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01855239999713376,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014079300046432763,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011823499982710928,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0117770999786444,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011217000021133572,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1455042560
+    },
+    {
+      "batch": 1,
+      "repetition": 2,
+      "wall_seconds": 2.7009470999473706,
+      "pairs_per_second": 37.02404982383718,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.012213200039695948,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011622800026088953,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011868900037370622,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011459500005003065,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011455099971499294,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012154600000940263,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012025500007439405,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011967300029937178,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011719300004187971,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011620000004768372,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01155360002303496,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01140989997657016,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011330999957863241,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011391600011847913,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011127300036605448,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011124300013761967,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011582399951294065,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012427199981175363,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011372999986633658,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011232699966058135,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012087300012353808,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011722999974153936,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011643600009847432,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011421300005167723,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012689499999396503,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012503100035246462,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011437500012107193,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01297589996829629,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013758699991740286,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011607999971602112,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011231399956159294,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013499299995601177,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01258459995733574,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011675700021442026,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012185500003397465,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011730599973816425,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011708199977874756,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011575500015169382,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011690900020767003,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011533500044606626,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010956100013572723,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012262800009921193,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012738500023260713,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012970999989192933,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014744699990842491,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017495599982794374,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012746700027491897,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013556100020650774,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01304839999647811,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012412299984134734,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012504199985414743,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.032904400024563074,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01826789998449385,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016880700015462935,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011865500011481345,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011742800008505583,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01166459999512881,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011424200027249753,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01602060004370287,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012917099986225367,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011044899991247803,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010849399957805872,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011013599985744804,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011219799984246492,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01231510000070557,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0120378999854438,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01215810002759099,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012801799981389195,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012747399974614382,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012635499995667487,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012374499987345189,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01339370000641793,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013345199986360967,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01392709999345243,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013626499974634498,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014407299982849509,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013955900038126856,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01389279996510595,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013603299972601235,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012298400048166513,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012025299947708845,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01194759999634698,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012184899998828769,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01205590000608936,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012019400019198656,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012623700022231787,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012183200044091791,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012507600011304021,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01713160000508651,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012981700012460351,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012262700009159744,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012611800048034638,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012339200009591877,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012352799996733665,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012859600014053285,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012585699965711683,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01222159998724237,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012399300001561642,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012667100003454834,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012780599994584918,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019567999988794327,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02891950000775978,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.024445899995043874,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018758899997919798,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013615600008051842,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019015099969692528,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013819400046486408,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012475700001232326,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013049500004854053,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013125400000717491,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012957500002812594,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01295949995983392,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01193440001225099,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015103799989446998,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013570500013884157,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014197400014381856,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019298199971672148,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014453399984631687,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012843100004829466,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011702799994964153,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01292700000340119,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01127640000777319,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013237199978902936,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01237880002008751,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011874100018758327,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012930900033097714,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013244000030681491,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021729700034484267,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014602200011722744,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01459380000596866,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014766599982976913,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.03120550001040101,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.03087969997432083,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015454999986104667,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01804910000646487,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012191099987830967,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012550999992527068,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01247659994987771,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013761299953330308,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014149800001177937,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012906900024972856,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011588800000026822,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012168999994173646,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01413750002393499,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01429309998638928,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01151799998478964,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013915499963331968,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014810999971814454,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013037199969403446,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014124300039839,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01746519998414442,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012991399969905615,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012594500032719225,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011982699972577393,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011816099984571338,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014204500010237098,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012126600020565093,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011413300002459437,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011883800034411252,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011257600039243698,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012380499974824488,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012507900013588369,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011814999976195395,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01310629997169599,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01630800002021715,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011612300004344434,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011480599991045892,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016010699968319386,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012303599971346557,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01184849999845028,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011498400010168552,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012794499984011054,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01255510002374649,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01234909996856004,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011687199992593378,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013164699950721115,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0126334999804385,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012691600015386939,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014251099957618862,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01934529998106882,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015302999992854893,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0186223000055179,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013766599993687123,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014313300023786724,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012464000028558075,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01210469997022301,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013043800019659102,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016405300004407763,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01847539999289438,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015155699977185577,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013338399992790073,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01223360002040863,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012839200033340603,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011767199961468577,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011796700011473149,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01205730001674965,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012711199990008026,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01244560000486672,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01427840004907921,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012944200017955154,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1455161344
+    },
+    {
+      "batch": 1,
+      "repetition": 3,
+      "wall_seconds": 2.553920600039419,
+      "pairs_per_second": 39.155485099441435,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.014502700010780245,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01325580000411719,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012184099992737174,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012456800031941384,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013663700025063008,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013150000013411045,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01460719999158755,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012364900030661374,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012508000014349818,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012393099954351783,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012743800005409867,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014538000046741217,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014812699984759092,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013161699986085296,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012755699979607016,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012477399955969304,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012423700012732297,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01343079999787733,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012724499974865466,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012634399987291545,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013104199955705553,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014892500010319054,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015241899993270636,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01256110001122579,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012489500048104674,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012569200014695525,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01218040002277121,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012012200022581965,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011939599993638694,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012135700031649321,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012140600010752678,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011917900003027171,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011893399991095066,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011896899959538132,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012090499978512526,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012448199966456741,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0128944999887608,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012114899989683181,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012312400038354099,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014168100024107844,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012118800019379705,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012330300000030547,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012521600001491606,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012351499986834824,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01195070001995191,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012294899963308126,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011876899981871247,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011781100009102374,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011389899998903275,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011689500010106713,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01134760002605617,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014029200014192611,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012519899988546968,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011892300040926784,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011620900011621416,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01389890001155436,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012149899965152144,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012367099989205599,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012282899988349527,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012279200018383563,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011830399977043271,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01188549998914823,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012599400011822581,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012285799952223897,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013441000017337501,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013942699995823205,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014953200006857514,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013119000010192394,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01277150004170835,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011915299983229488,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013689699990209192,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012854499975219369,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012692099960986525,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015984600002411753,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020819300028961152,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013968200015369803,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012158899975474924,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012357700034044683,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011370400025043637,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011551100003998727,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012392700009513646,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011960900039412081,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012292200000956655,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012039699999149889,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013038800039794296,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013732200022786856,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014135400007944554,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013189999968744814,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012643600057344884,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013080700009595603,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019728099985513836,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0164058999507688,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016333499981556088,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02160019997972995,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01937069999985397,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014127600006759167,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013294000003952533,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016238800017163157,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013080500008072704,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013744600000791252,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013333700015209615,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012802799989003688,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017550699994899333,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012648999982047826,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012154099997133017,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013720899994950742,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012107600050512701,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012386400019749999,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012836900015827268,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01707709999755025,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01321890001418069,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01168689999030903,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01112669997382909,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014420000021345913,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012302500021178275,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011590200010687113,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011411199986469,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012858400004915893,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012409500021021813,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012214300048071891,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011453600018285215,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010726200009230524,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011396099987905473,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010819499962963164,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011468000011518598,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012511800043284893,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011320299992803484,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01514360000146553,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012008099991362542,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01239659998100251,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011588599998503923,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010742200014647096,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012012099963612854,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01200839999364689,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011502499983180314,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011672599997837096,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011502400040626526,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011039000004529953,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012281099974643439,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01370329997735098,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010951099975500256,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010501299984753132,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01016230002278462,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01411820005159825,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011666500009596348,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010484999977052212,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011431200022343546,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015033800038509071,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012850200000684708,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012153099989518523,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011317399970721453,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012875600019469857,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011909900000318885,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01096250000409782,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012356800027191639,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014754400006495416,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011594299983698875,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01083329995162785,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011163000017404556,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010827400023117661,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011684900033287704,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013069599983282387,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013136600027792156,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012620099994819611,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014606199983973056,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012959100014995784,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011875499971210957,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015997399983461946,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014566399971954525,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013068499974906445,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012152499984949827,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012572299980092794,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011781299952417612,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011751300015021116,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012669000017922372,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013304999971296638,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01192389999050647,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012135100027080625,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014118399994913489,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02134119998663664,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013132499996572733,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011803000001236796,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01107940002111718,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014891400001943111,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01169869996374473,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011252399999648333,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010545799974352121,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010763700003735721,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011086200014688075,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011353000008966774,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011173200036864728,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011069600004702806,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011276300007011741,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011462800030130893,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011408000020310283,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011013399984221905,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011367900006007403,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011092300002928823,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011918799951672554,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01053279999177903,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1455239168
+    },
+    {
+      "batch": 1,
+      "repetition": 4,
+      "wall_seconds": 2.6395002999925055,
+      "pairs_per_second": 37.88595894468507,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.012428899994120002,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011765100003685802,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012167899985797703,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011784399976022542,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011389499995857477,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012753899965900928,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012209299951791763,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011598200013395399,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011960800038650632,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014059400011319667,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012599300011061132,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011741399997845292,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011813700024504215,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011800200038123876,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011530400021001697,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011609199980739504,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01236550003523007,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011891000031027943,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012000800052192062,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011756299994885921,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01198619999922812,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011311099980957806,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011618899996392429,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011802799999713898,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011757800006307662,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01128840004093945,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011787900002673268,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0117830999661237,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01209879998350516,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011520100000780076,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013405200035776943,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014409199997317046,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013499699998646975,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019073800009209663,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013657699979376048,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013728899997659028,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015284900029655546,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014145399967674166,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012924899987410754,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013282500032801181,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011926600011065602,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011884699983056635,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011543599946890026,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01200089999474585,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012064100010320544,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012301600014325231,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012227799976244569,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014333400002215058,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01637340005254373,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01204539998434484,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011299000005237758,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012347399955615401,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011711300001479685,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011769999982789159,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0138442000024952,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012274000036995858,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011815600038971752,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011888900015037507,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011827000009361655,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011676100024487823,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012892600032500923,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012676500016823411,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012367399991489947,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012199899996630847,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01198609999846667,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012177700002212077,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011982900032307953,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011848699999973178,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011644900019746274,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01152830000501126,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012131800001952797,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01182330003939569,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011605100007727742,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011743899958673865,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012013199971988797,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011671199987176806,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011776199971791357,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011675799963995814,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013349700020626187,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01212110003689304,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012233400018885732,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011970399995334446,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012676100013777614,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011838300037197769,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011709600046742707,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011834600009024143,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012372099969070405,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01207960001192987,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011492500023450702,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013455300009809434,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013298599980771542,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012707399961072952,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011535500001627952,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011502499983180314,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012050600023940206,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011653700028546154,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012075300037395209,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012047399999573827,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012069699994754046,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01234769995789975,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01213429996278137,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011209000018425286,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01115510001545772,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011568200017791241,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012296300032176077,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01384989998769015,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01129719999153167,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011682899959851056,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011519599996972829,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011235399986617267,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011756899999454618,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01285290002124384,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010960300045553595,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01572419999865815,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01880750001873821,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011920000019017607,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01564130000770092,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013507299998309463,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011744900024496019,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01260840002214536,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011513400007970631,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010439999983645976,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01133129996014759,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011665300000458956,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011541600048076361,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011211200035177171,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01140680001117289,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01144099998055026,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010813299973960966,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012127699970733374,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016876200039405376,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015653599984943867,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01351359998807311,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013222799985669553,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011391399952117354,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011649199994280934,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012083599984180182,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.010345399961806834,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012280599970836192,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014282900025136769,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013939499971456826,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011889299959875643,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0127758999587968,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014134800003375858,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013828900002408773,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012607700016815215,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016476600023452193,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01603420003084466,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.03617090004263446,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.027523000026121736,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.032342799997422844,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012656899983994663,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012370600015856326,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01146170002175495,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014794399961829185,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01429309998638928,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012255600013304502,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015643900027498603,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012905700015835464,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01205429999390617,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012930699973367155,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012538700015284121,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013615700008813292,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014116400037892163,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.03302160004386678,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018198199977632612,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012755899981129915,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01621329999761656,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014367799973115325,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01252109999768436,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014048399985767901,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013914500013925135,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013933800044469535,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015594299999065697,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01303959998767823,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014710000017657876,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015093899972271174,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012893399980384856,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015314999967813492,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02125940000405535,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013799999956972897,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018400800006929785,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012948999996297061,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01458499999716878,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017891100025735795,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013841500040143728,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012360699998680502,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011065199971199036,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011436100001446903,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012186800013296306,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012565899989567697,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012305699987336993,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012617800035513937,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012856999994255602,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013019600010011345,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012228999985381961,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013025599997490644,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014134199998807162,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014368199976161122,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013757799984887242,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1455325184
+    },
+    {
+      "batch": 8,
+      "repetition": 0,
+      "wall_seconds": 1.7948072000290267,
+      "pairs_per_second": 55.71629086309813,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.019987299980130047,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.013698499999009073,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.020629000035114586,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01743840001290664,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01647090003825724,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.022165199974551797,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.04041190003044903,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.022596499999053776,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02569249999942258,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.018263200006913394,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015557100006844848,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02971969998907298,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.04613550001522526,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08425690000876784,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13273209996987134,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13537299999734387,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.10012469999492168,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.14671189995715395,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12175930000375956,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12741230003302917,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09330260002752766,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13583729998208582,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.18647299997974187,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12681510002585128,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.05586300004506484,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.03642780001973733,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508716544
+    },
+    {
+      "batch": 8,
+      "repetition": 1,
+      "wall_seconds": 1.671857799985446,
+      "pairs_per_second": 59.813699467066236,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.023849899997003376,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.019981999997980893,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.023084299988113344,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.020089800003916025,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.021710300003178418,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.018746100016869605,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.018987899995408952,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.016676299972459674,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.018069199984893203,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.021205199998803437,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.017025800014380366,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02784659998724237,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.027719700010493398,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08628410001983866,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1449375000083819,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11837919999379665,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09216460003517568,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12236120004672557,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11506139999255538,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12563590001082048,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08726379997096956,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13674529996933416,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1755750000011176,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11235049995593727,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.04491290001897141,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.033040600013919175,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508798464
+    },
+    {
+      "batch": 8,
+      "repetition": 2,
+      "wall_seconds": 1.5684678999823518,
+      "pairs_per_second": 63.75648491188451,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.01586500002304092,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015441800002008677,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02123020001454279,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01681900001130998,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.017298899998422712,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.016979600011836737,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.016805300023406744,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.013084499980323017,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.013385600002948195,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.020408000040333718,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015472800005227327,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01578489999519661,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.010597000014968216,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08969589998014271,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13085670000873506,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11114450002787635,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.0870979999890551,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1123535999795422,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11027870001271367,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11892890004673973,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08188279997557402,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1304987000185065,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.17823699995642528,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11184330005198717,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.05242979998001829,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.041844099992886186,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508827136
+    },
+    {
+      "batch": 8,
+      "repetition": 3,
+      "wall_seconds": 2.0669615999795496,
+      "pairs_per_second": 48.380192453013834,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.01914360001683235,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02294850000180304,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02090699999826029,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01962219999404624,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.017913200019393116,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.016450799943413585,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.017450799990911037,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015622400038409978,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015238100022543222,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.020772700023371726,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.017371500027365983,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.016496800002641976,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.014218700001947582,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09532490000128746,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13460140000097454,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11520040000323206,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08498250000411645,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11293450003722683,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.10638559999642894,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.5662668999866582,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08675980003317818,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1362482999684289,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.18654720002086833,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11734870000509545,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.04930080001940951,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.03796869999496266,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508831232
+    },
+    {
+      "batch": 8,
+      "repetition": 4,
+      "wall_seconds": 1.8911468000151217,
+      "pairs_per_second": 52.87796801348282,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.045435799984261394,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.059356900048442185,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.03781500004697591,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.03133179998258129,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02445710002211854,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02165230002719909,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.020835100032854825,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02209509996464476,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.021479599992744625,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.021910399955231696,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.021481100004166365,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02150549995712936,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.02171880000969395,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08645349997095764,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.14055050001479685,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11743209999985993,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09135880001122132,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13081230001989752,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11994280002545565,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.11345989996334538,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09969330002786592,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.14766439999220893,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.23647379997419193,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12263190001249313,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.0635406999499537,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.04814140003873035,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508831232
+    },
+    {
+      "batch": 32,
+      "repetition": 0,
+      "wall_seconds": 2.9353142000036314,
+      "pairs_per_second": 34.06790319069634,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.06879079999634996,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.07312189997173846,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.10359280003467575,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.07612990000052378,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5832355999737047,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 1.2200758999679238,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7458361000171863,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.06338489998597652,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1510539264
+    },
+    {
+      "batch": 32,
+      "repetition": 1,
+      "wall_seconds": 2.12780830002157,
+      "pairs_per_second": 46.99671488215657,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.0751340999850072,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.07111489999806508,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.08451170002808794,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.04883960000006482,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5333325999672525,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.497901999973692,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7204148999880999,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.09552079997956753,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1510539264
+    },
+    {
+      "batch": 32,
+      "repetition": 2,
+      "wall_seconds": 2.5216985999722965,
+      "pairs_per_second": 39.655809778812824,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.08000159997027367,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.2675749000045471,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.1776462999987416,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.1160202999599278,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5702874999842606,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5272669999976642,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7214776000473648,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.054836199968121946,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1510539264
+    },
+    {
+      "batch": 32,
+      "repetition": 3,
+      "wall_seconds": 2.786146199970972,
+      "pairs_per_second": 35.89187100125682,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.23922960000345483,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.09152489999542013,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.14891250000800937,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.09515529999043792,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5744336000061594,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.8090636000270024,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7349576000124216,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.09203110000817105,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1510637568
+    },
+    {
+      "batch": 32,
+      "repetition": 4,
+      "wall_seconds": 2.5752394999726675,
+      "pairs_per_second": 38.8313397651214,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.4322719000047073,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.09315890003927052,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.093656099983491,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.08322160004172474,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.582661900029052,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.5130985000287183,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7212759000249207,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.054787700006272644,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1510813696
+    },
+    {
+      "batch": 64,
+      "repetition": 0,
+      "wall_seconds": 2.1173651999561116,
+      "pairs_per_second": 47.22850833766078,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.1596255000331439,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.0993851000093855,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.0669513999600895,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.7907283999957144,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1511198720
+    },
+    {
+      "batch": 64,
+      "repetition": 1,
+      "wall_seconds": 2.099423699954059,
+      "pairs_per_second": 47.6321192345253,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.16333760000998154,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.09444190002977848,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.0560309999855235,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.7848112999927253,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1511407616
+    },
+    {
+      "batch": 64,
+      "repetition": 2,
+      "wall_seconds": 2.2079325999948196,
+      "pairs_per_second": 45.29123760400776,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.16422330000204965,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.0948783999774605,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.1561377000180073,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.7920853000250645,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1511403520
+    },
+    {
+      "batch": 64,
+      "repetition": 3,
+      "wall_seconds": 2.1855157000245526,
+      "pairs_per_second": 45.75579118414778,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.225741799979005,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.09428590000607073,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.064225800044369,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.8002219999907538,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1511677952
+    },
+    {
+      "batch": 64,
+      "repetition": 4,
+      "wall_seconds": 2.1200158999999985,
+      "pairs_per_second": 47.16945754982313,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.16486770001938567,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.0871115000336431,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.0700533000053838,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.7970672999508679,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1511677952
+    }
+  ],
+  "warmups": [
+    {
+      "batch": 1,
+      "repetition": -1,
+      "wall_seconds": 3.4294148000190035,
+      "pairs_per_second": 29.15949391699303,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 1,
+          "seconds": 0.4578608000301756,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012553900014609098,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013563000014983118,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01509459997760132,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018762599967885762,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0216626999899745,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019638999947346747,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01961200003279373,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0169156999909319,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01506479998352006,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013308800000231713,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01256840000860393,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012502799974754453,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020076500019058585,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02223130001220852,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021863399946596473,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019565100024919957,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013763000024482608,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014145299966912717,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011579699988942593,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011786399991251528,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012462599959690124,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01982079999288544,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015044500003568828,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013168999983463436,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012107600050512701,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011653300025500357,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011590100009925663,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012397499987855554,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012719100050162524,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01203939999686554,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01169419998768717,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012071400007698685,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012649299984332174,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013231899996753782,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011642299999948591,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012317000015173107,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011717500048689544,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013254999998025596,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01264400000218302,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012083500041626394,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012077199993655086,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012600400019437075,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012653800018597394,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012725599983241409,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012132500007282943,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01294340001186356,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01596119999885559,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013792599958833307,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013672399974893779,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015587000001687557,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019676500000059605,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015112799999769777,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0137702000210993,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013013299962040037,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013376799994148314,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014197000011336058,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011891900037880987,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011850100010633469,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012692299962509423,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02034960000310093,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02267749997554347,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0155434999614954,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012671699980273843,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011874900024849921,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012548100028652698,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013614099996630102,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012221400043927133,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013040899997577071,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012652400007937104,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012761799967847764,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011817599995993078,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012015300046186894,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012624199967831373,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012350200035143644,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011929400032386184,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011622800026088953,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011906000028830022,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012511499982792884,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014187599997967482,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012059799977578223,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011911299952771515,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012768900021910667,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012374499987345189,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01219949999358505,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012149599962867796,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014501199999358505,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014333900006022304,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02389379998203367,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021777900052256882,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01736599998548627,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.019386100000701845,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013567299989517778,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012894999992568046,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015172799990978092,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01990229997318238,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013439000002108514,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01219069998478517,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013320900034159422,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011732099985238165,
+          "role": "reference"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011866299959365278,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012936800019815564,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012421599996741861,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01434350002091378,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012450999987777323,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018911899998784065,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01885049999691546,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020286699989810586,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01852440001675859,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01855569996405393,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02243770001223311,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022070500010158867,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01997060002759099,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02169060002779588,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01877490000333637,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01781910000136122,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018230199988465756,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017193400010000914,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01639539998723194,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013804499991238117,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012241999967955053,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012127799971494824,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01191489998018369,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011602799990214407,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01470490003703162,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016772300004959106,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01218170003267005,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017991500033531338,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014071899990085512,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.018392099998891354,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013631000008899719,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014765600033570081,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012376600003335625,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011695099994540215,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012544299999717623,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014887699973769486,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017947699991054833,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014520200027618557,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.0119328000000678,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014827199978753924,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01340570003958419,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013161499984562397,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012825599987991154,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014684000052511692,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012818599992897362,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01753180002560839,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022168700001202524,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022869000036735088,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02212330000475049,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.026207099959719926,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01826049998635426,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013079099997412413,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012017999950330704,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012020999973174185,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011971200001426041,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014180199999827892,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02116330002900213,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01849930000025779,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016418199986219406,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013334700022824109,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01334629999473691,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01632719999179244,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014131699979770929,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017154400004073977,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013800000015180558,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01318180002272129,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.011249100032728165,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015671700006350875,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013978399976622313,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013503099966328591,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014921100053470582,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013419799972325563,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013673899986315519,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013114399975165725,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013161599985323846,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013999000017065555,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013818000035826117,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017949000000953674,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021212799998465925,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.02147869998589158,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.022238400008063763,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.017877700040116906,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012692300020717084,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013613499992061406,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014295100001618266,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013439000002108514,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.016746799985412508,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014555500005371869,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.014270399988163263,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.015181099995970726,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.020057499990798533,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.021128099993802607,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013368300045840442,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013063599995803088,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013775100000202656,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01253300003008917,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.013680300035048276,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.01402050000615418,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012939099979121238,
+          "role": "candidate"
+        },
+        {
+          "inputs": 1,
+          "seconds": 0.012416799960192293,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 472474624,
+      "reserved_peak_bytes": 524288000,
+      "cpu_RSS_bytes": 1454886912
+    },
+    {
+      "batch": 8,
+      "repetition": -1,
+      "wall_seconds": 1.7568797999992967,
+      "pairs_per_second": 56.9190903100144,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 8,
+          "seconds": 0.05132900003809482,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015723899996373802,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01779999997233972,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015267700015101582,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.014653899997938424,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.014332000049762428,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.01869910000823438,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.050142699969001114,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.02975670003797859,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.024216199992224574,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.015074800001457334,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.014228599960915744,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.017975499969907105,
+          "role": "reference"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.08983780001290143,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12773920001927763,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1262243000091985,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09832879999885336,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12182820000452921,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12752420001197606,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12571950000710785,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.09544649999588728,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.13386739999987185,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.1868212999543175,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.12401460000546649,
+          "role": "candidate"
+        },
+        {
+          "inputs": 8,
+          "seconds": 0.06095650000497699,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.03745160001562908,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 643059712,
+      "reserved_peak_bytes": 853540864,
+      "cpu_RSS_bytes": 1508126720
+    },
+    {
+      "batch": 32,
+      "repetition": -1,
+      "wall_seconds": 2.433023499965202,
+      "pairs_per_second": 41.1011237669633,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 32,
+          "seconds": 0.07251779997022822,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.06792770000174642,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.08600819995626807,
+          "role": "reference"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.38484640000388026,
+          "role": "reference"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.553914199990686,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.4871017999830656,
+          "role": "candidate"
+        },
+        {
+          "inputs": 32,
+          "seconds": 0.7310877999989316,
+          "role": "candidate"
+        },
+        {
+          "inputs": 4,
+          "seconds": 0.04813470004592091,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1226345472,
+      "reserved_peak_bytes": 1749024768,
+      "cpu_RSS_bytes": 1509990400
+    },
+    {
+      "batch": 64,
+      "repetition": -1,
+      "wall_seconds": 2.1155942999757826,
+      "pairs_per_second": 47.26804189307218,
+      "encoded_inputs": 200,
+      "encode_calls": [
+        {
+          "inputs": 64,
+          "seconds": 0.15251609997358173,
+          "role": "reference"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.09449230000609532,
+          "role": "reference"
+        },
+        {
+          "inputs": 64,
+          "seconds": 1.0716510000056587,
+          "role": "candidate"
+        },
+        {
+          "inputs": 36,
+          "seconds": 0.7963273999630474,
+          "role": "candidate"
+        }
+      ],
+      "allocated_peak_bytes": 1492237312,
+      "reserved_peak_bytes": 2409627648,
+      "cpu_RSS_bytes": 1510928384
+    }
+  ],
+  "failures": [],
+  "hosted_calls": 0
+}

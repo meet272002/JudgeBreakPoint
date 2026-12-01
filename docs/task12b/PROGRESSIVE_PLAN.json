@@ -1,0 +1,69 @@
+{
+  "stage_semantics": "Cumulative NEW TASK12B successful-completion targets; six baseline successes excluded and retained separately. B adds 70 after A30; C adds 900 after B100. No stage auto-expands.",
+  "full_first_pass": {
+    "candidate_requests": 50,
+    "generated_answer_judgments": 50,
+    "controlled_unique_judgments": 108,
+    "total": 208,
+    "baseline_reused": 6,
+    "remaining_new_first_pass_jobs": 202,
+    "source_variants": 109
+  },
+  "stages": [
+    {
+      "stage": "A",
+      "cumulative_task12b_target": 30,
+      "incremental_new_requests": 30,
+      "novel_first_pass_jobs": 30,
+      "repeat_measurements": 0,
+      "token_reservation": 344208,
+      "upstream_attempt_reservation": 90,
+      "status": "PREPARED_AWAITING_OWNER_AND_RESOURCE_GATES",
+      "config_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed"
+    },
+    {
+      "stage": "B",
+      "cumulative_task12b_target": 100,
+      "incremental_new_requests": 70,
+      "novel_first_pass_jobs": 70,
+      "repeat_measurements": 0,
+      "token_reservation": 838365,
+      "upstream_attempt_reservation": 210,
+      "status": "PLANNED_NOT_AUTHORIZED",
+      "config_sha256": "3f134de13bac39da9476211168bb53f2212629f81b63053cb4da0174f10ac1fa"
+    },
+    {
+      "stage": "C",
+      "cumulative_task12b_target": 1000,
+      "incremental_new_requests": 900,
+      "novel_first_pass_jobs": 102,
+      "repeat_measurements": 798,
+      "token_reservation": 12907254,
+      "upstream_attempt_reservation": 2700,
+      "status": "DESIGN_AND_INSTITUTIONAL_ALLOWANCE_REQUIRED_NOT_AUTHORIZED",
+      "assumption": "Illustrative repetitions of fixed eligible controlled judge inputs; no new narratives or independent samples. Exact allocation/replicate identity/order requires separate predeclared approval."
+    },
+    {
+      "stage": "D",
+      "cumulative_task12b_target": 10000,
+      "incremental_new_requests": 9000,
+      "novel_first_pass_jobs": 0,
+      "repeat_measurements": 9000,
+      "token_reservation": 130221000,
+      "upstream_attempt_reservation": 27000,
+      "status": "DESIGN_AND_INSTITUTIONAL_ALLOWANCE_REQUIRED_NOT_AUTHORIZED",
+      "assumption": "Illustrative repetitions of fixed eligible controlled judge inputs; no new narratives or independent samples. Exact allocation/replicate identity/order requires separate predeclared approval."
+    },
+    {
+      "stage": "E",
+      "cumulative_task12b_target": 50000,
+      "incremental_new_requests": 40000,
+      "novel_first_pass_jobs": 0,
+      "repeat_measurements": 40000,
+      "token_reservation": 578760000,
+      "upstream_attempt_reservation": 120000,
+      "status": "DESIGN_AND_INSTITUTIONAL_ALLOWANCE_REQUIRED_NOT_AUTHORIZED",
+      "assumption": "Illustrative repetitions of fixed eligible controlled judge inputs; no new narratives or independent samples. Exact allocation/replicate identity/order requires separate predeclared approval."
+    }
+  ]
+}

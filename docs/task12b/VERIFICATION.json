@@ -1,0 +1,29 @@
+{
+  "task": "TASK12B",
+  "status": "PREPARED_PENDING_EXACT_STAGE_AUTHORIZATION_AND_INSTITUTIONAL_ALLOWANCE",
+  "new_remote_inference_submissions": 0,
+  "backend_passed": 476,
+  "backend_skipped": 1,
+  "prior_passing_IDs_preserved": 472,
+  "new_checks_passed": 4,
+  "actual_dashboard_status": "PASS",
+  "baseline_output_hashes": "PASS",
+  "baseline_review_archive": "UNCHANGED",
+  "private_credentials_excluded": true,
+  "dependency_installs": 0,
+  "model_downloads": 0,
+  "observed_at": "2026-12-01T13:45:22.798767+00:00",
+  "source_sha256": {
+    "AGENTS.md": "9c30f220ac8c40e646ec10cbd6b6dcb4a936d808dec25180aadc5dddf4f12a75",
+    "PROJECT_STATUS.md": "504d02352a0c6767e687c90db91183071b30b01d016d2d6ed3e4ed630ff91136",
+    "backend/main.py": "464cf2554c46055b1f67afdba13088b8d6bf4bf31b8f9f1cfa8dca6582769714",
+    "Scripts/sheshnag_scale_plan.py": "c2b8a1820331c286596bf0dfa8b7765724c2c4af8356cad1cd87612b1d02e266",
+    "Scripts/sheshnag.py": "36d2158ab615e7ea788478650d2fd2ccdab4bd8fc278448bafa70a863048e9bd",
+    "Scripts/sheshnag_budget.py": "50bd09505e308bd9c3f62c8d86f799667985ab17dfbea6763388542cb5018880",
+    "Scripts/sheshnag_experiment.py": "80d0862d6593a44d1932d1df3160fab0604a824335ab437d150f7a2de29559fc",
+    "Scripts/sheshnag_cli.py": "da3377e465da8a87988077567d2ae8b36515126187940420d00a97d49017205e",
+    "tests/test_sheshnag_scale_task12b.py": "bb05140dbe4f64fa14d4b2ec5095b92938cd5ee9e2897d517c012d001fcbeec5",
+    "tests/test_sheshnag_task10b.py": "a76be4a9b79c0c305f29204779a7a364de1c4c59616d22948edeec80a9775240"
+  },
+  "next_stage_config_sha256": "bc47b921607c6d0b8787365df513381441a47842b1d819acf50b45e3ab8deaed"
+}

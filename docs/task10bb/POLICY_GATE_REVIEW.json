@@ -1,0 +1,46 @@
+{
+  "sources": [
+    {
+      "url": "https://sheshnag.dau.ac.in/",
+      "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+      "observed_at": "2026-12-01T13:22:40.135252+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/",
+      "sha256": "9e62d33d089e7316939be23a65fa3fd25ee7b964bd0af0ec30a19a9649b04bb8",
+      "observed_at": "2026-12-01T13:22:40.135252+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/structured-outputs/",
+      "sha256": "d925911190a42116dece32c2683a2d4060ffd4c8656403ea12dbac31df2d9456",
+      "observed_at": "2026-12-01T13:22:40.135252+00:00"
+    },
+    {
+      "url": "https://sheshnag.dau.ac.in/docs/reference/model-catalogue/",
+      "sha256": "e0517cbc79bee46d741196345550930541414f07ae02475671a888804eb536ed",
+      "observed_at": "2026-12-01T13:22:40.252349+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/daemon/daemon/executors/llamacpp.py",
+      "sha256": "6e9fed7037d2a38b58a6734f47cad08ac40c282186b9a96aee5611b1da5fcf20",
+      "observed_at": "2026-12-01T13:22:40.252349+00:00"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/gamekeepers/sheshnag/c9fde6eec4492f834c131c4e2bda619576557314/backend/scheduler.py",
+      "sha256": "c8d2ff6af080828fed93d5e03e6dc20c53b25398c61715a4c08d96f8e9c44bf5",
+      "observed_at": "2026-12-01T13:22:40.253306+00:00"
+    }
+  ],
+  "gate_origins": {
+    "actual_institution": "Authorized network and account; published institution-hosted ordinary personal-key submission workflow and no-cloud-bill statement. Server enforces visibility, auth, scheduling, context, capacity and rejection responses.",
+    "documented_api": "Catalogue slug, one model per file, text chat, no streaming, supported runtime parameters, JSON schema support at executor, asynchronous statuses, up to three upstream attempts.",
+    "internal_assumptions_removed": "Full model context per prompt, mandatory numeric quota balance when no published balance endpoint exists, exactly three cases for initial verification, implicit prohibition of selectable unverified provenance entries.",
+    "preserved": "Exact HTTPS endpoint/TLS, credential protection, errors and unknown outcomes, strict local judge rubric, bounded outputs and prompt-derived wire checks, explicit owner scope, no application retries, historical isolation."
+  },
+  "permission_basis": "DAU-hosted Run your prompts guide requires personal key and deployment URL and describes normal batch submission. Owner has issued personal key and explicitly authorized bounded ordinary inference. No separate admin approval requirement found in published workflow; this is an inference from published workflow, not an administrator attestation.",
+  "zero_cost_basis": "DAU deployment homepage states no credit card and commons rather than cloud bill. No external paid provider is invoked. No price/billing/quota endpoint is advertised in installed OpenAPI. Absence of an endpoint is not treated as proof of unlimited quota.",
+  "quota_balance": "UNKNOWN; no fabricated balance. Server responses remain authoritative; upstream attempt accounting may exceed nominal successful outputs.",
+  "gemma_runtime": "Legacy catalogue runtime is not used to rewrite actual worker engine. Public pool explicitly reports llamacpp; pinned scheduler source resolves serving profiles/hosting runtime. First Gemma attempt failed load and remains terminal.",
+  "judge_mode": "Original json_schema retained, no json_object fallback used. Original prompts and strict local validation unchanged.",
+  "methodology": "llama3-2-3b-q4km used for both candidate and judge; unverified catalogue provenance recorded. Exploratory integration smoke, not independent evaluation or validated breakpoint."
+}

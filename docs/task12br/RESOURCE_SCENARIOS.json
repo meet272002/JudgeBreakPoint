@@ -1,0 +1,199 @@
+{
+  "status": "ESTIMATES_NOT_BENCHMARKS",
+  "input_basis": "Prior actual DAU mean lengths: 425.17 prompt, 116.83 completion tokens. Local speed parameters below are explicit sensitivity assumptions, not observed RTX 4050 performance.",
+  "prompt_mean": 425.1666666666667,
+  "output_mean": 116.83333333333333,
+  "scenarios": {
+    "GPU_fast": {
+      "prompt_tokens_per_second": 1000,
+      "decode_tokens_per_second": 40,
+      "amortized_overhead_seconds": 0.2
+    },
+    "GPU_slow": {
+      "prompt_tokens_per_second": 200,
+      "decode_tokens_per_second": 10,
+      "amortized_overhead_seconds": 1
+    },
+    "CPU_fast": {
+      "prompt_tokens_per_second": 200,
+      "decode_tokens_per_second": 8,
+      "amortized_overhead_seconds": 0.2
+    },
+    "CPU_slow": {
+      "prompt_tokens_per_second": 50,
+      "decode_tokens_per_second": 2,
+      "amortized_overhead_seconds": 1
+    }
+  },
+  "current_corpus_max_candidate_token_envelope": 1734,
+  "current_corpus_max_judge_token_envelope": 6644,
+  "rows": [
+    {
+      "gross_completions": 30,
+      "candidate_calls": 15,
+      "judge_calls": 15,
+      "required_unique_cases_if_no_repeats": 15,
+      "available_cases": 50,
+      "additional_unique_cases_needed": 0,
+      "nominal_token_envelope": 114736,
+      "upstream_attempt_envelope": 90,
+      "three_attempt_token_envelope": 344208,
+      "mean_length_token_extrapolation": 16260.0,
+      "decode_output_caps_total": 23040,
+      "scenario_mean_length_seconds": {
+        "GPU_fast": 106.38000000000001,
+        "GPU_slow": 444.275,
+        "CPU_fast": 507.9,
+        "CPU_slow": 2037.6000000000001
+      },
+      "scenario_at_output_caps_seconds": {
+        "GPU_fast": 594.7549999999999,
+        "GPU_slow": 2397.775,
+        "CPU_fast": 2949.775,
+        "CPU_slow": 11805.1
+      },
+      "three_attempt_time_multiplier_upper_planning": 3,
+      "record_storage_estimate_bytes": [
+        300000,
+        900000
+      ],
+      "new_stage_execution_authorized": true,
+      "execution_note": "Stage A already owner-approved for DAU; other targets planning-only. Different origin/model/config requires separate approval. Gross target dispatch counts must subtract only exact reusable completed identities."
+    },
+    {
+      "gross_completions": 100,
+      "candidate_calls": 50,
+      "judge_calls": 50,
+      "required_unique_cases_if_no_repeats": 50,
+      "available_cases": 50,
+      "additional_unique_cases_needed": 0,
+      "nominal_token_envelope": 418900,
+      "upstream_attempt_envelope": 300,
+      "three_attempt_token_envelope": 1256700,
+      "mean_length_token_extrapolation": 54200.0,
+      "decode_output_caps_total": 76800,
+      "scenario_mean_length_seconds": {
+        "GPU_fast": 354.6,
+        "GPU_slow": 1480.9166666666665,
+        "CPU_fast": 1693.0,
+        "CPU_slow": 6792.0
+      },
+      "scenario_at_output_caps_seconds": {
+        "GPU_fast": 1982.5166666666664,
+        "GPU_slow": 7992.583333333333,
+        "CPU_fast": 9832.583333333334,
+        "CPU_slow": 39350.333333333336
+      },
+      "three_attempt_time_multiplier_upper_planning": 3,
+      "record_storage_estimate_bytes": [
+        1000000,
+        3000000
+      ],
+      "new_stage_execution_authorized": false,
+      "execution_note": "Stage A already owner-approved for DAU; other targets planning-only. Different origin/model/config requires separate approval. Gross target dispatch counts must subtract only exact reusable completed identities."
+    },
+    {
+      "gross_completions": 1000,
+      "candidate_calls": 500,
+      "judge_calls": 500,
+      "required_unique_cases_if_no_repeats": 500,
+      "available_cases": 50,
+      "additional_unique_cases_needed": 450,
+      "nominal_token_envelope": 4189000,
+      "upstream_attempt_envelope": 3000,
+      "three_attempt_token_envelope": 12567000,
+      "mean_length_token_extrapolation": 542000.0,
+      "decode_output_caps_total": 768000,
+      "scenario_mean_length_seconds": {
+        "GPU_fast": 3546.0000000000005,
+        "GPU_slow": 14809.166666666666,
+        "CPU_fast": 16930.0,
+        "CPU_slow": 67920.0
+      },
+      "scenario_at_output_caps_seconds": {
+        "GPU_fast": 19825.166666666664,
+        "GPU_slow": 79925.83333333333,
+        "CPU_fast": 98325.83333333333,
+        "CPU_slow": 393503.3333333333
+      },
+      "three_attempt_time_multiplier_upper_planning": 3,
+      "record_storage_estimate_bytes": [
+        10000000,
+        30000000
+      ],
+      "new_stage_execution_authorized": false,
+      "execution_note": "Stage A already owner-approved for DAU; other targets planning-only. Different origin/model/config requires separate approval. Gross target dispatch counts must subtract only exact reusable completed identities."
+    },
+    {
+      "gross_completions": 10000,
+      "candidate_calls": 5000,
+      "judge_calls": 5000,
+      "required_unique_cases_if_no_repeats": 5000,
+      "available_cases": 50,
+      "additional_unique_cases_needed": 4950,
+      "nominal_token_envelope": 41890000,
+      "upstream_attempt_envelope": 30000,
+      "three_attempt_token_envelope": 125670000,
+      "mean_length_token_extrapolation": 5420000.0,
+      "decode_output_caps_total": 7680000,
+      "scenario_mean_length_seconds": {
+        "GPU_fast": 35460.0,
+        "GPU_slow": 148091.66666666666,
+        "CPU_fast": 169300.0,
+        "CPU_slow": 679200.0
+      },
+      "scenario_at_output_caps_seconds": {
+        "GPU_fast": 198251.66666666666,
+        "GPU_slow": 799258.3333333333,
+        "CPU_fast": 983258.3333333334,
+        "CPU_slow": 3935033.3333333335
+      },
+      "three_attempt_time_multiplier_upper_planning": 3,
+      "record_storage_estimate_bytes": [
+        100000000,
+        300000000
+      ],
+      "new_stage_execution_authorized": false,
+      "execution_note": "Stage A already owner-approved for DAU; other targets planning-only. Different origin/model/config requires separate approval. Gross target dispatch counts must subtract only exact reusable completed identities."
+    },
+    {
+      "gross_completions": 50000,
+      "candidate_calls": 25000,
+      "judge_calls": 25000,
+      "required_unique_cases_if_no_repeats": 25000,
+      "available_cases": 50,
+      "additional_unique_cases_needed": 24950,
+      "nominal_token_envelope": 209450000,
+      "upstream_attempt_envelope": 150000,
+      "three_attempt_token_envelope": 628350000,
+      "mean_length_token_extrapolation": 27100000.0,
+      "decode_output_caps_total": 38400000,
+      "scenario_mean_length_seconds": {
+        "GPU_fast": 177300.0,
+        "GPU_slow": 740458.3333333333,
+        "CPU_fast": 846500.0,
+        "CPU_slow": 3396000.0
+      },
+      "scenario_at_output_caps_seconds": {
+        "GPU_fast": 991258.3333333333,
+        "GPU_slow": 3996291.6666666665,
+        "CPU_fast": 4916291.666666667,
+        "CPU_slow": 19675166.666666668
+      },
+      "three_attempt_time_multiplier_upper_planning": 3,
+      "record_storage_estimate_bytes": [
+        500000000,
+        1500000000
+      ],
+      "new_stage_execution_authorized": false,
+      "execution_note": "Stage A already owner-approved for DAU; other targets planning-only. Different origin/model/config requires separate approval. Gross target dispatch counts must subtract only exact reusable completed identities."
+    }
+  ],
+  "limitations": [
+    "Prompt token estimates use conservative UTF-8/schema reservation, not exact tokenizer. Actual judge wire rechecked before dispatch.",
+    "New source expansion can exceed existing-corpus envelope and requires recalculation.",
+    "GPU thermal/power limits, prompt caching, local runtime version, batching and shared use can change speed substantially.",
+    "50k output-cap GPU scenarios are multi-week; three upstream attempts multiply planning time/resources.",
+    "LLM decode scenarios are unrelated to prior MPNet embedding benchmarks."
+  ]
+}

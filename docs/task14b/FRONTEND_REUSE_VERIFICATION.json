@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "all_frontend_source_and_package_inputs_unchanged": true,
+  "source_files_compared": 15,
+  "build_files": [
+    {
+      "bytes": 773928,
+      "path": "assets/index-Ckt1y1bS.js",
+      "sha256": "91e4e2a93a6241324d8c21382f7954bfd83bd1f4e6d679f7b8807ecc9759b7e7"
+    },
+    {
+      "bytes": 19456,
+      "path": "assets/index-CUkuKkd5.css",
+      "sha256": "0d8a3b7af7b40a16da8d99cfecd3e439c68cdbcd21d5338682eb3f4d9f024194"
+    },
+    {
+      "bytes": 575,
+      "path": "index.html",
+      "sha256": "7eaca121f5133fcb70c0e9c72cf64f65cf2dc49ff214b4ffb8204b74bbb7bda5"
+    }
+  ],
+  "prior_tests_passed": 15,
+  "prior_typecheck": "PASS",
+  "prior_build": "PASS",
+  "prior_browser_checks": 30,
+  "rerun": false,
+  "reason": "Frontend source and build bytes unchanged; only new saved snapshots and importer/backend read-only evidence integrated."
+}

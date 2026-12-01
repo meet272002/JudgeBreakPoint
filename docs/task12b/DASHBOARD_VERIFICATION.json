@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "provider_response": {
+    "provider": "SHESHNAG",
+    "endpoint": "https://sheshnag-api.dau.ac.in/v1",
+    "integration": "BATCH_IMPLEMENTED",
+    "remote_verification": "ACTUAL_COMPLETED_REGISTRATIONS_PRESENT",
+    "network_called": false,
+    "registered_experiments": [
+      "sheshnag_08e8275bdf41eacb",
+      "sheshnag_e0c1518f713965fe"
+    ],
+    "registered_actual_experiments": [
+      "sheshnag_08e8275bdf41eacb",
+      "sheshnag_e0c1518f713965fe"
+    ],
+    "current_remote_capacity": "NOT_CHECKED_BY_DASHBOARD",
+    "foreground_command": "Start-Sheshnag-Experiment.cmd",
+    "live_submission": "Exact stage authorization and current institutional resource/cost checks required; registrations do not authorize further inference"
+  },
+  "transport": "Local TestClient, no network/inference"
+}

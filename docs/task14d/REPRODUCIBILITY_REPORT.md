@@ -1,0 +1,13 @@
+# One-command downstream reproduction
+
+From the repository root, run **`Reproduce-Main-Results.cmd`** with the existing environment. `JBP_PYTHON` may point to an already installed equivalent Python environment; no packages/models are downloaded. Default execution discovers the genuine human import receipt and includes96 assessments. It validates31 frozen artifacts plus preserved human submission/joined hashes, role schemas, answer/reference identities, duplicate coverage and exact scientific arithmetic. It recomputes family-aware statistics, precision/threshold/category/matched-judge summaries and actual benchmark uncertainty, then regenerates the primary human figure and selected trade-offs.
+
+Measured clean-output quick runs: **4.102s and 4.032s**. Deterministic numerical/PNG/SVG member hashes match: **True**. Runtime sidecars are intentionally excluded from deterministic comparison. Full mode generates18 PNG/SVG figure pairs from saved evidence; `Reproduce-Main-Results.cmd --mode full --output docs/task14d/reproduction_final`. Main outputs are in reproduction_outputs/ and full research figures in figures/.
+
+This is DOWNSTREAM ANALYSIS REGENERATION, not remote inference replay or independent MPNet embedding recomputation. It loads actual provider outputs and persisted semantic evidence. No API credentials, DAU access, model weights or internet are required. Missing/corrupt artifacts, duplicate request observations, invalid human receipts and stale unexpected output files fail closed. Existing frozen evidence is never overwritten; generated output directories are separate.
+
+Genuine reviews were imported with `Import-Human-Reviews.cmd --reviewer-a docs/task14d/HUMAN_VALIDATION/completed/REVIEWER_A_COMPLETED.csv --reviewer-b docs/task14d/HUMAN_VALIDATION/completed/REVIEWER_B_COMPLETED.csv --reviewer-role-a "Reviewer A" --reviewer-role-b "Reviewer B"`. The six disputes remain pending per owner instruction. Completed review worksheets must never be regenerated.
+
+New local benchmark commands remain optional research tools requiring existing pinned model cache/CUDA where applicable; they reject overwriting completed observations. Do not rerun them to review this submission. Hosted reconstruction is separate historical adapter functionality and requires new owner/institutional authorization; C–E remain deferred. See CLEAN_CLONE_VERIFICATION.json for the exact isolated release-copy test and reused dependencies.
+
+Final isolated export verification: 7.4745 seconds; deterministic hashes matched. Dashboard and ten snapshots passed without credentials or external transport. This reused existing dependencies and was not a fresh remote clone.

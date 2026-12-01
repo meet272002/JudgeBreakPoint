@@ -17,6 +17,21 @@ def fingerprint(payload):
     return hashlib.sha256(serialized(payload).encode('utf-8')).hexdigest()
 
 
+def registered_text_fingerprint(raw, encoding='utf-8'):
+    """Read legacy manifest hashes without rewriting UTF-8 scientific bytes.
+
+    Release-only metadata records a verified Windows cp1252 hash where older
+    read_text() calls used the system locale. Raw SHA-256 also pins those files.
+    """
+    from .common import ContractError
+    if encoding not in {'utf-8','cp1252'}:raise ContractError('Unsupported registered text hash encoding')
+    try:
+        raw.decode('utf-8')  # Published JSON always remains valid UTF-8.
+        value=raw.decode(encoding).replace('\r\n','\n').replace('\r','\n')
+    except UnicodeError:raise ContractError('Invalid registered UTF-8 text') from None
+    return fingerprint(value)
+
+
 def case_identity(case):
     return fingerprint(dict(schema=SCHEMA_VERSION, source=case.get('source', ''),
                             source_id=case.get('source_id', case.get('id', '')),

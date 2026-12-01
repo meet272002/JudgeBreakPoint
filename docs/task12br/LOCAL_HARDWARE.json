@@ -1,0 +1,45 @@
+{
+  "observed_at": "2026-12-01T14:20:33.375026+00:00",
+  "inspection_only": true,
+  "cpu": {
+    "model": "Intel Core i7-13620H",
+    "physical_cores": 10,
+    "logical_processors": 16
+  },
+  "host_ram_bytes": 16790884352,
+  "gpu": {
+    "model": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "total_mib": 6141,
+    "free_mib_at_probe": 5920,
+    "power_limit": "NOT_REPORTED"
+  },
+  "storage": {
+    "B_free_bytes": 8150523904,
+    "C_free_bytes": 148823666688,
+    "wsl_virtual_free_bytes": 1014216658944,
+    "warning": "WSL virtual capacity is thin-provisioned and is not guaranteed physical backing-store free space."
+  },
+  "wsl": {
+    "distro": "Ubuntu",
+    "version": 2,
+    "release": "24.04.4 LTS",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "ram_limit_bytes": 8132947968,
+    "ram_available_at_probe_bytes": 7568146432,
+    "swap_bytes": 2147483648,
+    "gpu_visible": true,
+    "commands_found": [
+      "python3",
+      "git"
+    ],
+    "commands_not_found_on_linux_path": [
+      "node",
+      "psql",
+      "ollama",
+      "llama-server",
+      "nvcc"
+    ],
+    "npm": "Windows PATH bridge only; not treated as a complete Linux Node install"
+  },
+  "installed_or_downloaded_by_task": false
+}

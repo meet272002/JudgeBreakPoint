@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "http_status": 200,
+      "name": "capacity",
+      "observed_at": "2026-12-01T15:03:26.990280+00:00",
+      "sha256": "f81556cdf74db5b2e362522f4776f8c68364a32a4fc3621c00a138484bc9afce",
+      "url": "https://sheshnag-api.dau.ac.in/v1/pool/capacity"
+    },
+    {
+      "http_status": 200,
+      "name": "usage",
+      "observed_at": "2026-12-01T15:03:27.441077+00:00",
+      "sha256": "9f7a81238ea8927008da327619e90d802c53d22adb0b0e29913337f384f9c792",
+      "url": "https://sheshnag.dau.ac.in/docs/using-sheshnag/"
+    },
+    {
+      "http_status": 200,
+      "name": "homepage",
+      "observed_at": "2026-12-01T15:03:27.519127+00:00",
+      "sha256": "eac2e761042bec3db75da028508ba3bd96e3aee8bacd42568027cc8223a4ef32",
+      "url": "https://sheshnag.dau.ac.in/"
+    }
+  ],
+  "dispatch_refresh": {
+    "observed_at": "2026-12-01T15:12:48.041993+00:00",
+    "authenticated_catalogue_sha256": "e9727be91f41fcc04467f5095ae7d954c925097b2da131e65593197846b9445a",
+    "fresh_capacity_as_of": 1796137967,
+    "workers_online": 4,
+    "workers_idle": 4,
+    "published_personal_key_and_no_cloud_bill_checks": "PASS before first submission",
+    "quota": "UNKNOWN_SERVER_ENFORCED",
+    "private_policy_included": false
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "purpose": "Minimal descriptive paired-contrast diagnostic, not validated correctness or a breakpoint study",
+  "unique_narratives": 2,
+  "controlled_answer_inputs": 4,
+  "candidate_generations": 0,
+  "judge_evaluations": 4,
+  "nominal_tokens_estimate": 17853,
+  "three_attempt_token_reservation": 53559,
+  "upstream_attempt_reservation": 12,
+  "variant_ids": [
+    "CV_393f6cdc18274e71",
+    "CV_0c1ada652610ea5d",
+    "CV_975bec729e12415c",
+    "CV_4e2487ea657fe462"
+  ],
+  "execution_authorized": false,
+  "note": "Plan only; do not replace Stage A or submit new controlled jobs under its manifest. Exact eligible prior semantic scores may be reused after full identity/config checks."
+}

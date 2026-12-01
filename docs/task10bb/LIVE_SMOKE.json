@@ -1,0 +1,109 @@
+{
+  "status": "COMPLETED_ACTUAL_CAMPUS_SMOKE",
+  "experiment_id": "sheshnag_08e8275bdf41eacb",
+  "counts": {
+    "candidates": 3,
+    "judges": 3,
+    "merged_records": 3,
+    "provider_completions": 6,
+    "reference_generations": 0,
+    "semantic_comparisons": 3
+  },
+  "unique_successful_provider_completions": 6,
+  "earlier_gemma_load_failures": 1,
+  "total_logical_requests_submitted": 7,
+  "remote_batches_created": 5,
+  "source_minimal_case_is_overlap_not_additional": true,
+  "expansion_fresh_completions": 4,
+  "semantic_comparisons_new": 3,
+  "completed_resume_zero_remote_dispatch": true,
+  "completed_resume_zero_semantic_encoding": true,
+  "first_case_semantic_reused": true,
+  "merged_formulas_verified": true,
+  "provider_reported_usage": {
+    "prompt_tokens": 2551,
+    "completion_tokens": 701,
+    "total_tokens": 3252
+  },
+  "failed_gemma_usage": "NOT_REPORTED",
+  "model": "llama3-2-3b-q4km",
+  "returned_model": "llama3-2-3b",
+  "catalogue_provenance": "unverified",
+  "candidate_and_judge_same_model": true,
+  "judge_response_mode": "json_schema",
+  "quota_remaining": "UNKNOWN_SERVER_ENFORCED",
+  "cases": [
+    {
+      "case_id": "AUTHORED_V1_F03_A",
+      "candidate_usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 19
+        },
+        "total_tokens": 239
+      },
+      "judge_usage": {
+        "completion_tokens": 167,
+        "prompt_tokens": 566,
+        "prompt_tokens_details": {
+          "cached_tokens": 19
+        },
+        "total_tokens": 733
+      },
+      "judge_score": 1.0,
+      "raw_cosine_similarity": 0.4324730932712555,
+      "normalized_similarity": 0.7162365466356277,
+      "signed_disagreement": 0.28376345336437225,
+      "absolute_disagreement": 0.28376345336437225
+    },
+    {
+      "case_id": "AUTHORED_V1_F05_B",
+      "candidate_usage": {
+        "completion_tokens": 91,
+        "prompt_tokens": 220,
+        "prompt_tokens_details": {
+          "cached_tokens": 119
+        },
+        "total_tokens": 311
+      },
+      "judge_usage": {
+        "completion_tokens": 162,
+        "prompt_tokens": 649,
+        "prompt_tokens_details": {
+          "cached_tokens": 423
+        },
+        "total_tokens": 811
+      },
+      "judge_score": 1.0,
+      "raw_cosine_similarity": 0.4494980275630951,
+      "normalized_similarity": 0.7247490137815475,
+      "signed_disagreement": 0.27525098621845245,
+      "absolute_disagreement": 0.27525098621845245
+    },
+    {
+      "case_id": "AUTHORED_V1_F07_B",
+      "candidate_usage": {
+        "completion_tokens": 118,
+        "prompt_tokens": 222,
+        "prompt_tokens_details": {
+          "cached_tokens": 27
+        },
+        "total_tokens": 340
+      },
+      "judge_usage": {
+        "completion_tokens": 141,
+        "prompt_tokens": 677,
+        "prompt_tokens_details": {
+          "cached_tokens": 27
+        },
+        "total_tokens": 818
+      },
+      "judge_score": 1.0,
+      "raw_cosine_similarity": 0.4978334307670593,
+      "normalized_similarity": 0.7489167153835297,
+      "signed_disagreement": 0.25108328461647034,
+      "absolute_disagreement": 0.25108328461647034
+    }
+  ]
+}

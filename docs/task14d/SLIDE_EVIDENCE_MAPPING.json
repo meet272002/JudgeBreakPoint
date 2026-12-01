@@ -1,0 +1,86 @@
+[
+  {
+    "evidence": "MAIN_RESULT.png",
+    "message": "Why evaluate automatic judges?",
+    "seconds": 30,
+    "slide": 1,
+    "title": "Title/context"
+  },
+  {
+    "evidence": "MAIN_RESULT.json",
+    "message": "Disagreement is not automatically judge error",
+    "seconds": 60,
+    "slide": 2,
+    "title": "Question"
+  },
+  {
+    "evidence": "EXPERIMENTAL_DESIGN.md",
+    "message": "Frozen outputs→MPNet evidence→metrics→human checks→read-only application",
+    "seconds": 60,
+    "slide": 3,
+    "title": "Architecture"
+  },
+  {
+    "evidence": "EXPERIMENTAL_DESIGN.md",
+    "message": "Baselines, varied/fixed variables and experimental units",
+    "seconds": 90,
+    "slide": 4,
+    "title": "Setup"
+  },
+  {
+    "evidence": "HUMAN_VALIDATION/HUMAN_VALIDATION_REPORT.md",
+    "message": "96 assessments;35 representative consensus items; six pending",
+    "seconds": 75,
+    "slide": 5,
+    "title": "Metrics/humans"
+  },
+  {
+    "evidence": "figures/MAIN_RESULT.png",
+    "message": "Per-judge H distances and matched comparisons",
+    "seconds": 90,
+    "slide": 6,
+    "title": "Judge findings"
+  },
+  {
+    "evidence": "REPRESENTATIVE_CASE_STUDIES.md",
+    "message": "Show one genuine high-D counterexample",
+    "seconds": 60,
+    "slide": 7,
+    "title": "Proxy examples"
+  },
+  {
+    "evidence": "figures/04_precision.png",
+    "message": "Five-run measured curves; numerical fidelity limits",
+    "seconds": 90,
+    "slide": 8,
+    "title": "GPU/precision"
+  },
+  {
+    "evidence": "figures/08_checkpoint.png",
+    "message": "1.99x new paired bundle;2.87x historical deep page",
+    "seconds": 90,
+    "slide": 9,
+    "title": "Persistence/database"
+  },
+  {
+    "evidence": "figures/15_sheshnag_stages.png",
+    "message": "100 actual completions; no50000 claim",
+    "seconds": 60,
+    "slide": 10,
+    "title": "Actual Sheshnag"
+  },
+  {
+    "evidence": "REPRODUCIBILITY_REPORT.md",
+    "message": "Run one command, show counts and regenerated human-inclusive figure",
+    "seconds": 135,
+    "slide": 11,
+    "title": "Reproduce/demo"
+  },
+  {
+    "evidence": "RECOMMENDATIONS.md",
+    "message": "Conditional recommendations; six disputes and external submissions pending",
+    "seconds": 60,
+    "slide": 12,
+    "title": "Recommendations/limits"
+  }
+]

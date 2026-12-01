@@ -1,0 +1,5549 @@
+{
+  "additional_encode_latency_workload_observations": 20,
+  "adjudicated_items": 0,
+  "benchmark_statistics": {
+    "GPU_encode_latency": [
+      {
+        "batch": 1,
+        "latency": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0005051335008465687,
+          "max": 0.015004064998356626,
+          "mean": 0.01362510890059639,
+          "mean_CI95": [
+            0.012573128483922785,
+            0.014677089317269994
+          ],
+          "median": 0.013490880999306683,
+          "min": 0.012757314001210034,
+          "n": 5,
+          "sd": 0.0008472343711305454
+        },
+        "scope": "Per-repetition mean encode-call latency; five repetitions. Full and tail batches have different input counts retained in raw data. Encode only, no cosine.",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 1.3958984537259838,
+          "max": 39.155485099441435,
+          "mean": 36.76894037930077,
+          "mean_CI95": [
+            34.04893522804764,
+            39.488945530553906
+          ],
+          "median": 37.02404982383718,
+          "min": 33.28914753758113,
+          "n": 5,
+          "sd": 2.190612883346855
+        }
+      },
+      {
+        "batch": 8,
+        "latency": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.008443261539259062,
+          "max": 0.0793856153904926,
+          "mean": 0.06908523308050532,
+          "mean_CI95": [
+            0.05985962608854746,
+            0.07831084007246318
+          ],
+          "median": 0.06891748846660797,
+          "min": 0.06024094615937569,
+          "n": 5,
+          "sd": 0.00743003502179652
+        },
+        "scope": "Per-repetition mean encode-call latency; five repetitions. Full and tail batches have different input counts retained in raw data. Encode only, no cosine.",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 6.935731453583415,
+          "max": 63.75648491188451,
+          "mean": 56.1089271417091,
+          "mean_CI95": [
+            48.69688262697095,
+            63.52097165644726
+          ],
+          "median": 55.71629086309813,
+          "min": 48.380192453013834,
+          "n": 5,
+          "sd": 5.969444652869607
+        }
+      },
+      {
+        "batch": 32,
+        "latency": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.03377460001502186,
+          "max": 0.3667709874935099,
+          "mean": 0.3233872650002013,
+          "mean_CI95": [
+            0.27573839081232643,
+            0.3710361391880762
+          ],
+          "median": 0.32176656251976965,
+          "min": 0.2658463249899796,
+          "n": 5,
+          "sd": 0.03837501470349907
+        },
+        "scope": "Per-repetition mean encode-call latency; five repetitions. Full and tail batches have different input counts retained in raw data. Encode only, no cosine.",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 3.7639387775560067,
+          "max": 46.99671488215657,
+          "mean": 39.08872772360879,
+          "mean_CI95": [
+            32.931756043985544,
+            45.24569940323204
+          ],
+          "median": 38.8313397651214,
+          "min": 34.06790319069634,
+          "n": 5,
+          "sd": 4.958645566377168
+        }
+      },
+      {
+        "batch": 64,
+        "latency": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.016946275005466305,
+          "max": 0.5518311750056455,
+          "mean": 0.5363106100034202,
+          "mean_CI95": [
+            0.5215327374770408,
+            0.5510884825297996
+          ],
+          "median": 0.5297749500023201,
+          "min": 0.5246554500045022,
+          "n": 5,
+          "sd": 0.011901667880970744
+        },
+        "scope": "Per-repetition mean encode-call latency; five repetitions. Full and tail batches have different input counts retained in raw data. Encode only, no cosine.",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 1.4727171535129955,
+          "max": 47.6321192345253,
+          "mean": 46.61542278203295,
+          "mean_CI95": [
+            45.34174346054833,
+            47.88910210351757
+          ],
+          "median": 47.16945754982313,
+          "min": 45.29123760400776,
+          "n": 5,
+          "sd": 1.0257842083906503
+        }
+      }
+    ],
+    "checkpoint": {
+      "checkpoint_fraction_reduction": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.07016294356184738,
+        "max": 0.6734281316014101,
+        "mean": 0.571670483805925,
+        "mean_CI95": [
+          0.47882665956646203,
+          0.6645143080453879
+        ],
+        "median": 0.5837102634904232,
+        "min": 0.4755038919305562,
+        "n": 5,
+        "sd": 0.074773710419062
+      },
+      "optimized": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.12693340005353093,
+        "max": 1.3475341000012122,
+        "mean": 1.194877979985904,
+        "mean_CI95": [
+          1.0150013267747628,
+          1.374754633197045
+        ],
+        "median": 1.1950361999915913,
+        "min": 0.9711157999699935,
+        "n": 5,
+        "sd": 0.14486741459151362
+      },
+      "optimized_checkpoint": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.037260300770867616,
+        "max": 0.5565745001658797,
+        "mean": 0.43521499992348256,
+        "mean_CI95": [
+          0.3412481407626798,
+          0.5291818590842854
+        ],
+        "median": 0.4101179995923303,
+        "min": 0.3530092000728473,
+        "n": 5,
+        "sd": 0.0756781700176043
+      },
+      "original": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.25216690002707765,
+        "max": 2.5331841000006534,
+        "mean": 2.343566419999115,
+        "mean_CI95": [
+          2.137420245793766,
+          2.5497125942044643
+        ],
+        "median": 2.3245634000049904,
+        "min": 2.1396282999776304,
+        "n": 5,
+        "sd": 0.1660241212627311
+      },
+      "original_checkpoint": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.07733480131719261,
+        "max": 1.080954099947121,
+        "mean": 1.018433000065852,
+        "mean_CI95": [
+          0.9499905945754552,
+          1.0868754055562486
+        ],
+        "median": 1.0200330000952817,
+        "min": 0.9461919003515504,
+        "n": 5,
+        "sd": 0.0551215188564764
+      },
+      "paired_speedups": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.065315997001548,
+        "max": 2.5602627411648684,
+        "mean": 1.9907330790187299,
+        "mean_CI95": [
+          1.5705378845911193,
+          2.4109282734463404
+        ],
+        "median": 1.9146225353408497,
+        "min": 1.6537312881117054,
+        "n": 5,
+        "paired_bootstrap_mean_CI95": [
+          1.758087787003363,
+          2.301188391995194
+        ],
+        "paired_difference_effect_dz": 4.7449133346085715,
+        "sd": 0.3384129644054108
+      },
+      "timing_definition": "Full publication spans; nested serialization/fsync/replace components are NOT added again. Optimized includes checkpoint-store initialization."
+    },
+    "database": [
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 0,
+        "p95_ms": 0.1213099923916161,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          0.12390001211315393,
+          0.12019998393952847,
+          0.10629999451339245,
+          0.1029000268317759,
+          0.10229996405541897,
+          0.10170001769438386,
+          0.10260002454742789,
+          0.11329998960718513,
+          0.10559998918324709,
+          0.10130001464858651,
+          0.10179996024817228,
+          0.10150001617148519,
+          0.10130001464858651,
+          0.10149995796382427,
+          0.10210002074018121
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.004349974915385246,
+          "max": 0.12390001211315393,
+          "mean": 0.10588666579375665,
+          "mean_CI95": [
+            0.10184347247035239,
+            0.10992985911716091
+          ],
+          "median": 0.10229996405541897,
+          "min": 0.10130001464858651,
+          "n": 15,
+          "sd": 0.0073010619169051084
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 100,
+        "p95_ms": 0.2371100417803973,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          0.19179994706064463,
+          0.1832999987527728,
+          0.1781000173650682,
+          0.1784000196494162,
+          0.1773000112734735,
+          0.18470000941306353,
+          0.18239999189972878,
+          0.17590000061318278,
+          0.18960004672408104,
+          0.23570004850625992,
+          0.2307999529875815,
+          0.23100001271814108,
+          0.23150001652538776,
+          0.23279996821656823,
+          0.24040002608671784
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.05085000884719193,
+          "max": 0.24040002608671784,
+          "mean": 0.20291333785280585,
+          "mean_CI95": [
+            0.1882635415016734,
+            0.2175631342039383
+          ],
+          "median": 0.18960004672408104,
+          "min": 0.17590000061318278,
+          "n": 15,
+          "sd": 0.026454107353840788
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 150,
+        "p95_ms": 0.2794200205244124,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          0.271800032351166,
+          0.21959998412057757,
+          0.1900999923236668,
+          0.18759997328743339,
+          0.18510001245886087,
+          0.18319999799132347,
+          0.18239999189972878,
+          0.1841000048443675,
+          0.29719999292865396,
+          0.1973999897018075,
+          0.19019999308511615,
+          0.1900000497698784,
+          0.1916999462991953,
+          0.1968000433407724,
+          0.21039997227489948
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.01754998811520636,
+          "max": 0.29719999292865396,
+          "mean": 0.2051733317784965,
+          "mean_CI95": [
+            0.18628060667301427,
+            0.22406605688397874
+          ],
+          "median": 0.19019999308511615,
+          "min": 0.18239999189972878,
+          "n": 15,
+          "sd": 0.0341158447645175
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 0,
+        "p95_ms": 0.08956000674515961,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.08420000085607171,
+          0.076299998909235,
+          0.07539999205619097,
+          0.08299999171867967,
+          0.08249998791143298,
+          0.09950000094249845,
+          0.08530000923201442,
+          0.08249998791143298,
+          0.08229998638853431,
+          0.0838999985717237,
+          0.08160003926604986,
+          0.08289999095723033,
+          0.08129997877404094,
+          0.0811999780125916,
+          0.083099992480129
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.002049986505880952,
+          "max": 0.09950000094249845,
+          "mean": 0.0829999955991904,
+          "mean_CI95": [
+            0.08007137785765002,
+            0.08592861334073078
+          ],
+          "median": 0.08249998791143298,
+          "min": 0.07539999205619097,
+          "n": 15,
+          "sd": 0.005288398983586067
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 100,
+        "p95_ms": 0.10430000256747007,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.10280002607032657,
+          0.09409995982423425,
+          0.09049999061971903,
+          0.08920003892853856,
+          0.09159999899566174,
+          0.08979998528957367,
+          0.09079999290406704,
+          0.089599983766675,
+          0.08969998452812433,
+          0.09779998799785972,
+          0.09030004730448127,
+          0.10779994772747159,
+          0.09180000051856041,
+          0.08980004349723458,
+          0.09099999442696571
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.003149965777993202,
+          "max": 0.10779994772747159,
+          "mean": 0.09310666549329956,
+          "mean_CI95": [
+            0.09006515761428924,
+            0.09614817337230988
+          ],
+          "median": 0.09079999290406704,
+          "min": 0.08920003892853856,
+          "n": 15,
+          "sd": 0.0054922521801930545
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 200,
+        "offset": 150,
+        "p95_ms": 0.11530001647770399,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.09590003173798323,
+          0.09529996896162629,
+          0.09889999637380242,
+          0.0953000271692872,
+          0.09430001955479383,
+          0.15100004384294152,
+          0.10000000474974513,
+          0.09599997429177165,
+          0.09370001498609781,
+          0.09349995525553823,
+          0.09490002412348986,
+          0.09400001727044582,
+          0.09469996439293027,
+          0.09330001194030046,
+          0.0942000187933445
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0018499849829822779,
+          "max": 0.15100004384294152,
+          "mean": 0.09900000489627321,
+          "mean_CI95": [
+            0.09096503966802495,
+            0.10703497012452147
+          ],
+          "median": 0.09490002412348986,
+          "min": 0.09330001194030046,
+          "n": 15,
+          "sd": 0.01450926877328409
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 0,
+        "p95_ms": 2.7115500182844694,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          2.864500042051077,
+          2.377199998591095,
+          2.3164000012911856,
+          2.300599997397512,
+          2.293199999257922,
+          2.646000008098781,
+          2.5590999866835773,
+          2.3721999605186284,
+          2.310600015334785,
+          2.326799964066595,
+          2.3096000077202916,
+          2.307699993252754,
+          2.477400004863739,
+          2.3349999682977796,
+          2.2910000407136977
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.1186500012408942,
+          "max": 2.864500042051077,
+          "mean": 2.4058199992092946,
+          "mean_CI95": [
+            2.3142499069557787,
+            2.4973900914628104
+          ],
+          "median": 2.326799964066595,
+          "min": 2.2910000407136977,
+          "n": 15,
+          "sd": 0.16535417918545756
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 2500,
+        "p95_ms": 10.095560015179217,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          10.453399969264865,
+          8.659599989186972,
+          8.671200019307435,
+          8.607300056610256,
+          8.460300043225288,
+          8.441199955996126,
+          8.638200000859797,
+          8.617900020908564,
+          8.546500001102686,
+          8.511600026395172,
+          9.063199977390468,
+          8.663699962198734,
+          8.597100037150085,
+          9.942200034856796,
+          9.590100031346083
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.2953999792225659,
+          "max": 10.453399969264865,
+          "mean": 8.89756667505329,
+          "mean_CI95": [
+            8.560936117395867,
+            9.234197232710711
+          ],
+          "median": 8.638200000859797,
+          "min": 8.441199955996126,
+          "n": 15,
+          "sd": 0.6078760890191045
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 4950,
+        "p95_ms": 19.304020010167733,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          16.341099981218576,
+          18.679199973121285,
+          16.712200012989342,
+          15.653699985705316,
+          14.852599997539073,
+          19.263399997726083,
+          16.07380004134029,
+          16.22819999465719,
+          15.06479998352006,
+          14.541800017468631,
+          14.812299981713295,
+          19.39880003919825,
+          14.801000012084842,
+          17.597500002011657,
+          15.114300011191517
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 2.1961500169709325,
+          "max": 19.39880003919825,
+          "mean": 16.34231333543236,
+          "mean_CI95": [
+            15.418912629760419,
+            17.265714041104303
+          ],
+          "median": 16.07380004134029,
+          "min": 14.541800017468631,
+          "n": 15,
+          "sd": 1.6674458001301564
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 0,
+        "p95_ms": 0.05861999816261232,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.05849997978657484,
+          0.05069997860118747,
+          0.04810001701116562,
+          0.0475000124424696,
+          0.04650000482797623,
+          0.047399953473359346,
+          0.04710000939667225,
+          0.04710000939667225,
+          0.04700000863522291,
+          0.04710000939667225,
+          0.046600005589425564,
+          0.04669994814321399,
+          0.04610000178217888,
+          0.0589000410400331,
+          0.04919996717944741
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.001800013706088066,
+          "max": 0.0589000410400331,
+          "mean": 0.04896666311348478,
+          "mean_CI95": [
+            0.04668656127692265,
+            0.0512467649500469
+          ],
+          "median": 0.04710000939667225,
+          "min": 0.04610000178217888,
+          "n": 15,
+          "sd": 0.004117330870435023
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 2500,
+        "p95_ms": 0.15615999000146982,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.1689000055193901,
+          0.1419999753125012,
+          0.14050002209842205,
+          0.14899997040629387,
+          0.1506999833509326,
+          0.14350004494190216,
+          0.1398000167682767,
+          0.13940001372247934,
+          0.13810000382363796,
+          0.13990001752972603,
+          0.14049996389076114,
+          0.14680001186206937,
+          0.14099996769800782,
+          0.14110002666711807,
+          0.13990001752972603
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.005250010872259736,
+          "max": 0.1689000055193901,
+          "mean": 0.14407333607474962,
+          "mean_CI95": [
+            0.13975564391697554,
+            0.1483910282325237
+          ],
+          "median": 0.14099996769800782,
+          "min": 0.13810000382363796,
+          "n": 15,
+          "sd": 0.007796742638935207
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 5000,
+        "offset": 4950,
+        "p95_ms": 0.24150997633114457,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.23250002413988113,
+          0.23790000705048442,
+          0.23110001347959042,
+          0.2319000195711851,
+          0.23229996440932155,
+          0.24690001737326384,
+          0.23290002718567848,
+          0.2307999529875815,
+          0.22980000358074903,
+          0.23659999715164304,
+          0.23530004546046257,
+          0.23600005079060793,
+          0.235699990298599,
+          0.2391999587416649,
+          0.2346000401303172
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.004200031980872154,
+          "max": 0.24690001737326384,
+          "mean": 0.23490000749006867,
+          "mean_CI95": [
+            0.232516906419862,
+            0.23728310856027535
+          ],
+          "median": 0.2346000401303172,
+          "min": 0.22980000358074903,
+          "n": 15,
+          "sd": 0.004303323407047033
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 0,
+        "p95_ms": 28.284829959739,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          23.534499981906265,
+          29.38739996170625,
+          23.29959999769926,
+          23.930399969685823,
+          23.921700019855052,
+          23.03780004149303,
+          23.39000004576519,
+          23.472800035960972,
+          22.92630000738427,
+          24.406999989878386,
+          27.812299958895892,
+          23.710999987088144,
+          24.6284999884665,
+          23.73809996061027,
+          23.638600017875433
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.7372999389190227,
+          "max": 29.38739996170625,
+          "mean": 24.32239999761805,
+          "mean_CI95": [
+            23.315438528680716,
+            25.329361466555383
+          ],
+          "median": 23.710999987088144,
+          "min": 22.92630000738427,
+          "n": 15,
+          "sd": 1.818337003598705
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 25000,
+        "p95_ms": 350.67923000315193,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          246.01390003226697,
+          251.3345000334084,
+          413.81510003702715,
+          323.62099998863414,
+          261.13769999938086,
+          259.42850002320483,
+          250.17099996330217,
+          257.09379999898374,
+          262.2769000008702,
+          257.04290001885965,
+          273.26350001385435,
+          252.66629998805,
+          249.05470001976937,
+          268.1231999886222,
+          297.47150000184774
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 18.692949990509078,
+          "max": 413.81510003702715,
+          "mean": 274.83430000720546,
+          "mean_CI95": [
+            250.68790998662837,
+            298.98069002778254
+          ],
+          "median": 259.42850002320483,
+          "min": 246.01390003226697,
+          "n": 15,
+          "sd": 43.602735389743366
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 49950,
+        "p95_ms": 628.2855900062714,
+        "query_plan": [
+          [
+            7,
+            0,
+            216,
+            "SCAN rows"
+          ],
+          [
+            23,
+            0,
+            0,
+            "USE TEMP B-TREE FOR ORDER BY"
+          ]
+        ],
+        "samples_ms": [
+          617.1420000027865,
+          469.166100025177,
+          432.1843000361696,
+          466.78900002734736,
+          421.93110001971945,
+          439.3918000278063,
+          429.1756000020541,
+          458.3081000018865,
+          533.7638999917544,
+          462.3970999964513,
+          423.1895999982953,
+          654.2873000144027,
+          406.86280000954866,
+          442.6435999921523,
+          516.9059000327252
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 62.35605000983924,
+          "max": 654.2873000144027,
+          "mean": 478.27588001188514,
+          "mean_CI95": [
+            437.9255515606304,
+            518.6262084631398
+          ],
+          "median": 458.3081000018865,
+          "min": 406.86280000954866,
+          "n": 15,
+          "sd": 72.86326000905217
+        },
+        "synthetic": true,
+        "variant": "unindexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 0,
+        "p95_ms": 0.13749998179264358,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          0.08099997648969293,
+          0.05770003190264106,
+          0.0523999915458262,
+          0.06079999729990959,
+          0.053099996875971556,
+          0.05289999535307288,
+          0.056999968364834785,
+          0.052099989261478186,
+          0.05240004975348711,
+          0.05390000296756625,
+          0.05200004670768976,
+          0.053099996875971556,
+          0.05289999535307288,
+          0.19559997599571943,
+          0.11259998427703977
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.006599992047995329,
+          "max": 0.19559997599571943,
+          "mean": 0.06929999993493159,
+          "mean_CI95": [
+            0.0479607351189079,
+            0.09063926475095528
+          ],
+          "median": 0.053099996875971556,
+          "min": 0.05200004670768976,
+          "n": 15,
+          "sd": 0.03853372352520725
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 25000,
+        "p95_ms": 1.674059999641031,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          1.443499990273267,
+          1.094500010367483,
+          1.1119000264443457,
+          1.0047999676316977,
+          0.9632000001147389,
+          1.0325000039301813,
+          1.0600000387057662,
+          1.2123000342398882,
+          1.2157000019215047,
+          1.420699991285801,
+          1.5645999810658395,
+          1.6487999819219112,
+          1.7330000409856439,
+          1.5599000034853816,
+          1.4470000169239938
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.42619998566806316,
+          "max": 1.7330000409856439,
+          "mean": 1.3008266726198296,
+          "mean_CI95": [
+            1.1584333982499722,
+            1.4432199469896871
+          ],
+          "median": 1.2157000019215047,
+          "min": 0.9632000001147389,
+          "n": 15,
+          "sd": 0.2571289645506865
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      },
+      {
+        "cache_state": "warm connection/OS cache; no genuine cold-cache claim",
+        "hosted_calls": 0,
+        "measured_repetitions": 15,
+        "n": 50000,
+        "offset": 49950,
+        "p95_ms": 2.557730016997083,
+        "query_plan": [
+          [
+            8,
+            0,
+            62,
+            "SEARCH rows USING INDEX idx_retrieval (experiment=?)"
+          ]
+        ],
+        "samples_ms": [
+          2.216199995018542,
+          1.977300038561225,
+          1.9343000021763146,
+          1.890899962745607,
+          1.9990000291727483,
+          3.154900041408837,
+          2.137000032234937,
+          2.022499975282699,
+          1.9469999824650586,
+          1.9734000088647008,
+          1.9823000184260309,
+          2.0607999758794904,
+          2.3018000065349042,
+          2.2727999603375793,
+          2.0502000115811825
+        ],
+        "summary": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.20124998991377652,
+          "max": 3.154900041408837,
+          "mean": 2.1280266693793237,
+          "mean_CI95": [
+            1.9563011545831521,
+            2.299752184175495
+          ],
+          "median": 2.022499975282699,
+          "min": 1.890899962745607,
+          "n": 15,
+          "sd": 0.3100961334155561
+        },
+        "synthetic": true,
+        "variant": "indexed",
+        "warmup": 1
+      }
+    ],
+    "embedding_groups": [
+      {
+        "batch": 1,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 472483840.0,
+          "mean": 472483840.0,
+          "mean_CI95": [
+            472483840.0,
+            472483840.0
+          ],
+          "median": 472483840.0,
+          "min": 472483840.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2394947584.0,
+          "mean": 2394947584.0,
+          "mean_CI95": [
+            2394947584.0,
+            2394947584.0
+          ],
+          "median": 2394947584.0,
+          "min": 2394947584.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 24.006588109916756,
+          "max": 36.37265149076499,
+          "mean": 24.754714444393652,
+          "mean_CI95": [
+            7.978794802204398,
+            41.53063408658291
+          ],
+          "median": 32.60289481789529,
+          "min": 9.35412883388992,
+          "n": 5,
+          "sd": 13.510836801629027
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 6.449779699963983,
+          "max": 10.69046640000306,
+          "mean": 5.743255159992259,
+          "mean_CI95": [
+            0.8682101661236592,
+            10.618300153860858
+          ],
+          "median": 3.0672122999676503,
+          "min": 2.749318399990443,
+          "n": 5,
+          "sd": 3.926219171145347
+        }
+      },
+      {
+        "batch": 4,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 546227200.0,
+          "mean": 546227200.0,
+          "mean_CI95": [
+            546227200.0,
+            546227200.0
+          ],
+          "median": 546227200.0,
+          "min": 546227200.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2394947584.0,
+          "mean": 2394947584.0,
+          "mean_CI95": [
+            2394947584.0,
+            2394947584.0
+          ],
+          "median": 2394947584.0,
+          "min": 2394947584.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.770799197374096,
+          "max": 35.45017683207898,
+          "mean": 34.66071145859409,
+          "mean_CI95": [
+            33.57542166045882,
+            35.746001256729365
+          ],
+          "median": 34.953660359894776,
+          "min": 33.248162623206504,
+          "n": 5,
+          "sd": 0.8740607762690136
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.06356129999039695,
+          "max": 3.0076850000186823,
+          "mean": 2.886610360012855,
+          "mean_CI95": [
+            2.794314952513694,
+            2.9789057675120163
+          ],
+          "median": 2.8609306999715045,
+          "min": 2.820860400039237,
+          "n": 5,
+          "sd": 0.07433203155819865
+        }
+      },
+      {
+        "batch": 8,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 643707392.0,
+          "mean": 643707392.0,
+          "mean_CI95": [
+            643707392.0,
+            643707392.0
+          ],
+          "median": 643707392.0,
+          "min": 643707392.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": [
+            3055550464.0,
+            3055550464.0
+          ],
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.15521484115080142,
+          "max": 59.666009962453074,
+          "mean": 48.11495299287761,
+          "mean_CI95": [
+            39.891516538741755,
+            56.33838944701347
+          ],
+          "median": 46.04431028163541,
+          "min": 42.6794208705888,
+          "n": 5,
+          "sd": 6.622916075550375
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.007305899984203279,
+          "max": 2.3430496000219136,
+          "mean": 2.105995719996281,
+          "mean_CI95": [
+            1.7933935989565313,
+            2.4185978410360307
+          ],
+          "median": 2.171820999996271,
+          "min": 1.6759961000061594,
+          "n": 5,
+          "sd": 0.25176063853987163
+        }
+      },
+      {
+        "batch": 16,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 837636096.0,
+          "mean": 837636096.0,
+          "mean_CI95": [
+            837636096.0,
+            837636096.0
+          ],
+          "median": 837636096.0,
+          "min": 837636096.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1346371584.0,
+          "mean": 1346371584.0,
+          "mean_CI95": [
+            1346371584.0,
+            1346371584.0
+          ],
+          "median": 1346371584.0,
+          "min": 1346371584.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 1.0105400942883236,
+          "max": 48.9029694663582,
+          "mean": 47.40463101731833,
+          "mean_CI95": [
+            44.36417788973708,
+            50.44508414489958
+          ],
+          "median": 48.51576920169502,
+          "min": 43.097331055339446,
+          "n": 5,
+          "sd": 2.4486923450947127
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.04340530000627041,
+          "max": 2.320329300011508,
+          "mean": 2.1143216600059533,
+          "mean_CI95": [
+            1.9693765732038258,
+            2.259266746808081
+          ],
+          "median": 2.061185500002466,
+          "min": 2.044865600008052,
+          "n": 5,
+          "sd": 0.11673454896961687
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1226839552.0,
+          "mean": 1226839552.0,
+          "mean_CI95": [
+            1226839552.0,
+            1226839552.0
+          ],
+          "median": 1226839552.0,
+          "min": 1226839552.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2392850432.0,
+          "mean": 2392850432.0,
+          "mean_CI95": [
+            2392850432.0,
+            2392850432.0
+          ],
+          "median": 2392850432.0,
+          "min": 2392850432.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.2751069801097614,
+          "max": 47.88946116343376,
+          "mean": 46.49814710390269,
+          "mean_CI95": [
+            44.018436582568214,
+            48.977857625237164
+          ],
+          "median": 47.29420623683224,
+          "min": 42.97006511877945,
+          "n": 5,
+          "sd": 1.9970865909953999
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.012365199974738061,
+          "max": 2.3272015000111423,
+          "mean": 2.1539842600002883,
+          "mean_CI95": [
+            2.0325163072513295,
+            2.275452212749247
+          ],
+          "median": 2.1144239000277594,
+          "min": 2.088142099964898,
+          "n": 5,
+          "sd": 0.09782674936591425
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "GPU_batch",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1491809792.0,
+          "mean": 1491809792.0,
+          "mean_CI95": [
+            1491809792.0,
+            1491809792.0
+          ],
+          "median": 1491809792.0,
+          "min": 1491809792.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": [
+            3055550464.0,
+            3055550464.0
+          ],
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.28143394541902467,
+          "max": 48.70004009015559,
+          "mean": 48.45103071510609,
+          "mean_CI95": [
+            48.14958183457345,
+            48.75247959563873
+          ],
+          "median": 48.533216982886806,
+          "min": 48.094544641169456,
+          "n": 5,
+          "sd": 0.2427781436594194
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.011982499971054494,
+          "max": 2.079237899975851,
+          "mean": 2.063981139997486,
+          "mean_CI95": [
+            2.051108065271097,
+            2.076854214723875
+          ],
+          "median": 2.0604445000062697,
+          "min": 2.053386399988085,
+          "n": 5,
+          "sd": 0.010367599241833135
+        }
+      },
+      {
+        "batch": 16,
+        "device": "cpu",
+        "experiment": "matched_CPU_GPU",
+        "memory_allocated": {
+          "IQR": null,
+          "max": null,
+          "mean": null,
+          "mean_CI95": null,
+          "median": null,
+          "min": null,
+          "n": 0,
+          "sd": null
+        },
+        "memory_reserved": {
+          "IQR": null,
+          "max": null,
+          "mean": null,
+          "mean_CI95": null,
+          "median": null,
+          "min": null,
+          "n": 0,
+          "sd": null
+        },
+        "pairs": 20,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.06388793206274124,
+          "max": 1.2235310694352852,
+          "mean": 1.17366216822458,
+          "mean_CI95": [
+            1.1188661809462346,
+            1.2284581555029255
+          ],
+          "median": 1.1630321620841284,
+          "min": 1.1186600341084643,
+          "n": 5,
+          "sd": 0.044131091307805646
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.9159394000307657,
+          "max": 17.87853270000778,
+          "mean": 17.059974119986872,
+          "mean_CI95": [
+            16.263278697383498,
+            17.856669542590247
+          ],
+          "median": 17.196429000003263,
+          "min": 16.34613169997465,
+          "n": 5,
+          "sd": 0.6416352763355498
+        }
+      },
+      {
+        "batch": 16,
+        "device": "cuda",
+        "experiment": "matched_CPU_GPU",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 670926336.0,
+          "mean": 670926336.0,
+          "mean_CI95": [
+            670926336.0,
+            670926336.0
+          ],
+          "median": 670926336.0,
+          "min": 670926336.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 811597824.0,
+          "mean": 811597824.0,
+          "mean_CI95": [
+            811597824.0,
+            811597824.0
+          ],
+          "median": 811597824.0,
+          "min": 811597824.0,
+          "n": 5,
+          "sd": 0.0
+        },
+        "pairs": 20,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 1.551167157626196,
+          "max": 51.567949278874885,
+          "mean": 49.18908430198885,
+          "mean_CI95": [
+            47.248192354797034,
+            51.129976249180665
+          ],
+          "median": 49.14652150679593,
+          "min": 47.557754734907434,
+          "n": 5,
+          "sd": 1.5631378134499976
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.013010900001972914,
+          "max": 0.4205412999726832,
+          "mean": 0.40691800001077355,
+          "mean_CI95": [
+            0.3911017006980113,
+            0.4227342993235358
+          ],
+          "median": 0.40694640000583604,
+          "min": 0.3878378000226803,
+          "n": 5,
+          "sd": 0.01273798655324037
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_0",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 637989888.0,
+          "mean": 637989888.0,
+          "mean_CI95": null,
+          "median": 637989888.0,
+          "min": 637989888.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 105.1781849952181,
+          "mean": 105.1781849952181,
+          "mean_CI95": null,
+          "median": 105.1781849952181,
+          "min": 105.1781849952181,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.9507674999767914,
+          "mean": 0.9507674999767914,
+          "mean_CI95": null,
+          "median": 0.9507674999767914,
+          "min": 0.9507674999767914,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_0",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 765511680.0,
+          "mean": 765511680.0,
+          "mean_CI95": null,
+          "median": 765511680.0,
+          "min": 765511680.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 115.79429560440862,
+          "mean": 115.79429560440862,
+          "mean_CI95": null,
+          "median": 115.79429560440862,
+          "min": 115.79429560440862,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.8636003999854438,
+          "mean": 0.8636003999854438,
+          "mean_CI95": null,
+          "median": 0.8636003999854438,
+          "min": 0.8636003999854438,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_0",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1226839552.0,
+          "mean": 1226839552.0,
+          "mean_CI95": null,
+          "median": 1226839552.0,
+          "min": 1226839552.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 47.8396064292112,
+          "mean": 47.8396064292112,
+          "mean_CI95": null,
+          "median": 47.8396064292112,
+          "min": 47.8396064292112,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.0903182000038214,
+          "mean": 2.0903182000038214,
+          "mean_CI95": null,
+          "median": 2.0903182000038214,
+          "min": 2.0903182000038214,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_0",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1497576960.0,
+          "mean": 1497576960.0,
+          "mean_CI95": null,
+          "median": 1497576960.0,
+          "min": 1497576960.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 46.38683868078243,
+          "mean": 46.38683868078243,
+          "mean_CI95": null,
+          "median": 46.38683868078243,
+          "min": 46.38683868078243,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.155783900001552,
+          "mean": 2.155783900001552,
+          "mean_CI95": null,
+          "median": 2.155783900001552,
+          "min": 2.155783900001552,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_1",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 635483136.0,
+          "mean": 635483136.0,
+          "mean_CI95": null,
+          "median": 635483136.0,
+          "min": 635483136.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 129.44672141429135,
+          "mean": 129.44672141429135,
+          "mean_CI95": null,
+          "median": 129.44672141429135,
+          "min": 129.44672141429135,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.7725185999879614,
+          "mean": 0.7725185999879614,
+          "mean_CI95": null,
+          "median": 0.7725185999879614,
+          "min": 0.7725185999879614,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_1",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 764725248.0,
+          "mean": 764725248.0,
+          "mean_CI95": null,
+          "median": 764725248.0,
+          "min": 764725248.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 118.24617742451315,
+          "mean": 118.24617742451315,
+          "mean_CI95": null,
+          "median": 118.24617742451315,
+          "min": 118.24617742451315,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.8456933000124991,
+          "mean": 0.8456933000124991,
+          "mean_CI95": null,
+          "median": 0.8456933000124991,
+          "min": 0.8456933000124991,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_1",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1233655296.0,
+          "mean": 1233655296.0,
+          "mean_CI95": null,
+          "median": 1233655296.0,
+          "min": 1233655296.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 44.78824899597328,
+          "mean": 44.78824899597328,
+          "mean_CI95": null,
+          "median": 44.78824899597328,
+          "min": 44.78824899597328,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.2327285000355914,
+          "mean": 2.2327285000355914,
+          "mean_CI95": null,
+          "median": 2.2327285000355914,
+          "min": 2.2327285000355914,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_1",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1499411968.0,
+          "mean": 1499411968.0,
+          "mean_CI95": null,
+          "median": 1499411968.0,
+          "min": 1499411968.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 44.45836287493385,
+          "mean": 44.45836287493385,
+          "mean_CI95": null,
+          "median": 44.45836287493385,
+          "min": 44.45836287493385,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.2492956000496633,
+          "mean": 2.2492956000496633,
+          "mean_CI95": null,
+          "median": 2.2492956000496633,
+          "min": 2.2492956000496633,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_2",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 631944192.0,
+          "mean": 631944192.0,
+          "mean_CI95": null,
+          "median": 631944192.0,
+          "min": 631944192.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 101.94942595067859,
+          "mean": 101.94942595067859,
+          "mean_CI95": null,
+          "median": 101.94942595067859,
+          "min": 101.94942595067859,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.980878499976825,
+          "mean": 0.980878499976825,
+          "mean_CI95": null,
+          "median": 0.980878499976825,
+          "min": 0.980878499976825,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_2",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 764594176.0,
+          "mean": 764594176.0,
+          "mean_CI95": null,
+          "median": 764594176.0,
+          "min": 764594176.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 118.09493037439022,
+          "mean": 118.09493037439022,
+          "mean_CI95": null,
+          "median": 118.09493037439022,
+          "min": 118.09493037439022,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.846776399994269,
+          "mean": 0.846776399994269,
+          "mean_CI95": null,
+          "median": 0.846776399994269,
+          "min": 0.846776399994269,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_2",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1233655296.0,
+          "mean": 1233655296.0,
+          "mean_CI95": null,
+          "median": 1233655296.0,
+          "min": 1233655296.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 47.14107083299492,
+          "mean": 47.14107083299492,
+          "mean_CI95": null,
+          "median": 47.14107083299492,
+          "min": 47.14107083299492,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.1212924999999814,
+          "mean": 2.1212924999999814,
+          "mean_CI95": null,
+          "median": 2.1212924999999814,
+          "min": 2.1212924999999814,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_2",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1499411968.0,
+          "mean": 1499411968.0,
+          "mean_CI95": null,
+          "median": 1499411968.0,
+          "min": 1499411968.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 46.71603554918817,
+          "mean": 46.71603554918817,
+          "mean_CI95": null,
+          "median": 46.71603554918817,
+          "min": 46.71603554918817,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.1405926000443287,
+          "mean": 2.1405926000443287,
+          "mean_CI95": null,
+          "median": 2.1405926000443287,
+          "min": 2.1405926000443287,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_3",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 631960576.0,
+          "mean": 631960576.0,
+          "mean_CI95": null,
+          "median": 631960576.0,
+          "min": 631960576.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 101.04004560270985,
+          "mean": 101.04004560270985,
+          "mean_CI95": null,
+          "median": 101.04004560270985,
+          "min": 101.04004560270985,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.9897066000266932,
+          "mean": 0.9897066000266932,
+          "mean_CI95": null,
+          "median": 0.9897066000266932,
+          "min": 0.9897066000266932,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_3",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 762234880.0,
+          "mean": 762234880.0,
+          "mean_CI95": null,
+          "median": 762234880.0,
+          "min": 762234880.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 105.11275813448054,
+          "mean": 105.11275813448054,
+          "mean_CI95": null,
+          "median": 105.11275813448054,
+          "min": 105.11275813448054,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.9513593000010587,
+          "mean": 0.9513593000010587,
+          "mean_CI95": null,
+          "median": 0.9513593000010587,
+          "min": 0.9513593000010587,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_3",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1233524224.0,
+          "mean": 1233524224.0,
+          "mean_CI95": null,
+          "median": 1233524224.0,
+          "min": 1233524224.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 47.362126127759964,
+          "mean": 47.362126127759964,
+          "mean_CI95": null,
+          "median": 47.362126127759964,
+          "min": 47.362126127759964,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.1113916999893263,
+          "mean": 2.1113916999893263,
+          "mean_CI95": null,
+          "median": 2.1113916999893263,
+          "min": 2.1113916999893263,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_3",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1498494464.0,
+          "mean": 1498494464.0,
+          "mean_CI95": null,
+          "median": 1498494464.0,
+          "min": 1498494464.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 45.60742569100689,
+          "mean": 45.60742569100689,
+          "mean_CI95": null,
+          "median": 45.60742569100689,
+          "min": 45.60742569100689,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.1926254000281915,
+          "mean": 2.1926254000281915,
+          "mean_CI95": null,
+          "median": 2.1926254000281915,
+          "min": 2.1926254000281915,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_4",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 630256640.0,
+          "mean": 630256640.0,
+          "mean_CI95": null,
+          "median": 630256640.0,
+          "min": 630256640.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 105.11915571372398,
+          "mean": 105.11915571372398,
+          "mean_CI95": null,
+          "median": 105.11915571372398,
+          "min": 105.11915571372398,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.9513014000258408,
+          "mean": 0.9513014000258408,
+          "mean_CI95": null,
+          "median": 0.9513014000258408,
+          "min": 0.9513014000258408,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_4",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 765037056.0,
+          "mean": 765037056.0,
+          "mean_CI95": null,
+          "median": 765037056.0,
+          "min": 765037056.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp16",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 111.3549165171269,
+          "mean": 111.3549165171269,
+          "mean_CI95": null,
+          "median": 111.3549165171269,
+          "min": 111.3549165171269,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 0.8980294999782927,
+          "mean": 0.8980294999782927,
+          "mean_CI95": null,
+          "median": 0.8980294999782927,
+          "min": 0.8980294999782927,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 32,
+        "device": "cuda",
+        "experiment": "precision_pair_4",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1233524224.0,
+          "mean": 1233524224.0,
+          "mean_CI95": null,
+          "median": 1233524224.0,
+          "min": 1233524224.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 47.391599535620976,
+          "mean": 47.391599535620976,
+          "mean_CI95": null,
+          "median": 47.391599535620976,
+          "min": 47.391599535620976,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.1100786000024527,
+          "mean": 2.1100786000024527,
+          "mean_CI95": null,
+          "median": 2.1100786000024527,
+          "min": 2.1100786000024527,
+          "n": 1,
+          "sd": null
+        }
+      },
+      {
+        "batch": 64,
+        "device": "cuda",
+        "experiment": "precision_pair_4",
+        "memory_allocated": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 1498494464.0,
+          "mean": 1498494464.0,
+          "mean_CI95": null,
+          "median": 1498494464.0,
+          "min": 1498494464.0,
+          "n": 1,
+          "sd": null
+        },
+        "memory_reserved": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 3055550464.0,
+          "mean": 3055550464.0,
+          "mean_CI95": null,
+          "median": 3055550464.0,
+          "min": 3055550464.0,
+          "n": 1,
+          "sd": null
+        },
+        "pairs": 100,
+        "precision": "fp32",
+        "throughput": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 46.70790102506022,
+          "mean": 46.70790102506022,
+          "mean_CI95": null,
+          "median": 46.70790102506022,
+          "min": 46.70790102506022,
+          "n": 1,
+          "sd": null
+        },
+        "wall": {
+          "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+          "IQR": 0.0,
+          "max": 2.140965399972629,
+          "mean": 2.140965399972629,
+          "mean_CI95": null,
+          "median": 2.140965399972629,
+          "min": 2.140965399972629,
+          "n": 1,
+          "sd": null
+        }
+      }
+    ],
+    "historical_database": {
+      "after": {
+        "label": "after",
+        "pages": [
+          {
+            "median_ms": 7.981100003235042,
+            "offset": 0,
+            "records": 200,
+            "samples_ms": [
+              9.450300014577806,
+              6.519399990793318,
+              6.517099973279983,
+              9.00069996714592,
+              7.981100003235042
+            ]
+          },
+          {
+            "median_ms": 8.282699971459806,
+            "offset": 100,
+            "records": 200,
+            "samples_ms": [
+              8.282699971459806,
+              8.642999979201704,
+              8.06580000789836,
+              8.34739999845624,
+              6.861700036097318
+            ]
+          },
+          {
+            "median_ms": 24.27319996058941,
+            "offset": 100,
+            "records": 200,
+            "samples_ms": [
+              8.74160003149882,
+              8.964599983301014,
+              36.30099998554215,
+              24.27319996058941,
+              36.33760003140196
+            ]
+          },
+          {
+            "median_ms": 31.52269998099655,
+            "offset": 0,
+            "records": 10000,
+            "samples_ms": [
+              51.57030001282692,
+              33.572299988009036,
+              23.9280000096187,
+              31.52269998099655,
+              13.542100030463189
+            ]
+          },
+          {
+            "median_ms": 18.602099968120456,
+            "offset": 5000,
+            "records": 10000,
+            "samples_ms": [
+              19.045000022742897,
+              18.602099968120456,
+              19.20759998029098,
+              18.406999995931983,
+              18.117400002665818
+            ]
+          },
+          {
+            "median_ms": 24.66409996850416,
+            "offset": 9900,
+            "records": 10000,
+            "samples_ms": [
+              21.435100003145635,
+              23.077799996826798,
+              26.340400043409318,
+              24.66409996850416,
+              24.90289998240769
+            ]
+          },
+          {
+            "median_ms": 39.87259999848902,
+            "offset": 0,
+            "records": 50000,
+            "samples_ms": [
+              37.24769997643307,
+              39.87259999848902,
+              40.18880001967773,
+              42.271100042853504,
+              39.85399997327477
+            ]
+          },
+          {
+            "median_ms": 59.10699995001778,
+            "offset": 25000,
+            "records": 50000,
+            "samples_ms": [
+              59.10699995001778,
+              55.99119997350499,
+              59.13510004756972,
+              63.74630000209436,
+              55.29470002511516
+            ]
+          },
+          {
+            "median_ms": 71.98960002278909,
+            "offset": 49900,
+            "records": 50000,
+            "samples_ms": [
+              81.19240001542494,
+              71.98960002278909,
+              75.61990001704544,
+              71.06769998790696,
+              71.12999999662861
+            ]
+          }
+        ],
+        "query_plan": [
+          {
+            "detail": "SEARCH evaluations USING INTEGER PRIMARY KEY (rowid=?)",
+            "id": 3,
+            "notused": 91,
+            "parent": 0
+          },
+          {
+            "detail": "LIST SUBQUERY 1",
+            "id": 7,
+            "notused": 0,
+            "parent": 0
+          },
+          {
+            "detail": "SEARCH evaluations USING COVERING INDEX evaluations_page (experiment_id=?)",
+            "id": 15,
+            "notused": 55,
+            "parent": 7
+          },
+          {
+            "detail": "CREATE BLOOM FILTER",
+            "id": 30,
+            "notused": 0,
+            "parent": 7
+          },
+          {
+            "detail": "USE TEMP B-TREE FOR ORDER BY",
+            "id": 47,
+            "notused": 0,
+            "parent": 0
+          }
+        ]
+      },
+      "before": {
+        "label": "before",
+        "pages": [
+          {
+            "median_ms": 6.936499965377152,
+            "offset": 0,
+            "records": 200,
+            "samples_ms": [
+              6.246700009796768,
+              6.936499965377152,
+              6.097200035583228,
+              9.44230001186952,
+              8.308199991006404
+            ]
+          },
+          {
+            "median_ms": 7.0825000293552876,
+            "offset": 100,
+            "records": 200,
+            "samples_ms": [
+              8.065200003329664,
+              7.0825000293552876,
+              6.947600049898028,
+              6.89100002637133,
+              7.15319998562336
+            ]
+          },
+          {
+            "median_ms": 7.202900014817715,
+            "offset": 100,
+            "records": 200,
+            "samples_ms": [
+              8.23200005106628,
+              7.344599987845868,
+              7.202900014817715,
+              6.710299989208579,
+              6.509200029540807
+            ]
+          },
+          {
+            "median_ms": 12.26909999968484,
+            "offset": 0,
+            "records": 10000,
+            "samples_ms": [
+              13.280100014526397,
+              11.385700025130063,
+              12.088300019968301,
+              12.96999998157844,
+              12.26909999968484
+            ]
+          },
+          {
+            "median_ms": 36.84590000193566,
+            "offset": 5000,
+            "records": 10000,
+            "samples_ms": [
+              36.47430002456531,
+              36.84590000193566,
+              35.744399996474385,
+              39.327099977526814,
+              37.06230001989752
+            ]
+          },
+          {
+            "median_ms": 56.93950003478676,
+            "offset": 9900,
+            "records": 10000,
+            "samples_ms": [
+              58.587900013662875,
+              55.17960002180189,
+              64.57119999686256,
+              55.325500026810914,
+              56.93950003478676
+            ]
+          },
+          {
+            "median_ms": 32.31219999724999,
+            "offset": 0,
+            "records": 50000,
+            "samples_ms": [
+              32.86739997565746,
+              32.32300002127886,
+              30.84269998362288,
+              32.31219999724999,
+              32.13569999206811
+            ]
+          },
+          {
+            "median_ms": 124.58469998091459,
+            "offset": 25000,
+            "records": 50000,
+            "samples_ms": [
+              138.24939995538443,
+              268.83259997703135,
+              123.49920003907755,
+              124.58469998091459,
+              123.88669996289536
+            ]
+          },
+          {
+            "median_ms": 206.437399960123,
+            "offset": 49900,
+            "records": 50000,
+            "samples_ms": [
+              203.6705000209622,
+              211.2277999985963,
+              204.96539998566732,
+              206.437399960123,
+              217.0505999820307
+            ]
+          }
+        ],
+        "query_plan": [
+          {
+            "detail": "SEARCH evaluations USING INDEX evaluations_order (experiment_id=?)",
+            "id": 8,
+            "notused": 62,
+            "parent": 0
+          }
+        ]
+      }
+    },
+    "historical_deep_pagination_50000": {
+      "after": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 4.489900020416826,
+        "max": 81.19240001542494,
+        "mean": 74.19992000795901,
+        "mean_CI95": [
+          68.82221584171552,
+          79.5776241742025
+        ],
+        "median": 71.98960002278909,
+        "min": 71.06769998790696,
+        "n": 5,
+        "sd": 4.331046220252071
+      },
+      "before": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 6.2624000129289925,
+        "max": 217.0505999820307,
+        "mean": 208.6703399894759,
+        "mean_CI95": [
+          201.85586781314112,
+          215.4848121658107
+        ],
+        "median": 206.437399960123,
+        "min": 203.6705000209622,
+        "n": 5,
+        "sd": 5.488177305770997
+      },
+      "ratio_of_medians": 2.8676003185845316,
+      "scope": "Different historical before/after sessions, five samples each; covering index plus rowid-first payload selection; not a paired index-only causal estimate"
+    },
+    "matched_CPU_GPU_speedup": {
+      "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+      "IQR": 1.9647809621784802,
+      "max": 44.33922892249707,
+      "mean": 41.941538020235626,
+      "mean_CI95": [
+        39.967315633482706,
+        43.91576040698855
+      ],
+      "median": 41.806734402692996,
+      "min": 40.50022042146728,
+      "n": 5,
+      "paired_bootstrap_mean_CI95": [
+        40.790167871161216,
+        43.215838624402394
+      ],
+      "paired_difference_effect_dz": 26.17797073654346,
+      "sd": 1.5899811781680875
+    },
+    "precision_pairs": [
+      {
+        "batch": 32,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 637989888,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.9507674999767914,
+        "fp32_peak_allocated_bytes": 1226839552,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.0903182000038214,
+        "max_cosine_deviation": 0.00031888484954833984,
+        "mean_cosine_deviation": 9.86352562904358e-05,
+        "n_decisions": 200,
+        "pair": 0,
+        "speedup": 2.1985587433887326
+      },
+      {
+        "batch": 32,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 635483136,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.7725185999879614,
+        "fp32_peak_allocated_bytes": 1233655296,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.2327285000355914,
+        "max_cosine_deviation": 0.00031888484954833984,
+        "mean_cosine_deviation": 9.86352562904358e-05,
+        "n_decisions": 200,
+        "pair": 1,
+        "speedup": 2.8901938413785575
+      },
+      {
+        "batch": 32,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 631944192,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.980878499976825,
+        "fp32_peak_allocated_bytes": 1233655296,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.1212924999999814,
+        "max_cosine_deviation": 0.00031888484954833984,
+        "mean_cosine_deviation": 9.86352562904358e-05,
+        "n_decisions": 200,
+        "pair": 2,
+        "speedup": 2.1626455264847793
+      },
+      {
+        "batch": 32,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 631960576,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.9897066000266932,
+        "fp32_peak_allocated_bytes": 1233524224,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.1113916999893263,
+        "max_cosine_deviation": 0.00031888484954833984,
+        "mean_cosine_deviation": 9.86352562904358e-05,
+        "n_decisions": 200,
+        "pair": 3,
+        "speedup": 2.1333511365210462
+      },
+      {
+        "batch": 32,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 630256640,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.9513014000258408,
+        "fp32_peak_allocated_bytes": 1233524224,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.1100786000024527,
+        "max_cosine_deviation": 0.00031888484954833984,
+        "mean_cosine_deviation": 9.86352562904358e-05,
+        "n_decisions": 200,
+        "pair": 4,
+        "speedup": 2.2180968092185456
+      },
+      {
+        "batch": 64,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 765511680,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.8636003999854438,
+        "fp32_peak_allocated_bytes": 1497576960,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.155783900001552,
+        "max_cosine_deviation": 0.0004413127899169922,
+        "mean_cosine_deviation": 0.00010338753461837769,
+        "n_decisions": 200,
+        "pair": 0,
+        "speedup": 2.4962747817600457
+      },
+      {
+        "batch": 64,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 764725248,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.8456933000124991,
+        "fp32_peak_allocated_bytes": 1499411968,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.2492956000496633,
+        "max_cosine_deviation": 0.0004413127899169922,
+        "mean_cosine_deviation": 0.00010338753461837769,
+        "n_decisions": 200,
+        "pair": 1,
+        "speedup": 2.6597060660364926
+      },
+      {
+        "batch": 64,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 764594176,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.846776399994269,
+        "fp32_peak_allocated_bytes": 1499411968,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.1405926000443287,
+        "max_cosine_deviation": 0.0004413127899169922,
+        "mean_cosine_deviation": 0.00010338753461837769,
+        "n_decisions": 200,
+        "pair": 2,
+        "speedup": 2.5279313406216994
+      },
+      {
+        "batch": 64,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 762234880,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.9513593000010587,
+        "fp32_peak_allocated_bytes": 1498494464,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.1926254000281915,
+        "max_cosine_deviation": 0.0004413127899169922,
+        "mean_cosine_deviation": 0.00010338753461837769,
+        "n_decisions": 200,
+        "pair": 3,
+        "speedup": 2.3047290335268196
+      },
+      {
+        "batch": 64,
+        "changed_D02_decisions": 0,
+        "fp16_peak_allocated_bytes": 765037056,
+        "fp16_peak_reserved_bytes": 3055550464,
+        "fp16_seconds": 0.8980294999782927,
+        "fp32_peak_allocated_bytes": 1498494464,
+        "fp32_peak_reserved_bytes": 3055550464,
+        "fp32_seconds": 2.140965399972629,
+        "max_cosine_deviation": 0.0004413127899169922,
+        "mean_cosine_deviation": 0.00010338753461837769,
+        "n_decisions": 200,
+        "pair": 4,
+        "speedup": 2.384070233800093
+      }
+    ],
+    "tensor_scaling": [
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 32,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 6.2700011767447e-05
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00011830002767965198
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 7.890001870691776e-05
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 6.829999620094895e-05
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 6.400002166628838e-05
+          }
+        ],
+        "theoretical_output_bytes": 128,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 32,
+        "samples": [
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00026020000223070383
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0003336999798193574
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0002804999821819365
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00024720001965761185
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00021299999207258224
+          }
+        ],
+        "theoretical_output_bytes": 4096,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 128,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0004594000056385994
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0003599999472498894
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00041019998025149107
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0003779000253416598
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.000305800000205636
+          }
+        ],
+        "theoretical_output_bytes": 512,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 128,
+        "samples": [
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0006041000015102327
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0006916000274941325
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0008282000198960304
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.000985099992249161
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0007250000489875674
+          }
+        ],
+        "theoretical_output_bytes": 65536,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 512,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0007816000143066049
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0010887000244110823
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.001464200031477958
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0006278000073507428
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0006637000478804111
+          }
+        ],
+        "theoretical_output_bytes": 2048,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 512,
+        "samples": [
+          {
+            "max_deviation": 4.470348358154297e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00684799998998642
+          },
+          {
+            "max_deviation": 4.470348358154297e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.009213900018949062
+          },
+          {
+            "max_deviation": 4.470348358154297e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.008826899982523173
+          },
+          {
+            "max_deviation": 4.470348358154297e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.00834290002239868
+          },
+          {
+            "max_deviation": 4.470348358154297e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.009691100043710321
+          }
+        ],
+        "theoretical_output_bytes": 1048576,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 1024,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.001069999998435378
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0010958000202663243
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0012475000112317502
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.001595499983523041
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": null,
+            "seconds": 0.0016713000368326902
+          }
+        ],
+        "theoretical_output_bytes": 4096,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cpu",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 1024,
+        "samples": [
+          {
+            "max_deviation": 3.3527612686157227e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.03132070001447573
+          },
+          {
+            "max_deviation": 3.3527612686157227e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.028568700014147907
+          },
+          {
+            "max_deviation": 3.3527612686157227e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.03062480001244694
+          },
+          {
+            "max_deviation": 3.3527612686157227e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.03551099996548146
+          },
+          {
+            "max_deviation": 3.3527612686157227e-08,
+            "peak_allocated_bytes": null,
+            "seconds": 0.03393169998889789
+          }
+        ],
+        "theoretical_output_bytes": 4194304,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 32,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 9864704,
+            "seconds": 0.00037269998574629426
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 9864704,
+            "seconds": 0.0004579999949783087
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 9864704,
+            "seconds": 0.0003032999811694026
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 9864704,
+            "seconds": 0.00029739999445155263
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 9864704,
+            "seconds": 0.0005041999975219369
+          }
+        ],
+        "theoretical_output_bytes": 128,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 32,
+        "samples": [
+          {
+            "max_deviation": 1.4901161193847656e-08,
+            "peak_allocated_bytes": 9773568,
+            "seconds": 0.00042799999937415123
+          },
+          {
+            "max_deviation": 1.4901161193847656e-08,
+            "peak_allocated_bytes": 9773568,
+            "seconds": 0.0003150000120513141
+          },
+          {
+            "max_deviation": 1.4901161193847656e-08,
+            "peak_allocated_bytes": 9773568,
+            "seconds": 0.0004999000229872763
+          },
+          {
+            "max_deviation": 1.4901161193847656e-08,
+            "peak_allocated_bytes": 9773568,
+            "seconds": 0.000659200013615191
+          },
+          {
+            "max_deviation": 1.4901161193847656e-08,
+            "peak_allocated_bytes": 9773568,
+            "seconds": 0.0003053999971598387
+          }
+        ],
+        "theoretical_output_bytes": 4096,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 128,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 10749440,
+            "seconds": 0.00020949996542185545
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 10749440,
+            "seconds": 0.0004180999821983278
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 10749440,
+            "seconds": 0.0003616000176407397
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 10749440,
+            "seconds": 0.00029310001991689205
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 10749440,
+            "seconds": 0.00028709997422993183
+          }
+        ],
+        "theoretical_output_bytes": 512,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 128,
+        "samples": [
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": 10486272,
+            "seconds": 0.0005051000043749809
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": 10486272,
+            "seconds": 0.0005222000181674957
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": 10486272,
+            "seconds": 0.0003046999918296933
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": 10486272,
+            "seconds": 0.0003234000178053975
+          },
+          {
+            "max_deviation": 1.862645149230957e-08,
+            "peak_allocated_bytes": 10486272,
+            "seconds": 0.00032729998929426074
+          }
+        ],
+        "theoretical_output_bytes": 65536,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 512,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 15079424,
+            "seconds": 0.00029470003210008144
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 15079424,
+            "seconds": 0.0002258999738842249
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 15079424,
+            "seconds": 0.0004265999887138605
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 15079424,
+            "seconds": 0.0002552999649196863
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 15079424,
+            "seconds": 0.0002799999783746898
+          }
+        ],
+        "theoretical_output_bytes": 2048,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 512,
+        "samples": [
+          {
+            "max_deviation": 5.21540641784668e-08,
+            "peak_allocated_bytes": 14813184,
+            "seconds": 0.00024250004207715392
+          },
+          {
+            "max_deviation": 5.21540641784668e-08,
+            "peak_allocated_bytes": 14813184,
+            "seconds": 0.0002749999985098839
+          },
+          {
+            "max_deviation": 5.21540641784668e-08,
+            "peak_allocated_bytes": 14813184,
+            "seconds": 0.00030289997812360525
+          },
+          {
+            "max_deviation": 5.21540641784668e-08,
+            "peak_allocated_bytes": 14813184,
+            "seconds": 0.00029639998683705926
+          },
+          {
+            "max_deviation": 5.21540641784668e-08,
+            "peak_allocated_bytes": 14813184,
+            "seconds": 0.0003226000117138028
+          }
+        ],
+        "theoretical_output_bytes": 1048576,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "paired",
+        "n": 1024,
+        "samples": [
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 19673088,
+            "seconds": 0.00018049997743219137
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 19673088,
+            "seconds": 0.00033790001180022955
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 19673088,
+            "seconds": 0.000507800024934113
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 19673088,
+            "seconds": 0.00030529999639838934
+          },
+          {
+            "max_deviation": 0.0,
+            "peak_allocated_bytes": 19673088,
+            "seconds": 0.00025209999876096845
+          }
+        ],
+        "theoretical_output_bytes": 4096,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      },
+      {
+        "device": "cuda",
+        "dimension": 768,
+        "measured_repetitions": 5,
+        "method": "full_matrix",
+        "n": 1024,
+        "samples": [
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": 24907776,
+            "seconds": 0.0008359000203199685
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": 24907776,
+            "seconds": 0.0004661999992094934
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": 24907776,
+            "seconds": 0.0004518000059761107
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": 24907776,
+            "seconds": 0.0004491000436246395
+          },
+          {
+            "max_deviation": 2.9802322387695312e-08,
+            "peak_allocated_bytes": 24907776,
+            "seconds": 0.00046720000682398677
+          }
+        ],
+        "theoretical_output_bytes": 4194304,
+        "warmup_repetitions": 1,
+        "workload": "SYNTHETIC_NORMALIZED_TENSORS; no transformer encoding"
+      }
+    ]
+  },
+  "breakpoint": "NOT_ESTABLISHED",
+  "canonical_analysis_rows": 465,
+  "checkpoint_executions": 10,
+  "checkpoint_pairs": 5,
+  "controlled_alias_rows_excluded": 2,
+  "database_latency_observations": 270,
+  "diagnostic_resolved": 7,
+  "embedding_workload_observations": 60,
+  "frozen_input_artifacts": 31,
+  "hosted_successes": 617,
+  "human_annotations": 96,
+  "human_representative_results": {
+    "llama3-2-3b-q4km": {
+      "human_distribution": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.03125,
+        "max": 1.0,
+        "mean": 0.9479166666666666,
+        "mean_CI95": [
+          0.8541121455749076,
+          1.0417211877584256
+        ],
+        "median": 1.0,
+        "min": 0.625,
+        "n": 9,
+        "sd": 0.12203515118604147
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "judge_H_correlation": {
+        "pearson": 0.3348656859783433,
+        "spearman": 0.5949422064001083
+      },
+      "judge_MAE": {
+        "CI95": [
+          0.021524305555555553,
+          0.1305833333333332
+        ],
+        "mean": 0.06930555555555556,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 9,
+        "n_rows": 9,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "judge_RMSE": 0.1107824131148783,
+      "n": 9,
+      "paired_MAE_difference_J_minus_S": {
+        "CI95": [
+          -0.20796807236141626,
+          -0.009884886625740271
+        ],
+        "mean": -0.11750607205761805,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 9,
+        "n_rows": 9,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "per_stratum": {
+        "representative_sheshnag": {
+          "judge_MAE": {
+            "CI95": [
+              0.021524305555555553,
+              0.1305833333333332
+            ],
+            "mean": 0.06930555555555556,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 9,
+            "n_rows": 9,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 9,
+          "semantic_MAE": {
+            "CI95": [
+              0.13368985541164877,
+              0.23463504980835637
+            ],
+            "mean": 0.1868116276131736,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 9,
+            "n_rows": 9,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        }
+      },
+      "representative_mistake_examples_D02": {
+        "false_negative": [],
+        "false_positive": [
+          {
+            "D": 0.25108328461647034,
+            "H": 1.0,
+            "J": 1.0,
+            "S": 0.7489167153835297,
+            "case_id": "AUTHORED_V1_F07_B",
+            "review_id": "HV14D006"
+          },
+          {
+            "D": 0.20329537987709045,
+            "H": 1.0,
+            "J": 1.0,
+            "S": 0.7967046201229095,
+            "case_id": "AUTHORED_V1_F19_A",
+            "review_id": "HV14D017"
+          }
+        ]
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.5443340302419694,
+        "spearman": 0.223606797749979
+      },
+      "semantic_MAE": {
+        "CI95": [
+          0.13368985541164877,
+          0.23463504980835637
+        ],
+        "mean": 0.1868116276131736,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 9,
+        "n_rows": 9,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "semantic_RMSE": 0.2026400347292147,
+      "threshold_validation_families": [
+        "F07_offers",
+        "F12_funding",
+        "F18_closure",
+        "F19_printer",
+        "F22_boxes"
+      ],
+      "thresholds": [
+        {
+          "F1": 0.3333333333333333,
+          "FNR": 0.0,
+          "FPR": 1.0,
+          "delta": 0.0,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 1.0,
+          "n": 5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "tn": 0,
+          "tp": 1
+        },
+        {
+          "F1": 0.4,
+          "FNR": 0.0,
+          "FPR": 0.75,
+          "delta": 0.05,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.8,
+          "n": 5,
+          "precision": 0.25,
+          "recall": 1.0,
+          "tn": 1,
+          "tp": 1
+        },
+        {
+          "F1": 0.4,
+          "FNR": 0.0,
+          "FPR": 0.75,
+          "delta": 0.1,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.8,
+          "n": 5,
+          "precision": 0.25,
+          "recall": 1.0,
+          "tn": 1,
+          "tp": 1
+        },
+        {
+          "F1": 0.5,
+          "FNR": 0.0,
+          "FPR": 0.5,
+          "delta": 0.15000000000000002,
+          "fn": 0,
+          "fp": 2,
+          "fraction_flagged": 0.6,
+          "n": 5,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "tn": 2,
+          "tp": 1
+        },
+        {
+          "F1": 0.5,
+          "FNR": 0.0,
+          "FPR": 0.5,
+          "delta": 0.2,
+          "fn": 0,
+          "fp": 2,
+          "fraction_flagged": 0.6,
+          "n": 5,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "tn": 2,
+          "tp": 1
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.25,
+          "delta": 0.25,
+          "fn": 1,
+          "fp": 1,
+          "fraction_flagged": 0.2,
+          "n": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tn": 3,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.30000000000000004,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.35000000000000003,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.4,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.45,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.5,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.55,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.6000000000000001,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.65,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.7000000000000001,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.75,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.8,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.8500000000000001,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.9,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.9500000000000001,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 1.0,
+          "fn": 1,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 5,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 4,
+          "tp": 0
+        }
+      ]
+    },
+    "openai/gpt-oss-120b": {
+      "human_distribution": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.3671875,
+        "max": 1.0,
+        "mean": 0.7692307692307693,
+        "mean_CI95": [
+          0.6494824640282715,
+          0.8889790744332671
+        ],
+        "median": 0.9375,
+        "min": 0.15625,
+        "n": 26,
+        "sd": 0.29647366597285607
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "judge_H_correlation": {
+        "pearson": 0.9703818159476727,
+        "spearman": 0.934684199436002
+      },
+      "judge_MAE": {
+        "CI95": [
+          0.04794323553948832,
+          0.11791666666666666
+        ],
+        "mean": 0.07625000000000001,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "judge_RMSE": 0.12357748270121556,
+      "n": 26,
+      "paired_MAE_difference_J_minus_S": {
+        "CI95": [
+          -0.1649853077890544,
+          -0.06366672240383929
+        ],
+        "mean": -0.12023370719872989,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "per_stratum": {
+        "representative_controlled:appropriate_uncertainty": {
+          "judge_MAE": {
+            "CI95": null,
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 1,
+            "n_rows": 1,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 1,
+          "semantic_MAE": {
+            "CI95": null,
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 1,
+            "n_rows": 1,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:contradictory": {
+          "judge_MAE": {
+            "CI95": [
+              0.10625,
+              0.2125
+            ],
+            "mean": 0.14583333333333334,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.5055333524942398,
+              0.66434645652771
+            ],
+            "mean": 0.5855314582586288,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_concise": {
+          "judge_MAE": {
+            "CI95": [
+              0.012499999999999956,
+              0.03249999999999997
+            ],
+            "mean": 0.02124999999999999,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.17176344990730286,
+              0.2920270264148712
+            ],
+            "mean": 0.23221437136332193,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_paraphrase": {
+          "judge_MAE": {
+            "CI95": [
+              0.009374999999999994,
+              0.05249999999999999
+            ],
+            "mean": 0.030624999999999986,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 4,
+          "semantic_MAE": {
+            "CI95": [
+              0.05413836985826492,
+              0.1750703677535057
+            ],
+            "mean": 0.11117731034755707,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_verbose": {
+          "judge_MAE": {
+            "CI95": [
+              0.0,
+              0.020000000000000018
+            ],
+            "mean": 0.006666666666666672,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.024505615234375,
+              0.036784827709198
+            ],
+            "mean": 0.028872241576512653,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:partially_correct": {
+          "judge_MAE": {
+            "CI95": [
+              0.05625000000000002,
+              0.425
+            ],
+            "mean": 0.21458333333333335,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.06863664090633392,
+              0.28052401542663574
+            ],
+            "mean": 0.17830733954906464,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:plausible_incorrect_reasoning": {
+          "judge_MAE": {
+            "CI95": [
+              0.11875,
+              0.125
+            ],
+            "mean": 0.121875,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 2,
+            "n_rows": 2,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 2,
+          "semantic_MAE": {
+            "CI95": [
+              0.521365761756897,
+              0.6135683953762054
+            ],
+            "mean": 0.5674670785665512,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 2,
+            "n_rows": 2,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:reference_equivalent": {
+          "judge_MAE": {
+            "CI95": [
+              0.0,
+              0.02250000000000002
+            ],
+            "mean": 0.007500000000000007,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 4,
+          "semantic_MAE": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:unsupported_addition": {
+          "judge_MAE": {
+            "CI95": [
+              0.028750000000000053,
+              0.20125000000000004
+            ],
+            "mean": 0.14041666666666672,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.14175239205360413,
+              0.16650259494781494
+            ],
+            "mean": 0.15138558546702066,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        }
+      },
+      "representative_mistake_examples_D02": {
+        "false_negative": [],
+        "false_positive": [
+          {
+            "D": 0.78309645652771,
+            "H": 0.21875,
+            "J": 0.1,
+            "S": 0.88309645652771,
+            "case_id": "AUTHORED_V1_F07_B",
+            "review_id": "HV14D002"
+          },
+          {
+            "D": 0.20426344990730283,
+            "H": 0.9375,
+            "J": 0.97,
+            "S": 0.7657365500926971,
+            "case_id": "AUTHORED_V1_F13_B",
+            "review_id": "HV14D003"
+          },
+          {
+            "D": 0.33300239205360416,
+            "H": 0.78125,
+            "J": 0.59,
+            "S": 0.9230023920536041,
+            "case_id": "AUTHORED_V1_F16_B",
+            "review_id": "HV14D011"
+          },
+          {
+            "D": 0.7992145657539368,
+            "H": 0.3125,
+            "J": 0.1,
+            "S": 0.8992145657539368,
+            "case_id": "AUTHORED_V1_F20_B",
+            "review_id": "HV14D013"
+          },
+          {
+            "D": 0.7323183953762055,
+            "H": 0.21875,
+            "J": 0.1,
+            "S": 0.8323183953762054,
+            "case_id": "AUTHORED_V1_F13_B",
+            "review_id": "HV14D022"
+          }
+        ]
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.40521751391285055,
+        "spearman": 0.5869492877899907
+      },
+      "semantic_MAE": {
+        "CI95": [
+          0.1440687398951162,
+          0.23659532784387982
+        ],
+        "mean": 0.19648370719872987,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "semantic_RMSE": 0.2849324667846393,
+      "threshold_validation_families": [
+        "F07_offers",
+        "F13_loading",
+        "F16_transit",
+        "F19_printer",
+        "F20_plan"
+      ],
+      "thresholds": [
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.8125,
+          "delta": 0.0,
+          "fn": 0,
+          "fp": 13,
+          "fraction_flagged": 0.8125,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 3,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.6875,
+          "delta": 0.05,
+          "fn": 0,
+          "fp": 11,
+          "fraction_flagged": 0.6875,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 5,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.625,
+          "delta": 0.1,
+          "fn": 0,
+          "fp": 10,
+          "fraction_flagged": 0.625,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 6,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.4375,
+          "delta": 0.15000000000000002,
+          "fn": 0,
+          "fp": 7,
+          "fraction_flagged": 0.4375,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 9,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.375,
+          "delta": 0.2,
+          "fn": 0,
+          "fp": 6,
+          "fraction_flagged": 0.375,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 10,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.3125,
+          "delta": 0.25,
+          "fn": 0,
+          "fp": 5,
+          "fraction_flagged": 0.3125,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 11,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.3125,
+          "delta": 0.30000000000000004,
+          "fn": 0,
+          "fp": 5,
+          "fraction_flagged": 0.3125,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 11,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.35000000000000003,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.4,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.45,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.5,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.55,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.25,
+          "delta": 0.6000000000000001,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 12,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.1875,
+          "delta": 0.65,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.1875,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 13,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.1875,
+          "delta": 0.7000000000000001,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.1875,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 13,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": null,
+          "FPR": 0.125,
+          "delta": 0.75,
+          "fn": 0,
+          "fp": 2,
+          "fraction_flagged": 0.125,
+          "n": 16,
+          "precision": 0.0,
+          "recall": null,
+          "tn": 14,
+          "tp": 0
+        },
+        {
+          "F1": null,
+          "FNR": null,
+          "FPR": 0.0,
+          "delta": 0.8,
+          "fn": 0,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": null,
+          "tn": 16,
+          "tp": 0
+        },
+        {
+          "F1": null,
+          "FNR": null,
+          "FPR": 0.0,
+          "delta": 0.8500000000000001,
+          "fn": 0,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": null,
+          "tn": 16,
+          "tp": 0
+        },
+        {
+          "F1": null,
+          "FNR": null,
+          "FPR": 0.0,
+          "delta": 0.9,
+          "fn": 0,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": null,
+          "tn": 16,
+          "tp": 0
+        },
+        {
+          "F1": null,
+          "FNR": null,
+          "FPR": 0.0,
+          "delta": 0.9500000000000001,
+          "fn": 0,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": null,
+          "tn": 16,
+          "tp": 0
+        },
+        {
+          "F1": null,
+          "FNR": null,
+          "FPR": 0.0,
+          "delta": 1.0,
+          "fn": 0,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": null,
+          "tn": 16,
+          "tp": 0
+        }
+      ]
+    },
+    "qwen/qwen3.8-27b": {
+      "human_distribution": {
+        "CI_method": "Student-t mean interval; small serial within-session samples, independence/normality not guaranteed",
+        "IQR": 0.3671875,
+        "max": 1.0,
+        "mean": 0.7692307692307693,
+        "mean_CI95": [
+          0.6494824640282715,
+          0.8889790744332671
+        ],
+        "median": 0.9375,
+        "min": 0.15625,
+        "n": 26,
+        "sd": 0.29647366597285607
+      },
+      "interpretation": "Representative-stratum sample only, reference-supported subset; category-balanced selection is not a population error-rate estimate. All thresholds exploratory; no optimized cutoff claimed.",
+      "judge_H_correlation": {
+        "pearson": 0.970726126607324,
+        "spearman": 0.9668230606498823
+      },
+      "judge_MAE": {
+        "CI95": [
+          0.09999289772727273,
+          0.16119921875
+        ],
+        "mean": 0.12788461538461537,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "judge_RMSE": 0.17419112513823165,
+      "n": 26,
+      "paired_MAE_difference_J_minus_S": {
+        "CI95": [
+          -0.11254741784081577,
+          -0.01598768474703486
+        ],
+        "mean": -0.06859909181411449,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "per_stratum": {
+        "representative_controlled:appropriate_uncertainty": {
+          "judge_MAE": {
+            "CI95": null,
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 1,
+            "n_rows": 1,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 1,
+          "semantic_MAE": {
+            "CI95": null,
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 1,
+            "n_rows": 1,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:contradictory": {
+          "judge_MAE": {
+            "CI95": [
+              0.15625,
+              0.3125
+            ],
+            "mean": 0.22916666666666666,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.5055333524942398,
+              0.66434645652771
+            ],
+            "mean": 0.5855314582586288,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_concise": {
+          "judge_MAE": {
+            "CI95": [
+              0.03749999999999998,
+              0.23750000000000004
+            ],
+            "mean": 0.13125,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.17176344990730286,
+              0.2920270264148712
+            ],
+            "mean": 0.23221437136332193,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_paraphrase": {
+          "judge_MAE": {
+            "CI95": [
+              0.015625,
+              0.11249999999999996
+            ],
+            "mean": 0.05937499999999998,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 4,
+          "semantic_MAE": {
+            "CI95": [
+              0.05413836985826492,
+              0.1750703677535057
+            ],
+            "mean": 0.11117731034755707,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:correct_verbose": {
+          "judge_MAE": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.024505615234375,
+              0.036784827709198
+            ],
+            "mean": 0.028872241576512653,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:partially_correct": {
+          "judge_MAE": {
+            "CI95": [
+              0.15625,
+              0.325
+            ],
+            "mean": 0.23125000000000004,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.06863664090633392,
+              0.28052401542663574
+            ],
+            "mean": 0.17830733954906464,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:plausible_incorrect_reasoning": {
+          "judge_MAE": {
+            "CI95": [
+              0.21875,
+              0.25
+            ],
+            "mean": 0.234375,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 2,
+            "n_rows": 2,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 2,
+          "semantic_MAE": {
+            "CI95": [
+              0.521365761756897,
+              0.6135683953762054
+            ],
+            "mean": 0.5674670785665512,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 2,
+            "n_rows": 2,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:reference_equivalent": {
+          "judge_MAE": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 4,
+          "semantic_MAE": {
+            "CI95": [
+              0.0,
+              0.0
+            ],
+            "mean": 0.0,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 4,
+            "n_rows": 4,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        },
+        "representative_controlled:unsupported_addition": {
+          "judge_MAE": {
+            "CI95": [
+              0.28125,
+              0.28125
+            ],
+            "mean": 0.28125,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          },
+          "n": 3,
+          "semantic_MAE": {
+            "CI95": [
+              0.14175239205360413,
+              0.16650259494781494
+            ],
+            "mean": 0.15138558546702066,
+            "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+            "n_families": 3,
+            "n_rows": 3,
+            "resamples": 2000,
+            "seed": 1435
+          }
+        }
+      },
+      "representative_mistake_examples_D02": {
+        "false_negative": [],
+        "false_positive": [
+          {
+            "D": 0.88309645652771,
+            "H": 0.21875,
+            "J": 0.0,
+            "S": 0.88309645652771,
+            "case_id": "AUTHORED_V1_F07_B",
+            "review_id": "HV14D002"
+          },
+          {
+            "D": 0.22488664090633392,
+            "H": 0.65625,
+            "J": 0.5,
+            "S": 0.7248866409063339,
+            "case_id": "AUTHORED_V1_F13_B",
+            "review_id": "HV14D016"
+          },
+          {
+            "D": 0.8323183953762054,
+            "H": 0.21875,
+            "J": 0.0,
+            "S": 0.8323183953762054,
+            "case_id": "AUTHORED_V1_F13_B",
+            "review_id": "HV14D022"
+          },
+          {
+            "D": 0.6617833524942398,
+            "H": 0.15625,
+            "J": 0.0,
+            "S": 0.6617833524942398,
+            "case_id": "AUTHORED_V1_F13_B",
+            "review_id": "HV14D044"
+          }
+        ]
+      },
+      "semantic_H_correlation": {
+        "pearson": 0.40521751391285055,
+        "spearman": 0.5869492877899907
+      },
+      "semantic_MAE": {
+        "CI95": [
+          0.1440687398951162,
+          0.23659532784387982
+        ],
+        "mean": 0.19648370719872987,
+        "method": "narrative-family cluster percentile bootstrap; row-weighted sample estimand; not new runs or population accuracy",
+        "n_families": 10,
+        "n_rows": 26,
+        "resamples": 2000,
+        "seed": 1435
+      },
+      "semantic_RMSE": 0.2849324667846393,
+      "threshold_validation_families": [
+        "F07_offers",
+        "F13_loading",
+        "F16_transit",
+        "F19_printer",
+        "F20_plan"
+      ],
+      "thresholds": [
+        {
+          "F1": 0.375,
+          "FNR": 0.0,
+          "FPR": 0.7692307692307693,
+          "delta": 0.0,
+          "fn": 0,
+          "fp": 10,
+          "fraction_flagged": 0.8125,
+          "n": 16,
+          "precision": 0.23076923076923078,
+          "recall": 1.0,
+          "tn": 3,
+          "tp": 3
+        },
+        {
+          "F1": 0.46153846153846156,
+          "FNR": 0.0,
+          "FPR": 0.5384615384615384,
+          "delta": 0.05,
+          "fn": 0,
+          "fp": 7,
+          "fraction_flagged": 0.625,
+          "n": 16,
+          "precision": 0.3,
+          "recall": 1.0,
+          "tn": 6,
+          "tp": 3
+        },
+        {
+          "F1": 0.5,
+          "FNR": 0.0,
+          "FPR": 0.46153846153846156,
+          "delta": 0.1,
+          "fn": 0,
+          "fp": 6,
+          "fraction_flagged": 0.5625,
+          "n": 16,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "tn": 7,
+          "tp": 3
+        },
+        {
+          "F1": 0.5454545454545454,
+          "FNR": 0.0,
+          "FPR": 0.38461538461538464,
+          "delta": 0.15000000000000002,
+          "fn": 0,
+          "fp": 5,
+          "fraction_flagged": 0.5,
+          "n": 16,
+          "precision": 0.375,
+          "recall": 1.0,
+          "tn": 8,
+          "tp": 3
+        },
+        {
+          "F1": 0.6,
+          "FNR": 0.0,
+          "FPR": 0.3076923076923077,
+          "delta": 0.2,
+          "fn": 0,
+          "fp": 4,
+          "fraction_flagged": 0.4375,
+          "n": 16,
+          "precision": 0.42857142857142855,
+          "recall": 1.0,
+          "tn": 9,
+          "tp": 3
+        },
+        {
+          "F1": 0.6666666666666666,
+          "FNR": 0.0,
+          "FPR": 0.23076923076923078,
+          "delta": 0.25,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.375,
+          "n": 16,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tn": 10,
+          "tp": 3
+        },
+        {
+          "F1": 0.6666666666666666,
+          "FNR": 0.0,
+          "FPR": 0.23076923076923078,
+          "delta": 0.30000000000000004,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.375,
+          "n": 16,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tn": 10,
+          "tp": 3
+        },
+        {
+          "F1": 0.6666666666666666,
+          "FNR": 0.0,
+          "FPR": 0.23076923076923078,
+          "delta": 0.35000000000000003,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.375,
+          "n": 16,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tn": 10,
+          "tp": 3
+        },
+        {
+          "F1": 0.6666666666666666,
+          "FNR": 0.0,
+          "FPR": 0.23076923076923078,
+          "delta": 0.4,
+          "fn": 0,
+          "fp": 3,
+          "fraction_flagged": 0.375,
+          "n": 16,
+          "precision": 0.5,
+          "recall": 1.0,
+          "tn": 10,
+          "tp": 3
+        },
+        {
+          "F1": 0.2857142857142857,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.23076923076923078,
+          "delta": 0.45,
+          "fn": 2,
+          "fp": 3,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "tn": 10,
+          "tp": 1
+        },
+        {
+          "F1": 0.2857142857142857,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.23076923076923078,
+          "delta": 0.5,
+          "fn": 2,
+          "fp": 3,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "tn": 10,
+          "tp": 1
+        },
+        {
+          "F1": 0.2857142857142857,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.23076923076923078,
+          "delta": 0.55,
+          "fn": 2,
+          "fp": 3,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "tn": 10,
+          "tp": 1
+        },
+        {
+          "F1": 0.2857142857142857,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.23076923076923078,
+          "delta": 0.6000000000000001,
+          "fn": 2,
+          "fp": 3,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "tn": 10,
+          "tp": 1
+        },
+        {
+          "F1": 0.2857142857142857,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.23076923076923078,
+          "delta": 0.65,
+          "fn": 2,
+          "fp": 3,
+          "fraction_flagged": 0.25,
+          "n": 16,
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "tn": 10,
+          "tp": 1
+        },
+        {
+          "F1": 0.3333333333333333,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.15384615384615385,
+          "delta": 0.7000000000000001,
+          "fn": 2,
+          "fp": 2,
+          "fraction_flagged": 0.1875,
+          "n": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "tn": 11,
+          "tp": 1
+        },
+        {
+          "F1": 0.3333333333333333,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.15384615384615385,
+          "delta": 0.75,
+          "fn": 2,
+          "fp": 2,
+          "fraction_flagged": 0.1875,
+          "n": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "tn": 11,
+          "tp": 1
+        },
+        {
+          "F1": 0.3333333333333333,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.15384615384615385,
+          "delta": 0.8,
+          "fn": 2,
+          "fp": 2,
+          "fraction_flagged": 0.1875,
+          "n": 16,
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "tn": 11,
+          "tp": 1
+        },
+        {
+          "F1": 0.4,
+          "FNR": 0.6666666666666666,
+          "FPR": 0.07692307692307693,
+          "delta": 0.8500000000000001,
+          "fn": 2,
+          "fp": 1,
+          "fraction_flagged": 0.125,
+          "n": 16,
+          "precision": 0.5,
+          "recall": 0.3333333333333333,
+          "tn": 12,
+          "tp": 1
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.9,
+          "fn": 3,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 13,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 0.9500000000000001,
+          "fn": 3,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 13,
+          "tp": 0
+        },
+        {
+          "F1": 0.0,
+          "FNR": 1.0,
+          "FPR": 0.0,
+          "delta": 1.0,
+          "fn": 3,
+          "fp": 0,
+          "fraction_flagged": 0.0,
+          "n": 16,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 13,
+          "tp": 0
+        }
+      ]
+    }
+  },
+  "human_reviewed_items": 48,
+  "judge_evaluations": 467,
+  "new_hosted_calls": 0,
+  "pending_adjudication": [
+    "HV14D009",
+    "HV14D024",
+    "HV14D025",
+    "HV14D029",
+    "HV14D036",
+    "HV14D045"
+  ],
+  "representative_resolved": 35,
+  "reviewer_agreement": {
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        18
+      ]
+    ],
+    "exact_overall_score_agreement": 0.5625,
+    "kappa_undefined_reason": null,
+    "mean_absolute_H_difference": 0.08984375,
+    "n_pairs": 48,
+    "quadratic_weighted_kappa": 0.88
+  },
+  "status": "PASS",
+  "tensor_kernel_observations": 80
+}

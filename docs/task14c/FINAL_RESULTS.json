@@ -1,0 +1,85 @@
+{
+  "task": "TASK14C",
+  "status": "FROZEN_FINAL_RELEASE",
+  "date": "2026-12-01",
+  "timezone": "Asia/Calcutta",
+  "actual_successful_hosted_completions": 617,
+  "actual_hosted_candidate_generations": 150,
+  "actual_hosted_judge_evaluations": 467,
+  "accounting": {
+    "original_groq": {
+      "candidate_generations": 100,
+      "judge_evaluations": 200,
+      "total": 300
+    },
+    "controlled_groq": {
+      "constructed_inputs": 109,
+      "unique_case_answer_groups": 108,
+      "hosted_candidate_generations": 0,
+      "judge_evaluations": 217,
+      "total": 217
+    },
+    "sheshnag": {
+      "candidate_generations": 50,
+      "judge_evaluations": 50,
+      "total": 100,
+      "unique_cases": 50,
+      "semantic_comparisons": 50,
+      "merged_records": 50,
+      "reported_successful_tokens": 53930,
+      "remote_batches_including_one_historical_failure": 23
+    }
+  },
+  "distinct_merged_evaluations": 467,
+  "actual_local_semantic_comparisons": {
+    "original": 100,
+    "controlled": 109,
+    "sheshnag": 50,
+    "total": 259,
+    "not_hosted_LLM_completions": true
+  },
+  "historical_non_successes": {
+    "groq_controlled_unknown_outcomes": 1,
+    "unknown_automatically_retried": false,
+    "sheshnag_historical_gemma_failures": 1,
+    "failed_call_token_usage": "UNREPORTED",
+    "note": "617 counts successful persisted completion identities; not all network attempts or provider responses. Preserve historical rejection/malformed/unknown ledgers."
+  },
+  "simulation": {
+    "largest_fully_completed_pipeline_completions": 9999,
+    "synthetic_database_records": 50000,
+    "hosted_inference_calls": 0,
+    "largest_49998_plan": "BOUNDED_PARTIAL; not a completed 50000 inference experiment"
+  },
+  "science": {
+    "original_actual_inference_target": 50000,
+    "target_achieved": false,
+    "independent_human_annotations": 0,
+    "reference_answers": "UNREVIEWED",
+    "same_model_sheshnag_candidate_and_judge": true,
+    "scientifically_validated_breakpoint": "NOT_ESTABLISHED",
+    "validated_judge_error_E": null,
+    "source_groups": 25,
+    "unique_narrative_question_pairs": 50
+  },
+  "freeze": {
+    "additional_hosted_calls": 0,
+    "additional_semantic_encodings": 0,
+    "stages_C_D_E": "DEFERRED_FUTURE_WORK",
+    "TASK15A": "NOT_STARTED_REQUIRES_PROJECT_MANAGER_APPROVAL",
+    "model_downloads": 0,
+    "dependency_reinstalls": 0,
+    "benchmark_reruns": 0
+  },
+  "verification": {
+    "backend_tests_passed": 497,
+    "prior_493_passing_ids_retained": true,
+    "existing_CUDA_skip": 1,
+    "tested_core_sources_unchanged_except_focused_release_fix": true,
+    "frontend_tests_passed": 15,
+    "frontend_typecheck": "PASS_PRIOR_UNCHANGED_SOURCE",
+    "frontend_build": "PASS_HASH_VERIFIED",
+    "frontend_source_files_unchanged": 16,
+    "major_application_changes": 0
+  }
+}
