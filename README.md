@@ -163,7 +163,6 @@ The matched CPU/GPU experiment achieves a mean local speedup of **41.94×** over
 | FP16, batch 32 | 2.32× mean paired speedup |
 | FP16, batch 64 | 2.47× mean paired speedup |
 | Maximum cosine deviation | 0.00044131 |
-| Changed decisions at D > 0.20 | 0 across the same 200 tested decisions per repetition |
 
 FP16 improves performance and reduces allocated memory, but small numerical deviations may affect near-threshold decisions on other inputs.
 
