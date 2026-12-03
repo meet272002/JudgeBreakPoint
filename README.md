@@ -248,14 +248,6 @@ Even eliminating the entire local semantic phase yields an optimistic sequential
 - Use paired cosine computation and incremental durable execution.
 - Prioritize dominant whole-system bottlenecks rather than isolated speedups.
 
-### Limitations
-
-The dataset is an authored convenience sample. Human validation covers a limited subset, with six unresolved disputes. Hosted model provenance and remote hardware are not fully verified. Sheshnag uses the same candidate and judge model, introducing potential self-preference.
-
-The original target of 50,000 actual hosted completions remains unmet.
-
-**Scientifically validated judge-reliability breakpoint: NOT_ESTABLISHED.**
-
 [Failure Mode Analysis](docs/task14d/FAILURE_MODE_ANALYSIS.md) · [Recommendations](docs/task14d/RECOMMENDATIONS.md) · [Threats to Validity](docs/task14d/THREATS_TO_VALIDITY.md)
 
 ## 5. Reproducibility & Demonstration
