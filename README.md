@@ -202,8 +202,6 @@ Incremental persistence and scheduler optimization achieve:
 
 Database optimization reduces historical median deep-page retrieval latency from 206.44 ms to 71.99 ms, a **2.87×** improvement from combined query and indexing changes.
 
-Actual inference, simulated execution, and synthetic database workloads are reported separately.
-
 ### 3.6 Whole-System Bottleneck Analysis
 
 ![Whole-system bottlenecks](docs/task14d/figures/16_bottlenecks.png)
