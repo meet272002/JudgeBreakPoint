@@ -60,10 +60,6 @@ flowchart TD
 | GPU batching | Batch size 1 | 1, 4, 8, 16, 32, 64 | Model, hardware, inputs | Throughput, memory, latency |
 | Precision | FP32 | FP16 | Model, inputs, hardware | Speed, numerical deviation |
 | Similarity computation | Full matrix | Paired cosine | Normalized tensors | Runtime, memory |
-| Durable execution | Full-state persistence | Incremental persistence and scheduling | Workload, durability | Runtime, recovery |
-| Pipeline scalability | Smaller workloads | Simulated workload size | Deterministic fixtures | Throughput, memory |
-| Database retrieval | Unindexed query | Indexing, size, pagination | Query, payload, cache conditions | Retrieval latency |
-| Distributed inference | Initial smoke | Execution stages | Frozen references and rubric | Actual throughput, tokens, failures |
 
 Primary local performance benchmarks use five measured repetitions per configuration or paired comparison. The isolated database experiment uses 15 warm-cache measurements per condition.
 
