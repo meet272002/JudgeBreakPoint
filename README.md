@@ -236,8 +236,6 @@ Even eliminating the entire local semantic phase yields an optimistic sequential
 | GPU throughput plateau | Memory pressure and execution overhead can limit batching benefits. |
 | FP16 numerical deviation | Reduced precision may affect near-threshold decisions. |
 | Full similarity matrix | Unnecessary quadratic computation and output storage. |
-| Remote model-load failures | Model availability and runtime compatibility; exact worker-side cause unverified. |
-| Incomplete large workloads | Practical execution and resource constraints. |
 
 ### Recommendations
 
@@ -246,7 +244,6 @@ Even eliminating the entire local semantic phase yields an optimistic sequential
 - Select batch sizes according to throughput, latency, and memory requirements.
 - Retain FP32 for accepted scientific evaluation; validate FP16 before adoption.
 - Use paired cosine computation and incremental durable execution.
-- Prioritize dominant whole-system bottlenecks rather than isolated speedups.
 
 [Failure Mode Analysis](docs/task14d/FAILURE_MODE_ANALYSIS.md) · [Recommendations](docs/task14d/RECOMMENDATIONS.md) · [Threats to Validity](docs/task14d/THREATS_TO_VALIDITY.md)
 
