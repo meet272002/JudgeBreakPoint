@@ -38,7 +38,7 @@ flowchart TD
 
 | Component | Configuration |
 |---|---|
-| Dataset | AUTHORED_V1 — AI-assisted fictional narratives |
+| Dataset | AUTHORED_V1 |
 | Narrative cases | 50 across 25 families |
 | Controlled answer variants | 109 across 10 categories |
 | Candidate models | GPT-OSS 20B, Qwen 27B, Llama 3.2 3B |
