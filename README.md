@@ -273,4 +273,4 @@ Latest scoped human-validation results are available through the regenerated mai
 
 ---
 
-**Conclusion:** JudgeBreakPoint demonstrates the importance of human-validated automatic evaluation, controlled performance experiments, and whole-system optimization. Rubric-based LLM judges outperform semantic similarity on the reviewed subsets, while systems experiments reveal measurable efficiency trade-offs and dominant remote execution bottlenecks.
+**Conclusion:** JudgeBreakPoint demonstrates the importance of human-validated automatic evaluation, controlled performance experiments, and whole-system optimization. Rubric-based LLM judges outperform semantic similarity on the reviewed subsets, while systems experiments reveal measurable efficiency trade-offs.
