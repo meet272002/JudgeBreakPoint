@@ -69,8 +69,6 @@ Primary local performance benchmarks use five measured repetitions per configura
 
 Scientific uncertainty is estimated using 2,000 narrative-family cluster bootstrap resamples. Hosted requests generally have one realized response per logical request.
 
-[Detailed Experimental Design](docs/task14d/EXPERIMENTAL_DESIGN.md) · [Statistical Methods](docs/task14d/STATISTICAL_METHODS.md)
-
 ### Evaluation Metrics
 
 Let J represent the judge score, C the cosine similarity, S the normalized semantic similarity, and H the human assessment.
