@@ -180,29 +180,7 @@ Paired cosine computation also eliminates unnecessary cross-pair comparisons:
 
 At 1,024 pairs, the measured mean CPU tensor-kernel runtime decreases from 31.991 ms to 1.336 ms. This excludes transformer encoding.
 
-### 3.5 Durable Execution and Scalability
-
-![Checkpoint optimization](docs/task14d/figures/08_checkpoint.png)
-
-Incremental persistence and scheduler optimization achieve:
-
-- **1.991×** mean paired execution speedup.
-- **57.17%** mean paired checkpoint publication-time reduction.
-- Preserved durability requirements.
-
-![Pipeline scalability](docs/task14d/figures/06_pipeline_runtime.png)
-
-| Experimental Evidence | Completed Scope |
-|---|---:|
-| Actual hosted completions | 617 |
-| Actual judge evaluations | 467 |
-| Sheshnag completions, included above | 100 |
-| Largest completed simulation | 9,999 completions |
-| Synthetic database benchmark | 50,000 records |
-
-Database optimization reduces historical median deep-page retrieval latency from 206.44 ms to 71.99 ms, a **2.87×** improvement from combined query and indexing changes.
-
-### 3.6 Whole-System Bottleneck Analysis
+### 3.5 Whole-System Bottleneck Analysis
 
 ![Whole-system bottlenecks](docs/task14d/figures/16_bottlenecks.png)
 
