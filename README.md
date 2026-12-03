@@ -108,7 +108,7 @@ All three evaluated judge configurations achieve lower observed mean absolute er
 
 ![Human validation](docs/task14d/figures/14_human_validation.png)
 
-Human validation consists of 96 assessments across 48 examples, with quadratic weighted kappa of **0.88**. Of these examples, 42 have reviewer consensus and six remain disputed.
+Human validation consists of 96 assessments across 48 examples, with quadratic weighted kappa of **0.88**.
 
 **Insight:** Rubric-based judges capture contextual answer quality more effectively than semantic similarity on the reviewed subsets. Different sample sizes and inputs prevent a universal ranking of the three judges.
 
