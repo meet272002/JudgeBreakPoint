@@ -180,30 +180,6 @@ Paired cosine computation also eliminates unnecessary cross-pair comparisons:
 
 At 1,024 pairs, the measured mean CPU tensor-kernel runtime decreases from 31.991 ms to 1.336 ms. This excludes transformer encoding.
 
-### 3.5 Whole-System Bottleneck Analysis
-
-![Whole-system bottlenecks](docs/task14d/figures/16_bottlenecks.png)
-
-In Sheshnag Stage B:
-
-| Component | Measured Time |
-|---|---:|
-| Total execution | 1,408.297 s |
-| Local semantic processing | 25.250 s |
-| Semantic processing fraction | 1.79% |
-
-Using Amdahl's law:
-
-$$
-Speedup=\frac{1}{(1-p)+p/s}
-$$
-
-Even eliminating the entire local semantic phase yields an optimistic sequential speedup of approximately **1.0183×**, assuming the remaining execution schedule is unchanged.
-
-**Insight:** A 41.94× local acceleration does not translate into equivalent end-to-end acceleration when remote execution dominates.
-
-[All Research Figures](docs/task14d/figures) · [Detailed Findings](docs/task14d/TRADEOFF_FINDINGS.md)
-
 ## 4. Where Things Break, Recommendations & Limitations
 
 | Observed Limitation | Explanation |
