@@ -10,7 +10,7 @@
 
 **Member 3: Vishwa Patel (202518016)**
 
-**Member 2: Devam Gandhi (202518008)**
+**Member 4: Devam Gandhi (202518008)**
 
 ## 1. Problem Statement & Motivation
 
