@@ -4,6 +4,11 @@
 
 **DS635 — ML Systems Engineering | Dhirubhai Ambani University**
 
+**Member 1: Meet Gandhi (202518023)**
+**Member 2: Keyur Pandya (202518019)**
+**Member 3: Vishwa Patel (202518016)**
+**Member 2: Devam Gandhi (202518008)**
+
 ## 1. Problem Statement & Motivation
 
 Evaluating the quality of LLM-generated answers manually is expensive and difficult to scale. Automatic evaluation methods such as LLM-as-a-Judge and semantic similarity offer scalable alternatives, but they do not necessarily measure answer quality in the same way.
@@ -251,21 +256,5 @@ Start-Final-Demo.cmd
 Open **http://127.0.0.1:8784**.
 
 The read-only dashboard supports experiment selection, judge comparisons, disagreement-threshold adjustment, response inspection, and historical performance exploration.
-
-Latest scoped human-validation results are available through the regenerated main result and TASK14D reports rather than the historical dashboard status cards.
-
-### Research Evidence
-
-| Resource | Description |
-|---|---|
-| [Dataset](benchmarks/authored_v1) | Frozen narrative benchmark |
-| [Experimental Outputs](experiment_runs) | Preserved inference and evaluation results |
-| [Main Result](docs/task14d/MAIN_RESULT.md) | Primary scientific finding |
-| [Human Validation](docs/task14d/HUMAN_VALIDATION/HUMAN_VALIDATION_REPORT.md) | Independent assessment results |
-| [Research Figures](docs/task14d/figures) | Experimental trade-off curves |
-| [Reproducibility Report](docs/task14d/REPRODUCIBILITY_REPORT.md) | Execution and verification evidence |
-| [Master Evidence Index](docs/task14d/MASTER_EVIDENCE_INDEX.md) | Supporting experimental artifacts |
-
----
 
 **Conclusion:** JudgeBreakPoint demonstrates the importance of human-validated automatic evaluation, controlled performance experiments, and whole-system optimization. Rubric-based LLM judges outperform semantic similarity on the reviewed subsets, while systems experiments reveal measurable efficiency trade-offs.
